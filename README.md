@@ -109,3 +109,9 @@ Remmina 与 VTE 均为 GPL v2 自由软件，详见 `Remmina/LICENSE` 与 `Remmi
 ## 致谢
 
 [Remmina](https://www.remmina.org/) · [GNOME VTE](https://wiki.gnome.org/Apps/Terminal/VTE) · [VcXsrv](https://sourceforge.net/projects/vcxsrv/) · [MSYS2](https://www.msys2.org/) · [FreeRDP](https://www.freerdp.com/)
+
+## 声明
+
+本软件的源代码是在Workbuddy+Hy4 Flash大模型辅助下完成，本人已对功能进行了审查，但仍不能确保部分功能存在bug或未适配的情况。
+
+如果有更好的解决方法，欢迎提交issue或PR。
