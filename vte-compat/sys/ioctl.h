@@ -1,0 +1,4 @@
+#ifndef VTE_COMPAT_SYS_IOCTL_H
+#define VTE_COMPAT_SYS_IOCTL_H
+#include <vte_win32.h>
+#endif

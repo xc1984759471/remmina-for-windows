@@ -1,0 +1,5712 @@
+# Slovenian translation for remmina
+# Copyright © 2012 Rosetta Contributors and Canonical Ltd 2012
+# This file is distributed under the same license as the remmina package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, 2012.
+# anonymous <noreply@weblate.org>, 2019.
+# Allan Nordhøy <epost@anotheragency.no>, 2020, 2022, 2023.
+# Antenore Gatta <antenore@simbiosi.org>, 2020, 2021.
+# Arnold Marko <arnold.marko@gmail.com>, 2025.
+# Pavel Borecki <pavel.borecki@gmail.com>, 2026.
+# Jernej Pangerc <jernejp21@tuta.com>, 2026.
+# jernejp21 <jernejp21@users.noreply.hosted.weblate.org>, 2026.
+msgid ""
+msgstr ""
+"Project-Id-Version: remmina\n"
+"Report-Msgid-Bugs-To: l10n@lists.remmina.org\n"
+"POT-Creation-Date: 2025-12-10 23:08+0900\n"
+"PO-Revision-Date: 2026-10-26 21:51+0000\n"
+"Last-Translator: jernejp21 <jernejp21@users.noreply.hosted.weblate.org>\n"
+"Language-Team: Slovenian <https://hosted.weblate.org/projects/remmina/"
+"remmina/sl/>\n"
+"Language: sl\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=4; plural=(n%100==1 ? 1 : n%100==2 ? 2 : n%100==3 || "
+"n%100==4 ? 3 : 0);\n"
+"X-Generator: Weblate 2026.11.dev0\n"
+"X-Launchpad-Export-Date: 2014-09-20 14:25+0000\n"
+
+#: src/remmina_icon.c:143
+msgid "Enable Service Discovery"
+msgstr "Omogoči odkrivanje storitev"
+
+#: src/remmina_icon.c:157 data/ui/remmina_main.glade:438
+msgid "_Quit"
+msgstr "_Izhod"
+
+#: src/remmina_icon.c:162
+msgid "_About"
+msgstr "_O programu"
+
+#: src/remmina_icon.c:167 data/ui/remmina_main.glade:289
+msgid "_Preferences"
+msgstr "_Možnosti"
+
+#: src/remmina_icon.c:172
+msgid "Open Main Window"
+msgstr "Odpri glavno okno"
+
+#. TRANSLATORS: Applet name as per the Freedesktop Desktop entry specification https://specifications.freedesktop.org/desktop-entry-spec/latest/
+#. TRANSLATORS: Applet Name as per the Freedesktop Desktop entry specification https://specifications.freedesktop.org/desktop-entry-spec/latest/
+#: src/remmina_icon.c:322 src/remmina_icon.c:489
+msgid "Remmina Applet"
+msgstr "Remmina gradnik"
+
+#. TRANSLATORS: Applet comment/description as per the Freedesktop Desktop entry specification https://specifications.freedesktop.org/desktop-entry-spec/latest/
+#: src/remmina_icon.c:324 src/remmina_icon.c:491
+msgid "Connect to remote desktops through the applet menu"
+msgstr "Poveži z oddaljenimi namizji preko menija gradnikov"
+
+#: src/remmina_icon.c:395
+msgid "StatusNotifier/Appindicator support in “"
+msgstr "Podpora za StatusNotifier/Appindicator v okolju »"
+
+#. TRANSLATORS: %s is a placeholder for "StatusNotifier/Appindicator suppor in “DESKTOP NAME”: "
+#: src/remmina_icon.c:402
+#, c-format
+msgid "%s your desktop does support it"
+msgstr "%s vaše namizje to podpira"
+
+#. TRANSLATORS: %s is a placeholder for "StatusNotifier/Appindicator suppor in “DESKTOP NAME”: "
+#: src/remmina_icon.c:404
+#, c-format
+msgid "%s and Remmina has built-in (compiled) support for libappindicator."
+msgstr "%s in Remmina ima vgrajeno (prevedeno) podporo za libappindicator."
+
+#. TRANSLATORS: %s is a placeholder for "StatusNotifier/Appindicator suppor in “DESKTOP NAME”: "
+#: src/remmina_icon.c:407
+#, c-format
+msgid ""
+"%s not supported natively by your Desktop Environment. libappindicator will "
+"try to fallback to GtkStatusIcon/xembed"
+msgstr ""
+"%s vaše namizno okolje tega ne podpira izvorno. libappindicator bo poskusil "
+"uporabiti GtkStatusIcon/xembed"
+
+#. TRANSLATORS: %s is a placeholder for "StatusNotifier/Appindicator suppor in “DESKTOP NAME”: "
+#: src/remmina_icon.c:411
+#, c-format
+msgid "%s You may need to install, and use XApp Status Applet"
+msgstr "%s morda boste morali namestiti in uporabiti XApp Status Applet"
+
+#. TRANSLATORS: %s is a placeholder for "StatusNotifier/Appindicator suppor in “DESKTOP NAME”: "
+#: src/remmina_icon.c:414
+#, c-format
+msgid "%s You may need to install, and use KStatusNotifierItem"
+msgstr "%s morda boste morali namestiti in uporabiti KStatusNotifierItem"
+
+#. TRANSLATORS: %s is a placeholder for "StatusNotifier/Appindicator suppor in “DESKTOP NAME”: "
+#: src/remmina_icon.c:417
+#, c-format
+msgid "%s You may need to install, and use XEmbed SNI Proxy"
+msgstr "%s morda boste morali namestiti in uporabiti XEmbed SNI Proxy"
+
+#. TRANSLATORS: %s is a placeholder for "StatusNotifier/Appindicator suppor in “DESKTOP NAME”: "
+#: src/remmina_icon.c:420
+#, c-format
+msgid "%s You may need to install, and use Gnome Shell Extension Appindicator"
+msgstr ""
+"%s morda boste morali namestiti in uporabiti razširitev Gnome Shell "
+"Extension Appindicator"
+
+#: src/remmina_log.c:131
+msgid "Remmina debugging window"
+msgstr "Okno za razhroščevanje Remmina"
+
+#: src/remmina_log.c:135
+msgid "Paste system info in the Remmina debugging window"
+msgstr "Prilepi sistemske informacije v okno za razhroščevanje Remmina"
+
+#: src/remmina_log.c:156
+msgid ""
+"This window can help you find connection problems.\n"
+"You can stop and start the logging at any moment using the On/Off switch.\n"
+"The stats button (Ctrl+T), can be useful to gather system info you may share "
+"when reporting a bug.\n"
+"There is more info about debugging Remmina on https://gitlab.com/Remmina/"
+"Remmina/-/wikis/Usage/Remmina-debugging\n"
+msgstr ""
+"To okno lahko pomaga odpraviti težavo s povezavo.\n"
+"S pomočjo stikala lahko kadarkoli začnete ali prekinete beleženje v "
+"dnevnik.\n"
+"Tipka stanja (Ctrl+T) je lahko koristna za pridobivanje podatkov o sistemu, "
+"ki jih lahko podelite ob prijavi hrošča.\n"
+"Več o odpravljanju težav v Remmini najdete na https://gitlab.com/Remmina/"
+"Remmina/-/wikis/Usage/Remmina-debugging\n"
+
+#: src/remmina_key_chooser.h:40
+msgid "Shift+"
+msgstr "Shift+"
+
+#: src/remmina_key_chooser.h:41
+msgid "Ctrl+"
+msgstr "Ctrl+"
+
+#: src/remmina_key_chooser.h:42
+msgid "Alt+"
+msgstr "Alt+"
+
+#: src/remmina_key_chooser.h:43
+msgid "Super+"
+msgstr "Super+"
+
+#: src/remmina_key_chooser.h:44
+msgid "Hyper+"
+msgstr "Hyper+"
+
+#: src/remmina_key_chooser.h:45
+msgid "Meta+"
+msgstr "Meta+"
+
+#: src/remmina_key_chooser.h:46
+msgid "<None>"
+msgstr "<brez>"
+
+#: src/remmina_exec.c:129
+msgid ""
+"Are you sure you want to fully quit Remmina?\n"
+" This will close any active connections."
+msgstr ""
+"Ali res želite popolnoma zapreti Remmino ?\n"
+" To bo zaprlo vse aktivne povezave."
+
+#: src/remmina_exec.c:529
+#, c-format
+msgid "Plugin %s is not registered."
+msgstr "Vtičnik %s ni registriran."
+
+#: src/remmina_applet_menu_item.c:125
+msgid "Discovered"
+msgstr "Odkrito"
+
+#: src/remmina_applet_menu_item.c:130
+msgid "New Connection"
+msgstr "Nova povezava"
+
+#: src/remmina_public.c:343
+#, c-format
+msgid "Address is too long for UNIX socket_path: %s"
+msgstr "Naslov je predolg za vtičnico UNIX socket_path: %s"
+
+#: src/remmina_public.c:352
+#, c-format
+msgid "Creating UNIX socket failed: %s"
+msgstr "Ustvarjanje vtičnice UNIX ni uspelo: %s"
+
+#: src/remmina_public.c:357
+#, c-format
+msgid "Connecting to UNIX socket failed: %s"
+msgstr "Povezava z vtičnico UNIX ni uspela: %s"
+
+#: src/remmina_public.c:630
+msgid "Please enter format 'widthxheight'."
+msgstr "Prosim vnesite obliko 'širinaxvišina'."
+
+#: src/remmina_public.c:652
+msgid "Change security settings"
+msgstr "Spreminjanje varnostnih nastavitev"
+
+#: src/remmina_message_panel.c:161 data/ui/remmina_passwd.glade:21
+#: data/ui/remmina_unlock.glade:44 data/ui/remmina_mpc.glade:33
+msgid "Cancel"
+msgstr "Prekliči"
+
+#: src/remmina_message_panel.c:197 src/remmina_plugin_manager.c:1396
+#: data/ui/remmina_info.glade:49 data/ui/remmina_preferences.glade:2985
+#: data/ui/remmina_string_list.glade:8 data/ui/remmina_string_list.glade:9
+#: data/ui/remmina_string_list.glade:63
+#: data/ui/remmina_snap_info_dialog.glade:25
+msgid "Close"
+msgstr "Zapri"
+
+#: src/remmina_message_panel.c:255
+msgid "Do you accept?"
+msgstr "Ali sprejmete?"
+
+#: src/remmina_message_panel.c:261 src/remmina_message_panel.c:270
+msgid "Yes"
+msgstr "Da"
+
+#: src/remmina_message_panel.c:278 plugins/rdp/rdp_plugin.c:3103
+#: plugins/rdp/rdp_plugin.c:3113
+msgid "No"
+msgstr "Ne"
+
+#: src/remmina_message_panel.c:360 src/remmina_message_panel.c:552
+#: src/remmina_message_panel.c:717 src/remmina_ftp_client.c:411
+#: src/remmina_plugin_manager.c:790 src/remmina_file_editor.c:255
+msgid "_OK"
+msgstr "_V redu"
+
+#: src/remmina_message_panel.c:365 src/remmina_message_panel.c:557
+#: src/remmina_message_panel.c:723 src/remmina_ftp_client.c:411
+#: src/remmina_ftp_client.c:607 src/remmina_main.c:1406 src/remmina_main.c:1457
+#: src/remmina_file_editor.c:254 src/remmina_file_editor.c:957
+#: src/remmina_file_editor.c:961 src/remmina_file_editor.c:2145
+#: src/remmina_sftp_client.c:972 plugins/spice/spice_plugin_file_transfer.c:84
+#: data/ui/remmina_spinner.glade:8 data/ui/remmina_spinner.glade:9
+#: data/ui/remmina_key_chooser.glade:8 data/ui/remmina_key_chooser.glade:9
+msgid "_Cancel"
+msgstr "_Prekliči"
+
+#: src/remmina_message_panel.c:434 src/remmina_ssh_plugin.c:1607
+#: src/remmina_sftp_plugin.c:352 src/remmina_file_editor.c:1582
+#: plugins/x2go/x2go_plugin.c:480 plugins/x2go/x2go_plugin.c:3323
+#: plugins/rdp/rdp_plugin.c:3237 plugins/www/www_plugin.c:899
+#: plugins/vnc/vnc_plugin.c:2150 plugins/vnc/vnc_plugin.c:2162
+#: data/ui/remmina_mpc.glade:122
+msgid "Username"
+msgstr "Uporabniško ime"
+
+#: src/remmina_message_panel.c:491 plugins/rdp/rdp_plugin.c:3239
+#: data/ui/remmina_mpc.glade:151
+msgid "Domain"
+msgstr "Domena"
+
+#: src/remmina_message_panel.c:520
+msgid "Save password"
+msgstr "Shrani geslo"
+
+#: src/remmina_message_panel.c:613
+msgid "Enter certificate authentication files"
+msgstr "Vnesite datoteke za overjanje potrdil"
+
+#: src/remmina_message_panel.c:625
+msgid "CA Certificate File"
+msgstr "Datoteka s CA potrdilom"
+
+#: src/remmina_message_panel.c:646
+msgid "CA CRL File"
+msgstr "Datoteka CA CRL"
+
+#: src/remmina_message_panel.c:667
+msgid "Client Certificate File"
+msgstr "Datoteka s potrdilom odjemalca"
+
+#: src/remmina_message_panel.c:688
+msgid "Client Certificate Key"
+msgstr "Ključ potrdila odjemalca"
+
+#: src/remmina_ssh_plugin.c:343
+#, c-format
+msgid "Connected to %s:%d via SSH"
+msgstr "Povezovanje na %s:%d prek SSH"
+
+#. TRANSLATORS: %s is a placeholder for an error message
+#: src/remmina_ssh_plugin.c:551
+#, c-format
+msgid "Error: %s"
+msgstr "Napaka: %s"
+
+#: src/remmina_ssh_plugin.c:568
+msgid "Terminal content saved in"
+msgstr "Vsebina terminala, shranjena v"
+
+#: src/remmina_ssh_plugin.c:846
+msgid "Select All (host+A)"
+msgstr "Izberi vse (gostitelj+A)"
+
+#: src/remmina_ssh_plugin.c:847
+msgid "Copy (host+C)"
+msgstr "Kopiraj (gostitelj+C)"
+
+#: src/remmina_ssh_plugin.c:848
+msgid "Paste (host+V)"
+msgstr "Prilepi (gostitelj+V)"
+
+#: src/remmina_ssh_plugin.c:849
+msgid "Save session to file"
+msgstr "Shrani sejo v datoteko"
+
+#: src/remmina_ssh_plugin.c:850
+msgid "Increase font size (host+Page Up)"
+msgstr "Povečaj velikost pisave (gostitelj+Page Up)"
+
+#: src/remmina_ssh_plugin.c:851
+msgid "Decrease font size (host+Page Down)"
+msgstr "Zmanjšaj velikost pisave (gostitelj+Page Down)"
+
+#: src/remmina_ssh_plugin.c:852
+msgid "Find text (host+G)"
+msgstr "Išči besedilo (gostitelj+G)"
+
+#: src/remmina_ssh_plugin.c:853 src/remmina_ssh_plugin.c:1582
+#: src/remmina_protocol_widget.c:297
+msgid "Open SFTP transfer…"
+msgstr "Odpri prenos SFTP …"
+
+#: src/remmina_ssh_plugin.c:908
+#, c-format
+msgid "Disconnected from %s:%d via SSH"
+msgstr "Prekinjena povezava na %s:%d prek SSH"
+
+#: src/remmina_ssh_plugin.c:1496 src/remmina_sftp_plugin.c:309
+#: src/remmina_sftp_plugin.c:353 src/remmina_protocol_widget.c:1792
+#: src/remmina_protocol_widget.c:1811 src/remmina_file_editor.c:938
+#: src/remmina_file_editor.c:1588 plugins/x2go/x2go_plugin.c:3324
+#: plugins/rdp/rdp_plugin.c:3238 plugins/www/www_plugin.c:900
+#: data/ui/remmina_passwd.glade:68 data/ui/remmina_unlock.glade:98
+#: data/ui/remmina_mpc.glade:218
+msgid "Password"
+msgstr "Geslo"
+
+#: src/remmina_ssh_plugin.c:1497 src/remmina_ssh_plugin.c:1609
+#: src/remmina_sftp_plugin.c:310 src/remmina_sftp_plugin.c:355
+#: src/remmina_file_editor.c:939 plugins/x2go/x2go_plugin.c:3347
+msgid "SSH identity file"
+msgstr "Datoteka z identiteto SSH"
+
+#: src/remmina_ssh_plugin.c:1498 src/remmina_sftp_plugin.c:311
+#: src/remmina_file_editor.c:940
+msgid "SSH agent"
+msgstr "Agent SSH"
+
+#: src/remmina_ssh_plugin.c:1499 src/remmina_sftp_plugin.c:312
+#: src/remmina_file_editor.c:941
+msgid "Public key (automatic)"
+msgstr "Javni ključ"
+
+#: src/remmina_ssh_plugin.c:1500 src/remmina_sftp_plugin.c:313
+#: src/remmina_file_editor.c:942
+msgid "Kerberos (GSSAPI)"
+msgstr "Kerberos (GSSAPI)"
+
+#: src/remmina_ssh_plugin.c:1501
+msgid "Keyboard Interactive"
+msgstr "Interaktivna tipkovnica"
+
+#: src/remmina_ssh_plugin.c:1576 data/ui/remmina_main.glade:178
+msgid "Copy"
+msgstr "Kopiraj"
+
+#: src/remmina_ssh_plugin.c:1576
+msgid "_Copy"
+msgstr "_Kopiraj"
+
+#: src/remmina_ssh_plugin.c:1577
+msgid "Paste"
+msgstr "Prilepi"
+
+#: src/remmina_ssh_plugin.c:1577
+msgid "_Paste"
+msgstr "_Prilepi"
+
+#: src/remmina_ssh_plugin.c:1578
+msgid "Select all"
+msgstr "Izberi vse"
+
+#: src/remmina_ssh_plugin.c:1578
+msgid "_Select all"
+msgstr "_Izberi vse"
+
+#: src/remmina_ssh_plugin.c:1579
+msgid "Increase font size"
+msgstr "Povečaj velikost pisave"
+
+#: src/remmina_ssh_plugin.c:1579
+msgid "_Increase font size"
+msgstr "_Povečaj velikost pisave"
+
+#: src/remmina_ssh_plugin.c:1580
+msgid "Decrease font size"
+msgstr "Zmanjšaj velikost pisave"
+
+#: src/remmina_ssh_plugin.c:1580
+msgid "_Decrease font size"
+msgstr "_Zmanjšaj velikost pisave"
+
+#: src/remmina_ssh_plugin.c:1581
+msgid "Find text"
+msgstr "Najdi besedilo"
+
+#: src/remmina_ssh_plugin.c:1581
+msgid "_Find text"
+msgstr "_Najdi besedilo"
+
+#: src/remmina_ssh_plugin.c:1606 src/remmina_sftp_plugin.c:354
+#: src/remmina_file_editor.c:1573
+msgid "Authentication type"
+msgstr "Vrsta overjanja"
+
+#: src/remmina_ssh_plugin.c:1608 plugins/spice/spice_plugin.c:723
+#: plugins/vnc/vnc_plugin.c:2151 plugins/vnc/vnc_plugin.c:2163
+msgid "User password"
+msgstr "Uporabniško geslo"
+
+#: src/remmina_ssh_plugin.c:1611 src/remmina_file_editor.c:1601
+msgid "SSH certificate file"
+msgstr "Datoteka s potrdilom SSH"
+
+#: src/remmina_ssh_plugin.c:1613 src/remmina_sftp_plugin.c:356
+#: src/remmina_file_editor.c:1606
+msgid "Password to unlock private key"
+msgstr "Geslo za odklepanje zasebnega ključa"
+
+#: src/remmina_ssh_plugin.c:1614
+msgid "Opening command"
+msgstr "Odpiranje ukaza"
+
+#: src/remmina_ssh_plugin.c:1615
+msgid "Start-up background program"
+msgstr "Zaženi program v ozadju"
+
+#: src/remmina_ssh_plugin.c:1620
+msgid ""
+"The filename can use the following placeholders:\n"
+"\n"
+"  • %h is substituted with the server name\n"
+"  • %t is substituted with the SSH server name\n"
+"  • %u is substituted with the username\n"
+"  • %U is substituted with the SSH username\n"
+"  • %p is substituted with Remmina profile name\n"
+"  • %g is substituted with Remmina profile group name\n"
+"  • %d is substituted with local date and time in ISO 8601 format\n"
+msgstr ""
+"V imenu datoteke lahko uporabite naslednja nadomestna imena:\n"
+"\n"
+"  - %h se nadomesti z imenom strežnika\n"
+"  - %t se nadomesti z imenom strežnika SSH\n"
+"  - %u se nadomesti z uporabniškim imenom\n"
+"  - %U se nadomesti z uporabniškim imenom SSH\n"
+"  - %p se nadomesti z imenom profila Remmina\n"
+"  - %g se nadomesti z imenom skupine profila Remmina\n"
+"  - %d se nadomesti z lokalnim datumom in časom v formatu ISO 8601\n"
+
+#: src/remmina_ssh_plugin.c:1642 src/remmina_ssh_plugin.c:1664
+msgid "Terminal colour scheme"
+msgstr "Barvna shema terminala"
+
+#: src/remmina_ssh_plugin.c:1643
+msgid "Character set"
+msgstr "Nabor znakov"
+
+#: src/remmina_ssh_plugin.c:1644 src/remmina_sftp_plugin.c:357
+msgid "SSH Proxy Command"
+msgstr "SSH Proxy ukaz"
+
+#: src/remmina_ssh_plugin.c:1645
+msgid "KEX (Key Exchange) algorithms"
+msgstr "Algoritmi za izmenjavo ključev KEX (Key Exchange)"
+
+#: src/remmina_ssh_plugin.c:1646
+msgid "Symmetric cipher client to server"
+msgstr "Simetrična šifra od odjemalca do strežnika"
+
+#: src/remmina_ssh_plugin.c:1647
+msgid "Preferred server host key types"
+msgstr "Prednostne vrste ključev gostitelja strežnika"
+
+#: src/remmina_ssh_plugin.c:1648
+msgid "Folder for SSH session log"
+msgstr "Mapa za dnevnik sej SSH"
+
+#: src/remmina_ssh_plugin.c:1648
+msgid "Full path of an existing folder"
+msgstr "Polna pot obstoječe mape"
+
+#: src/remmina_ssh_plugin.c:1649
+msgid "Filename for SSH session log"
+msgstr "Ime datoteke za dnevnik seje SSH"
+
+#: src/remmina_ssh_plugin.c:1650
+msgid "Log SSH session when exiting Remmina"
+msgstr "Beleži sejo SSH ob izhodu iz programa Remmina"
+
+#: src/remmina_ssh_plugin.c:1651
+msgid "Log SSH session asynchronously"
+msgstr "Asinhrono beleži sejo SSH"
+
+#: src/remmina_ssh_plugin.c:1651
+msgid "Saving the session asynchronously may have a notable performance impact"
+msgstr "Asinhrono shranjevanje seje lahko opazno vpliva na zmogljivost"
+
+#: src/remmina_ssh_plugin.c:1652
+msgid "Audible terminal bell"
+msgstr "Zvočni signal terminala"
+
+#: src/remmina_ssh_plugin.c:1653
+msgid "SSH X11 Forwarding"
+msgstr "Posredovanje SSH X11"
+
+#: src/remmina_ssh_plugin.c:1654
+msgid "SSH compression"
+msgstr "Stiskanje SSH"
+
+#: src/remmina_ssh_plugin.c:1655
+msgid "Don't remember passwords"
+msgstr "Ne zapomni si gesla"
+
+#: src/remmina_ssh_plugin.c:1656
+msgid "Strict host key checking"
+msgstr "Strogo preverjanje ključa gostitelja"
+
+#: src/remmina_ssh_plugin.c:1657
+msgid "Copy text on selection"
+msgstr "Kopiraj izbrano besedilo"
+
+#: src/remmina_ssh_plugin.c:1658
+msgid "Allow keys using ssh-rsa (insecure)"
+msgstr "Dovoli ključe, ki uporabljajo ssh-rsa (ni varno)"
+
+#: src/remmina_ssh_plugin.c:1678
+msgid "SSH - Secure Shell"
+msgstr "SSH - Varna lupina"
+
+#: src/remmina_ssh_plugin.c:1708
+msgid "Local Terminal"
+msgstr "Lokalen terminal"
+
+#. TRANSLATORS: This is a message that pops up when an external Remmina plugin tries to set the window resolution using a legacy parameter.
+#. TRANSLATORS: This is a message that pop-up when an external Remmina plugin tries to set the windows resolution using a legacy parameter.
+#: src/remmina_file.c:494 src/remmina_file.c:540
+msgid ""
+"Using the «resolution» parameter in the Remmina preferences file is "
+"deprecated.\n"
+msgstr ""
+"Uporaba parametra »resolution« v datoteki z nastavitvami programa Remmina ni "
+"več priporočljiva.\n"
+
+#: src/remmina_ssh.c:751
+#, c-format
+msgid "Could not authenticate with TOTP/OTP/2FA. %s"
+msgstr "Preverjanje pristnosti s TOTP/OTP/2FA ni uspelo. %s"
+
+#: src/remmina_ssh.c:810 src/remmina_ssh.c:1197
+#, c-format
+msgid "Could not authenticate with SSH password. %s"
+msgstr "Preverjanje pristnosti z geslom SSH ni uspelo. %s"
+
+#: src/remmina_ssh.c:837 src/remmina_ssh.c:910
+msgid "No saved SSH password supplied. Asking user to enter it."
+msgstr "Ni podanega shranjenega gesla SSH. Uporabnik bo pozvan k vnosu."
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:842 src/remmina_ssh.c:883 src/remmina_ssh.c:915
+#: src/remmina_ssh.c:954 src/remmina_ssh.c:1267
+#, c-format
+msgid "Could not authenticate with public SSH key. %s"
+msgstr "Preverjanje pristnosti z javnim SSH ključem ni uspelo. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:851
+#, c-format
+msgid "SSH certificate cannot be imported. %s"
+msgstr "Potrdila SSH ni mogoče uvoziti. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:860
+#, c-format
+msgid "SSH certificate cannot be copied into the private SSH key. %s"
+msgstr "Potrdila SSH ni mogoče kopirati v zasebni ključ SSH. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:870
+#, c-format
+msgid "Could not authenticate using SSH certificate. %s"
+msgstr "Preverjanje pristnosti s certifikatom SSH ni uspelo. %s"
+
+#: src/remmina_ssh.c:884
+msgid "SSH identity file not selected."
+msgstr "Datoteka identitete SSH ni izbrana."
+
+#: src/remmina_ssh.c:890
+msgid "No username found. Asking user to enter it."
+msgstr "Uporabniškega imena ni bilo mogoče najti. Vnesite uporabniško ime."
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:901
+#, c-format
+msgid "Public SSH key cannot be imported. %s"
+msgstr "Javnega ključa SSH ni mogoče uvoziti. %s"
+
+#: src/remmina_ssh.c:999
+#, c-format
+msgid "Could not authenticate automatically with public SSH key. %s"
+msgstr "Samodejna overitev z javnim SSH ključem ni uspela. %s"
+
+#: src/remmina_ssh.c:1044
+#, c-format
+msgid "Could not authenticate automatically with SSH agent. %s"
+msgstr "Samodejno preverjanje pristnosti z agentom SSH ni uspelo. %s"
+
+#: src/remmina_ssh.c:1090 src/remmina_ssh.c:1377
+#, c-format
+msgid "Could not authenticate with SSH GSSAPI/Kerberos. %s"
+msgstr "Preverjanje pristnosti s SSH GSSAPI/Kerberos ni uspelo. %s"
+
+#: src/remmina_ssh.c:1119
+msgid "The public SSH key changed!"
+msgstr "Javni ključ SSH se je spremenil!"
+
+#: src/remmina_ssh.c:1232
+#, c-format
+msgid "Could not authenticate with keyboard-interactive. %s"
+msgstr "Preverjanje pristnosti s tipkovnico ni mogoče: %s"
+
+#: src/remmina_ssh.c:1334
+#, c-format
+msgid "Could not authenticate with automatic public SSH key. %s"
+msgstr "Preverjanje pristnosti s samodejnim javnim ključem SSH ni uspelo. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:1441
+#, c-format
+msgid "Could not fetch the server's public SSH key. %s"
+msgstr "Ni bilo mogoče pridobiti strežnikovega javnega SSH ključa. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:1448
+#, c-format
+msgid "Could not fetch public SSH key. %s"
+msgstr "Javnega ključa SSH ni bilo mogoče pridobiti. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:1456
+#, c-format
+msgid "Could not fetch checksum of the public SSH key. %s"
+msgstr "Kontrolne vsote javnega ključa SSH ni bilo mogoče pridobiti. %s"
+
+#: src/remmina_ssh.c:1469
+msgid "The server is unknown. The public key fingerprint is:"
+msgstr "Neznan strežnik. Prstni odtis javnega ključa je:"
+
+#: src/remmina_ssh.c:1471 src/remmina_ssh.c:1477
+msgid "Do you trust the new public key?"
+msgstr "Ali zaupate novem javnem ključu?"
+
+#: src/remmina_ssh.c:1474
+msgid ""
+"Warning: The server has changed its public key. This means you are either "
+"under attack,\n"
+"or the administrator has changed the key. The new public key fingerprint is:"
+msgstr ""
+"Opozorilo: Strežnik je spremenil svoj javni ključ. To pomeni, da ste \n"
+"napadeni, ali da je skrbnik spremenil ključ. Prstni odtis novega javnega "
+"ključa je:"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:1499
+#, c-format
+msgid "Could not check list of known SSH hosts. %s"
+msgstr "Seznama znanih gostiteljev SSH ni bilo mogoče preveriti. %s"
+
+#: src/remmina_ssh.c:1508
+msgid "SSH password"
+msgstr "SSH geslo"
+
+#: src/remmina_ssh.c:1515 src/remmina_ssh.c:1561 src/remmina_ssh.c:1595
+msgid "Password for private SSH key"
+msgstr "Geslo za zasebni ključ SSH"
+
+#: src/remmina_ssh.c:1520
+msgid "SSH Kerberos/GSSAPI"
+msgstr "SSH Kerberos/GSSAPI"
+
+#: src/remmina_ssh.c:1557
+msgid "SSH tunnel private key credentials"
+msgstr "Prijavni podatki zasebnega ključa tunela SSH"
+
+#: src/remmina_ssh.c:1557
+msgid "SSH private key credentials"
+msgstr "Prijavni podatki zasebnega ključa SSH"
+
+#: src/remmina_ssh.c:1591 src/remmina_ssh.c:1617
+msgid "SSH tunnel credentials"
+msgstr "Poverilnice za SSH tunel"
+
+#: src/remmina_ssh.c:1591 src/remmina_ssh.c:1617
+msgid "SSH credentials"
+msgstr "SSH poverilnice"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2368
+#, c-format
+msgid "Could not create channel. %s"
+msgstr "Kanala ni bilo mogoče ustvariti. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2379
+#, c-format
+msgid "Could not connect to SSH tunnel. %s"
+msgstr "Povezava s tunelom SSH ni uspela. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2450 src/remmina_ssh.c:2471 src/remmina_ssh.c:2480
+#, c-format
+msgid "Could not request port forwarding. %s"
+msgstr "Zahteva za posredovanje vrat ni uspela. %s"
+
+#: src/remmina_ssh.c:2510
+msgid "The server did not respond."
+msgstr "Strežnik se ni odzval."
+
+#: src/remmina_ssh.c:2548
+#, c-format
+msgid "Cannot connect to local port %i."
+msgstr "Ne morem se povezati z lokalnimi vrati %i."
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2597
+#, c-format
+msgid "Could not write to SSH channel. %s"
+msgstr "Pisanje v kanal SSH ni uspelo. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2604
+#, c-format
+msgid "Could not read from tunnel listening socket. %s"
+msgstr "Branje z vtičnice za poslušanje v tunelu ni mogoče. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2624
+#, c-format
+msgid "Could not poll SSH channel. %s"
+msgstr "Poizvedovanje kanala SSH ni uspelo. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2631
+#, c-format
+msgid "Could not read SSH channel in a non-blocking way. %s"
+msgstr "Branje kanala SSH na ne blokirajoč način ni uspelo. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2650
+#, c-format
+msgid "Could not send data to tunnel listening socket. %s"
+msgstr "Podatkov ni bilo mogoče poslati v vtičnico za poslušanje v tunelu. %s"
+
+#: src/remmina_ssh.c:2752
+msgid "Assign a destination port."
+msgstr "Določite ciljna vrata."
+
+#: src/remmina_ssh.c:2759
+msgid "Could not create socket."
+msgstr "Ni bilo mogoče ustvariti vtičnice."
+
+#: src/remmina_ssh.c:2769
+msgid "Could not bind server socket to local port."
+msgstr "Vtičnice strežnika ni bilo mogoče vezati na lokalna vrata."
+
+#: src/remmina_ssh.c:2775
+msgid "Could not listen to local port."
+msgstr "Poslušanje lokalnih vrat ni možno."
+
+#. TRANSLATORS: Do not translate pthread
+#: src/remmina_ssh.c:2785 src/remmina_ssh.c:2802 src/remmina_ssh.c:2820
+msgid "Could not start pthread."
+msgstr "Ni bilo mogoče zagnati pthread."
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2912
+#, c-format
+msgid "Could not create SFTP session. %s"
+msgstr "Seje SFTP ni bilo mogoče ustvariti. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:2917
+#, c-format
+msgid "Could not start SFTP session. %s"
+msgstr "Seje SFTP ni bilo mogoče začeti. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:3009
+#, c-format
+msgid "Could not open channel. %s"
+msgstr "Kanala ni bilo mogoče odpreti. %s"
+
+#. TRANSLATORS: The placeholder %s is an error message
+#: src/remmina_ssh.c:3055
+#, c-format
+msgid "Could not request shell. %s"
+msgstr "Lupine ni bilo mogoče zahtevati. %s"
+
+#: src/remmina_ssh.c:3185
+msgid "Could not create PTY device."
+msgstr "Ni bilo mogoče ustvariti naprave PTY."
+
+#: src/remmina_sftp_plugin.c:322
+msgid "Show Hidden Files"
+msgstr "Prikaži skrite datoteke"
+
+#: src/remmina_sftp_plugin.c:324
+msgid "Overwrite all files"
+msgstr "Prepiši vse datoteke"
+
+#: src/remmina_sftp_plugin.c:326
+msgid "Resume all file transfers"
+msgstr "Nadaljuj vse prenose datotek"
+
+#: src/remmina_sftp_plugin.c:327 src/remmina_protocol_widget.c:287
+msgid "Connect via SSH from a new terminal"
+msgstr "Poveži se preko SSH iz novega terminala"
+
+#: src/remmina_sftp_plugin.c:366
+msgid "SFTP - Secure File Transfer"
+msgstr "SFTP - Varen prenos datotek"
+
+#: src/remmina_ftp_client.c:409
+msgid "Choose download location"
+msgstr "Izberi lokacijo za prenos"
+
+#: src/remmina_ftp_client.c:549
+msgid "Are you sure to delete the selected files on server?"
+msgstr "Ste prepričani, da želite izbrisati izbrane datoteke na strežniku?"
+
+#: src/remmina_ftp_client.c:606
+msgid "Choose a file to upload"
+msgstr "Izberi datoteko za nalaganje"
+
+#: src/remmina_ftp_client.c:608 src/remmina_ftp_client.c:676
+#: src/remmina_ftp_client.c:793
+msgid "Upload"
+msgstr "Naloži"
+
+#: src/remmina_ftp_client.c:613
+msgid "Upload folder"
+msgstr "Mapa za nalaganje"
+
+#: src/remmina_ftp_client.c:669 src/remmina_ftp_client.c:786
+msgid "Download"
+msgstr "Prenos"
+
+#: src/remmina_ftp_client.c:683
+msgid "_Delete"
+msgstr "_Izbriši"
+
+#: src/remmina_ftp_client.c:771
+msgid "Home"
+msgstr "Dom"
+
+#: src/remmina_ftp_client.c:772
+msgid "Go to home folder"
+msgstr "Pojdi v domačo mapo"
+
+#: src/remmina_ftp_client.c:776
+msgid "Up"
+msgstr "Gor"
+
+#: src/remmina_ftp_client.c:777
+msgid "Go to parent folder"
+msgstr "Pojdi v nadrejeno mapo"
+
+#: src/remmina_ftp_client.c:781 plugins/rdp/rdp_plugin.c:3343
+#: plugins/vnc/vnc_plugin.c:2206
+msgid "Refresh"
+msgstr "Osveži"
+
+#: src/remmina_ftp_client.c:782
+msgid "Refresh current folder"
+msgstr "Osveži trenutno mapo"
+
+#: src/remmina_ftp_client.c:787
+msgid "Download from server"
+msgstr "Prenesi iz strežnika"
+
+#: src/remmina_ftp_client.c:794
+msgid "Upload to server"
+msgstr "Naloži na strežnik"
+
+#: src/remmina_ftp_client.c:798 data/ui/remmina_main.glade:198
+#: data/ui/remmina_main.glade:252
+msgid "Delete"
+msgstr "Zbriši"
+
+#: src/remmina_ftp_client.c:799
+msgid "Delete files on server"
+msgstr "Izbriši datoteke na strežniku"
+
+#: src/remmina_ftp_client.c:928 src/remmina_ftp_client.c:1005
+msgid "Filename"
+msgstr "Ime datoteke"
+
+#: src/remmina_ftp_client.c:941 src/remmina_ftp_client.c:1034
+msgid "Size"
+msgstr "Velikost"
+
+#: src/remmina_ftp_client.c:949
+msgid "User"
+msgstr "Uporabnik"
+
+#: src/remmina_ftp_client.c:955 src/remmina_file_editor.c:2294
+#: data/ui/remmina_main.glade:498 data/ui/remmina_mpc.glade:93
+msgid "Group"
+msgstr "Skupina"
+
+#: src/remmina_ftp_client.c:961
+msgid "Permission"
+msgstr "Dovoljenje"
+
+#: src/remmina_ftp_client.c:969
+msgid "Modified"
+msgstr "Spremenjeno"
+
+#: src/remmina_ftp_client.c:1021 plugins/rdp/rdp_plugin.c:3085
+msgid "Remote"
+msgstr "Oddaljeno"
+
+#: src/remmina_ftp_client.c:1028 plugins/rdp/rdp_plugin.c:3084
+msgid "Local"
+msgstr "Lokalno"
+
+#: src/remmina_ftp_client.c:1042
+msgid "Progress"
+msgstr "Napredek"
+
+#: src/remmina_plugin_manager.c:88 src/remmina_file_editor.c:2337
+msgid "Protocol"
+msgstr "Protokol"
+
+#: src/remmina_plugin_manager.c:88
+msgid "Entry"
+msgstr "Vnos"
+
+#: src/remmina_plugin_manager.c:88
+msgid "File"
+msgstr "Datoteka"
+
+#: src/remmina_plugin_manager.c:88
+msgid "Tool"
+msgstr "Orodje"
+
+#: src/remmina_plugin_manager.c:88
+msgid "Preference"
+msgstr "Možnosti"
+
+#: src/remmina_plugin_manager.c:88
+msgid "Secret"
+msgstr "Skrivnost"
+
+#: src/remmina_plugin_manager.c:88
+msgid "Language Wrapper"
+msgstr "Ovoj za druge programske jezike"
+
+#: src/remmina_plugin_manager.c:790
+msgid "Plugin Download"
+msgstr "Prenos vtičnika"
+
+#: src/remmina_plugin_manager.c:1396 data/ui/remmina_main.glade:340
+msgid "Plugins"
+msgstr "Vtičniki"
+
+#: src/remmina_plugin_manager.c:1396
+msgid "_Download"
+msgstr "_Prenesi"
+
+#: src/remmina_plugin_manager.c:1435
+msgid "Install"
+msgstr "Namesti"
+
+#: src/remmina_plugin_manager.c:1442 src/remmina_plugin_manager.c:1447
+#: src/remmina_file_editor.c:2269 data/ui/remmina_bug_report.glade:128
+#: data/ui/remmina_main.glade:476
+msgid "Name"
+msgstr "Ime"
+
+#: src/remmina_plugin_manager.c:1453 src/remmina_plugin_manager.c:1458
+msgid "Type"
+msgstr "Vrsta"
+
+#: src/remmina_plugin_manager.c:1464 src/remmina_plugin_manager.c:1469
+msgid "Description"
+msgstr "Opis"
+
+#: src/remmina_plugin_manager.c:1476 src/remmina_plugin_manager.c:1481
+msgid "Version"
+msgstr "Različica"
+
+#: src/remmina_mpchange.c:263
+msgid "The passwords do not match"
+msgstr "Gesla se ne ujemajo"
+
+#: src/remmina_mpchange.c:276
+msgid "The Gateway passwords do not match"
+msgstr "Gesla vrat se ne ujemajo"
+
+#: src/remmina_mpchange.c:290
+msgid "Resetting passwords, please wait…"
+msgstr "Ponastavljanje gesel, prosimo počakajte…"
+
+#: src/remmina_mpchange.c:381
+msgid "The multi password changer requires a secrecy plugin.\n"
+msgstr "Večkratni menjalnik gesel zahteva vtičnik za varovanje podatkov.\n"
+
+#: src/remmina_mpchange.c:384
+msgid "The multi password changer requires a secrecy service.\n"
+msgstr "Večkratni menjalnik gesel zahteva storitev za varovanje podatkov.\n"
+
+#: src/remmina_mpchange.c:479
+#, c-format
+msgid "%d password changed."
+msgid_plural "%d passwords changed."
+msgstr[0] "%d gesel je spremenjenih."
+msgstr[1] "%d geslo je spremenjeno."
+msgstr[2] "%d gesli sta spremenjeni."
+msgstr[3] "%d gesla so spremenjena."
+
+#. TRANSLATORS: translator-credits should be replaced with a formatted list of translators in your own language
+#: src/remmina_about.c:53
+msgid "translator-credits"
+msgstr ""
+"Launchpad Contributions:\n"
+"  Aleš Grm https://launchpad.net/~alesito85\n"
+"  Andrej Znidarsic https://launchpad.net/~andrej.znidarsic\n"
+"  Damir Jerovšek https://launchpad.net/~jierro\n"
+"  Dražen Matešić https://launchpad.net/~crazylemon\n"
+"  Martin Srebotnjak https://launchpad.net/~miles"
+
+#: src/remmina_protocol_widget.c:329
+msgid "Executing external commands…"
+msgstr "Izvajanje zunanjih ukazov …"
+
+#. TRANSLATORS: “%s” is a placeholder for the connection profile name
+#: src/remmina_protocol_widget.c:340
+#, c-format
+msgid "Connecting to “%s”…"
+msgstr "Povezovanje na »%s« …"
+
+#. TRANSLATORS: “%s” is a placeholder for an hostname or an IP address.
+#: src/remmina_protocol_widget.c:968 src/remmina_protocol_widget.c:1152
+#, c-format
+msgid "Connecting to “%s” via SSH…"
+msgstr "Povezovanje na »%s« preko SSH …"
+
+#. TRANSLATORS: “%i” is a placeholder for a TCP port number.
+#: src/remmina_protocol_widget.c:1254
+#, c-format
+msgid "Awaiting incoming SSH connection on port %i…"
+msgstr "Čakanje na dohodno povezavo SSH na vratih %i …"
+
+#: src/remmina_protocol_widget.c:1307
+#, c-format
+msgid "The “%s” command is not available on the SSH server."
+msgstr "Ukaz »%s« ni bil najden na strežniku SSH."
+
+#: src/remmina_protocol_widget.c:1312
+#, c-format
+msgid "Could not run the “%s” command on the SSH server (status = %i)."
+msgstr "Ukaza »%s« na strežniku SSH ni bilo mogoče izvesti (stanje = %i)."
+
+#. TRANSLATORS: %s is a placeholder for an error message
+#: src/remmina_protocol_widget.c:1320
+#, c-format
+msgid "Could not run command. %s"
+msgstr "Ukaza ni bilo mogoče izvesti. %s"
+
+#. TRANSLATORS: “%s” is a placeholder for a hostname or IP address.
+#: src/remmina_protocol_widget.c:1390
+#, c-format
+msgid "Connecting to %s via SSH…"
+msgstr "Povezovanje na %s prek SSH …"
+
+#: src/remmina_protocol_widget.c:1810
+msgid "Type in SSH username and password."
+msgstr "Vnesite uporabniško ime in geslo za SSH."
+
+#: src/remmina_protocol_widget.c:1865 src/remmina_protocol_widget.c:1897
+msgid "Fingerprint automatically accepted"
+msgstr "Prstni odtis je samodejno sprejet"
+
+#. TRANSLATORS: The user is asked to verify a new SSL certificate.
+#: src/remmina_protocol_widget.c:1873
+msgid "Certificate details:"
+msgstr "Podrobnosti potrdila:"
+
+#. TRANSLATORS: An SSL certificate subject is usually the remote server the user connect to.
+#: src/remmina_protocol_widget.c:1875 src/remmina_protocol_widget.c:1907
+msgid "Subject:"
+msgstr "Zadeva:"
+
+#. TRANSLATORS: The name or email of the entity that have issued the SSL certificate
+#: src/remmina_protocol_widget.c:1877 src/remmina_protocol_widget.c:1909
+msgid "Issuer:"
+msgstr "Izdajatelj:"
+
+#. TRANSLATORS: An SSL certificate fingerprint, is a hash of a certificate calculated on all certificate's data and its signature.
+#: src/remmina_protocol_widget.c:1879
+msgid "Fingerprint:"
+msgstr "Prstni odtis:"
+
+#. TRANSLATORS: The user is asked to accept or refuse a new SSL certificate.
+#: src/remmina_protocol_widget.c:1881
+msgid "Accept certificate?"
+msgstr "Sprejmem potrdilo?"
+
+#. TRANSLATORS: The user is asked to verify a new SSL certificate.
+#: src/remmina_protocol_widget.c:1905
+msgid "The certificate changed! Details:"
+msgstr "Potrdilo se je spremenilo! Podrobnosti:"
+
+#. TRANSLATORS: An SSL certificate fingerprint, is a hash of a certificate calculated on all certificate's data and its signature.
+#: src/remmina_protocol_widget.c:1911
+msgid "Old fingerprint:"
+msgstr "Star prstni odtis:"
+
+#. TRANSLATORS: An SSL certificate fingerprint, is a hash of a certificate calculated on all certificate's data and its signature.
+#: src/remmina_protocol_widget.c:1913
+msgid "New fingerprint:"
+msgstr "Nov prstni odtis:"
+
+#. TRANSLATORS: The user is asked to accept or refuse a new SSL certificate.
+#: src/remmina_protocol_widget.c:1915
+msgid "Accept changed certificate?"
+msgstr "Ali sprejmete spremenjeno potrdilo?"
+
+#. TRANSLATORS: “%i” is a placeholder for a port number. “%s”  is a placeholder for a protocol name (VNC).
+#: src/remmina_protocol_widget.c:2058
+#, c-format
+msgid "Listening on port %i for an incoming %s connection…"
+msgstr "Poslušanje na vratih %i za vhodne povezave %s…"
+
+#: src/remmina_protocol_widget.c:2083
+msgid "Could not authenticate, attempting reconnection…"
+msgstr "Preverjanje pristnosti ni uspelo, poskus ponovne povezave …"
+
+#: src/remmina_protocol_widget.c:2146 src/remmina_file_editor.c:473
+#: src/remmina_file_editor.c:1538 data/ui/remmina_main.glade:528
+msgid "Server"
+msgstr "Strežnik"
+
+#. TRANSLATORS: “%s” is a placeholder for a protocol name, like “RDP”.
+#: src/remmina_protocol_widget.c:2164
+#, c-format
+msgid "Install the %s protocol plugin first."
+msgstr "Najprej namestite vtičnik za protokol %s."
+
+#: src/remmina_main.c:768
+msgid "The latest successful connection attempt, or a pre-computed date"
+msgstr "Zadnji uspešen poskus povezave ali vnaprej izračunan datum"
+
+#: src/remmina_main.c:770
+#, c-format
+msgid "Total %i item."
+msgid_plural "Total %i items."
+msgstr[0] "Skupno %i povezav."
+msgstr[1] "Skupno %i povezava."
+msgstr[2] "Skupno %i povezavi."
+msgstr[3] "Skupno %i povezave."
+
+#: src/remmina_main.c:778
+msgid "Network status: fully online"
+msgstr "Stanje omrežja: v celoti na voljo"
+
+#: src/remmina_main.c:781
+msgid "Network status: offline"
+msgstr "Stanje omrežja: brez povezave"
+
+#: src/remmina_main.c:1059
+#, c-format
+msgid "Are you sure you want to delete “%s”?"
+msgstr "Ste prepričani, da želite izbrisati »%s«?"
+
+#: src/remmina_main.c:1088
+msgid "Failed to load files!"
+msgstr "Datotek ni bilo mogoče naložiti!"
+
+#: src/remmina_main.c:1159
+msgid "Are you sure you want to delete the selected files?"
+msgstr "Ali ste prepričani, da želite izbrisati izbrane datoteke?"
+
+#: src/remmina_main.c:1170
+msgid "Failed to delete files!"
+msgstr "Datotek ni bilo mogoče izbrisati!"
+
+#: src/remmina_main.c:1353
+#, c-format
+msgid ""
+"Unable to import:\n"
+"%s"
+msgstr ""
+"Ni bilo mogoče uvoziti:\n"
+"%s"
+
+#: src/remmina_main.c:1381
+msgid "RDP Files"
+msgstr "Datoteke RDP"
+
+#: src/remmina_main.c:1390
+msgid "Virt-Viewer Files"
+msgstr "Datoteke Virt-Viewer"
+
+#: src/remmina_main.c:1395
+msgid "All Files"
+msgstr "Vse datoteke"
+
+#: src/remmina_main.c:1405 src/remmina_main.c:1406
+#: src/remmina_file_editor.c:962 data/ui/remmina_main.glade:320
+msgid "Import"
+msgstr "Uvozi"
+
+#: src/remmina_main.c:1439
+msgid "Select the connection profile."
+msgstr "Izberite profil povezave."
+
+#: src/remmina_main.c:1448
+msgid "Remmina couldn't export."
+msgstr "Remmina ni mogla izvoziti."
+
+#: src/remmina_main.c:1457 src/remmina_file_editor.c:2153
+msgid "_Save"
+msgstr "_Shrani"
+
+#: src/remmina_main.c:1470
+msgid "This protocol does not support exporting."
+msgstr "Ta protokol ne podpira izvažanja."
+
+#: src/remmina_main.c:1802
+msgid "Remmina Remote Desktop Client"
+msgstr "Odjemalec oddaljenih namizij Remmina"
+
+#: src/remmina_main.c:1804
+msgid "Remmina Kiosk"
+msgstr "Kiosk Remmina"
+
+#: src/remmina_file_editor.c:61
+msgid ""
+"<big>Supported formats\n"
+"• server\n"
+"• server[:port]\n"
+"VNC additional formats\n"
+"• ID:repeater ID number\n"
+"• unix:///path/socket.sock</big>"
+msgstr ""
+"<big>Podprti formati\n"
+"• strežnik\n"
+"• strežnik[:vrata]\n"
+"Dodatni formati VNC\n"
+"• ID:ponovljiva številka ID\n"
+"• unix:///pot/vtičnica.sock</big>"
+
+#: src/remmina_file_editor.c:70
+msgid ""
+"<big>• command in PATH args %h\n"
+"• /path/to/foo -options %h %u\n"
+"• %h is substituted with the server name\n"
+"• %t is substituted with the SSH server name\n"
+"• %u is substituted with the username\n"
+"• %U is substituted with the SSH username\n"
+"• %p is substituted with Remmina profile name\n"
+"• %g is substituted with Remmina profile group name\n"
+"• %d is substituted with local date and time in ISO 8601 format\n"
+"Do not run in background if you want the command to be executed before "
+"connecting.\n"
+"</big>"
+msgstr ""
+"<big>• ukaz v argumentih PATH %h\n"
+"• /pot/do/ukaza -možnosti %h %u\n"
+"• %h se zamenja z imenom strežnika\n"
+"• %t se zamenja z imenom strežnika SSH\n"
+"• %u se zamenja z uporabniškim imenom\n"
+"• %U se zamenja z uporabniškim imenom SSH\n"
+"• %p se zamenja z imenom profila Remmina\n"
+"• %g se zamenja z imenom skupine profila Remmina\n"
+"• %d se zamenja z lokalnim datumom in časom v obliki ISO 8601\n"
+"Ne zaženite v ozadju, če želite, da se ukaz izvede pred povezovanjem.\n"
+"</big>"
+
+#: src/remmina_file_editor.c:84
+msgid ""
+"<big>Supported formats\n"
+"• server\n"
+"• server[:port]\n"
+"• username@server[:port] (SSH protocol only)</big>"
+msgstr ""
+"<big>Podprti formati\n"
+"• strežnik\n"
+"• strežnik[:vrata]\n"
+"• uporabniškoime@strežnik[:vrata] (samo protokol SSH)</big>"
+
+#: src/remmina_file_editor.c:174
+msgid "Input is invalid."
+msgstr "Vnos ni veljaven."
+
+#: src/remmina_file_editor.c:252
+msgid "Choose a Remote Desktop Server"
+msgstr "Izberi strežnik oddaljenega namizja"
+
+#: src/remmina_file_editor.c:497
+#, c-format
+msgid "Browse the network to find a %s server"
+msgstr "Prebrskaj omrežje za iskanje strežnika %s"
+
+#: src/remmina_file_editor.c:569 src/remmina_pref_dialog.c:98
+msgid "Resolutions"
+msgstr "Ločljivosti"
+
+#: src/remmina_file_editor.c:569 src/remmina_pref_dialog.c:98
+msgid "Configure the available resolutions"
+msgstr "Nastavljanje možnih ločljivosti"
+
+#: src/remmina_file_editor.c:605
+msgid "Resolution"
+msgstr "Ločljivost"
+
+#: src/remmina_file_editor.c:612
+msgid "Use initial window size"
+msgstr "Uporabi začetno velikost okna"
+
+#: src/remmina_file_editor.c:616
+msgid "Use client resolution"
+msgstr "Uporabi ločljivost odjemalca"
+
+#: src/remmina_file_editor.c:627 src/remmina_file_editor.c:1511
+msgid "Custom"
+msgstr "Po meri"
+
+#: src/remmina_file_editor.c:666
+msgid "Assistance Mode"
+msgstr "Način pomoči"
+
+#: src/remmina_file_editor.c:957
+msgid "Save to..."
+msgstr "Shrani v ..."
+
+#: src/remmina_file_editor.c:958
+msgid "Save"
+msgstr "Shrani"
+
+#: src/remmina_file_editor.c:961
+msgid "Open ssh tunnel config"
+msgstr "Odpri nastavitev ssh tunela"
+
+#: src/remmina_file_editor.c:970
+msgid "Remmina Files"
+msgstr "Datoteke Remmina"
+
+#: src/remmina_file_editor.c:973
+msgid "ssh_export.remssh"
+msgstr "ssh_export.remssh"
+
+#: src/remmina_file_editor.c:1288
+msgid "Keyboard mapping"
+msgstr "Preslikave tipkovnice"
+
+#: src/remmina_file_editor.c:1418
+msgid "Behavior"
+msgstr "Vedenje"
+
+#: src/remmina_file_editor.c:1421
+msgid "Execute a Command"
+msgstr "Izvedi ukaz"
+
+#: src/remmina_file_editor.c:1433
+msgid "Before connecting"
+msgstr "Pred povezavo"
+
+#: src/remmina_file_editor.c:1435
+msgid "command %h %u %t %U %p %g --option"
+msgstr "ukaz %h %u %t %U %p %g --option"
+
+#: src/remmina_file_editor.c:1440
+msgid "After connecting"
+msgstr "Po povezavi"
+
+#: src/remmina_file_editor.c:1442
+msgid "/path/to/command -opt1 arg %h %u %t -opt2 %U %p %g"
+msgstr "/pot/do/ukaza -opcija1 param %h %u %t -opcijat2 %U %p %g"
+
+#: src/remmina_file_editor.c:1446
+msgid "Start-up"
+msgstr "Zagon"
+
+#: src/remmina_file_editor.c:1449
+msgid "Auto-start this profile"
+msgstr "Samodejno zaženi ta profil"
+
+#: src/remmina_file_editor.c:1453
+msgid "Connection profile security"
+msgstr "Varnost profila povezave"
+
+#: src/remmina_file_editor.c:1456
+msgid "Require password to connect or edit the profile"
+msgstr "Za povezavo ali urejanje profila je potrebno geslo"
+
+#: src/remmina_file_editor.c:1460
+msgid "Unexpected disconnect"
+msgstr "Nepričakovana prekinitev povezave"
+
+#: src/remmina_file_editor.c:1463
+msgid "Keep window from closing if not disconnected by Remmina"
+msgstr "Prepreči zapiranje okna, če Remmina ni prekinila povezave"
+
+#: src/remmina_file_editor.c:1484
+msgid "SSH Tunnel"
+msgstr "Tunel SSH"
+
+#: src/remmina_file_editor.c:1485
+msgid "Enable SSH tunnel"
+msgstr "Vključi SSH tunel"
+
+#: src/remmina_file_editor.c:1492
+msgid "Tunnel via loopback address"
+msgstr "Preusmeri preko lokalnega naslova"
+
+#: src/remmina_file_editor.c:1502
+#, c-format
+msgid "Same server at port %i"
+msgstr "Isti strežnik na vratih %i"
+
+#: src/remmina_file_editor.c:1527
+msgid "Command arguments"
+msgstr "Argumenti ukaza"
+
+#: src/remmina_file_editor.c:1528
+msgid ""
+"Overrides all other options\n"
+"All options may not be supported\n"
+"Only accepts flag-argurment pairs\n"
+"Example: <-l username -p port>\n"
+"<-l user localhost> would not set localhost as there is no flag"
+msgstr ""
+"Preglasi vse druge možnosti\n"
+"Vse možnosti morda niso podprte\n"
+"Sprejema le pare zastavica-argument\n"
+"Primer: <-l uporabniško_ime -p vrata>\n"
+"<-l uporabnik localhost> ne nastavi localhost, saj ta zastavica ne obstaja"
+
+#: src/remmina_file_editor.c:1559 plugins/rdp/rdp_plugin.c:3286
+msgid "Start-up path"
+msgstr "Zagonska pot"
+
+#: src/remmina_file_editor.c:1568
+msgid "SSH Authentication"
+msgstr "SSH preverjanje pristnosti"
+
+#: src/remmina_file_editor.c:1595
+msgid "SSH private key file"
+msgstr "Datoteka zasebnega ključa SSH"
+
+#: src/remmina_file_editor.c:1640
+msgid "SSH Command"
+msgstr "Ukaz SSH"
+
+#: src/remmina_file_editor.c:1644
+msgid "Startup command"
+msgstr "Zagonski ukaz"
+
+#: src/remmina_file_editor.c:1651
+msgid "Export ssh tunnel settings"
+msgstr "Izvozi nastavitve ssh tunela"
+
+#: src/remmina_file_editor.c:1657
+msgid "Import ssh tunnel settings"
+msgstr "Uvozi nastavitve ssh tunela"
+
+#: src/remmina_file_editor.c:1692
+msgid "Basic"
+msgstr "Osnovno"
+
+#: src/remmina_file_editor.c:1698
+msgid "Advanced"
+msgstr "Napredno"
+
+#: src/remmina_file_editor.c:1709 data/ui/remmina_main.glade:542
+msgid "Notes"
+msgstr "Opombe"
+
+#: src/remmina_file_editor.c:1783
+#, c-format
+msgid "(%s: %i): Can't validate setting '%s' since 'value' or 'gfe' are NULL!"
+msgstr ""
+"(%s: %i): Nastavitve »%s« ni mogoče preveriti, ker sta »value« ali »gfe« "
+"NULL!"
+
+#: src/remmina_file_editor.c:1787
+#, c-format
+msgid ""
+"(%s: %i): Can't validate user input since 'setting_name_to_validate', "
+"'value' or 'gfe' are NULL!"
+msgstr ""
+"(%s: %i): Uporabniškega vnosa ni mogoče preveriti, ker so "
+"»setting_name_to_validate«, »value« ali »gfe« NULL!"
+
+#. TRANSLATORS: Meta-error. Shouldn't be visible.
+#: src/remmina_file_editor.c:1791 plugins/x2go/x2go_plugin.c:2501
+#: plugins/x2go/x2go_plugin.c:3151
+msgid "Internal error."
+msgstr "Notranja napaka."
+
+#: src/remmina_file_editor.c:2029 src/remmina_file_editor.c:2065
+#: src/remmina_file_editor.c:2086 src/remmina_file_editor.c:2109
+#, c-format
+msgid "Couldn't validate user input. %s"
+msgstr "Uporabniškega vnosa ni bilo mogoče preveriti. %s"
+
+#: src/remmina_file_editor.c:2053
+msgid "Default settings saved."
+msgstr "Privzete nastavitve shranjene."
+
+#: src/remmina_file_editor.c:2143
+msgid "Remote Connection Profile"
+msgstr "Profil oddaljene povezave"
+
+#: src/remmina_file_editor.c:2149
+msgid "Save as Default"
+msgstr "Shrani kot privzeto"
+
+#: src/remmina_file_editor.c:2150
+msgid "Use the current settings as the default for all new connection profiles"
+msgstr "Uporabi trenutne nastavitve kot privzete za vse nove profile povezav"
+
+#: src/remmina_file_editor.c:2158 data/ui/remmina_main.glade:161
+#: data/ui/remmina_main.glade:262
+msgid "Connect"
+msgstr "Poveži"
+
+#: src/remmina_file_editor.c:2161
+msgid "_Save and Connect"
+msgstr "Shrani _in poveži"
+
+#: src/remmina_file_editor.c:2283
+msgid "Quick Connect"
+msgstr "Hitro poveži"
+
+#: src/remmina_file_editor.c:2307
+#, c-format
+msgid "Use '%s' as subgroup delimiter"
+msgstr "Uporabi '%s' kot ločilo podskupin"
+
+#: src/remmina_file_editor.c:2312 data/ui/remmina_main.glade:512
+msgid "Labels"
+msgstr "Oznake"
+
+#: src/remmina_file_editor.c:2326
+msgid "Label1,Label2"
+msgstr "Oznaka1,Oznaka2"
+
+#: src/remmina_file_editor.c:2398 src/remmina_file_editor.c:2417
+#, c-format
+msgid "Could not find the file “%s”."
+msgstr "Datoteke »%s« ni bilo mogoče najti."
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:102
+msgid "Show 'About'"
+msgstr "Prikaži »O programu«"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:104
+msgid ""
+"Connect either to a desktop described in a file (.remmina or a filetype "
+"supported by a plugin) or a supported URI (RDP, VNC, SSH, HTTP, HTTPS or "
+"SPICE)"
+msgstr ""
+"Poveži se z namizjem, ki je opisano v datoteki (.remmina ali vrsti datoteke, "
+"ki jo podpira vtičnik), ali s podprtim URI (RDP, VNC, SSH ali SPICE)"
+
+#: src/remmina.c:104 src/remmina.c:106 src/remmina.c:108
+msgid "FILE"
+msgstr "DATOTEKA"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:106
+msgid ""
+"Connect to a desktop described in a file (.remmina or a filetype supported "
+"by a plugin)"
+msgstr ""
+"Poveži se z namizjem, opisanim v datoteki (.remmina ali vrsta datoteke, ki "
+"jo podpira vtičnik)"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:108
+msgid ""
+"Edit desktop connection described in file (.remmina or a filetype supported "
+"by plugin)"
+msgstr ""
+"Uredi povezavo z namizjem, opisano v datoteki (.remmina ali vrsta datoteke, "
+"ki jo podpira vtičnik)"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:111
+msgid "Start in kiosk mode"
+msgstr "Zaženi v načinu kioska"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:113
+msgid "Create new connection profile"
+msgstr "Ustvari nov profil povezave"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:115
+msgid "Show preferences"
+msgstr "Prikaži lastnosti"
+
+#: src/remmina.c:115
+msgid "TABINDEX"
+msgstr "INDEKS ZAVIHKA"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:122
+msgid "Quit"
+msgstr "Izhod"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:124
+msgid "Use default server name (for --new)"
+msgstr "Uporabi privzeto ime strežnika (za --new)"
+
+#: src/remmina.c:124
+msgid "SERVER"
+msgstr "STREŽNIK"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:126
+msgid "Use default protocol (for --new)"
+msgstr "Uporabi privzet protokol (za --new)"
+
+#: src/remmina.c:126
+msgid "PROTOCOL"
+msgstr "PROTOKOL"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:128
+msgid "Start in tray"
+msgstr "Zaženi v sistemski vrstici"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:130
+msgid "Show the application version"
+msgstr "Prikaži različico aplikacije"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:132
+msgid "Show version of the application and its plugins"
+msgstr "Prikaži različico aplikacije in njenih vtičnikov"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:134
+msgid "Modify connection profile (requires --set-option)"
+msgstr "Uredi profil povezave (zahteva --set-option)"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:136
+msgid "Set one or more profile settings, to be used with --update-profile"
+msgstr "Nastavite eno ali več nastavitev profila za uporabo z --update-profile"
+
+#: src/remmina.c:137
+msgid "Encrypt a password"
+msgstr "Šifriraj geslo"
+
+#: src/remmina.c:138
+msgid "Disable news"
+msgstr "Onemogoči novice"
+
+#: src/remmina.c:139
+msgid "Disable stats"
+msgstr "Onemogoči statistiko"
+
+#: src/remmina.c:140
+msgid "Disable toolbar"
+msgstr "Onemogoči orodno vrstico"
+
+#: src/remmina.c:141
+msgid "Enable fullscreen"
+msgstr "Omogoči celozaslonski način"
+
+#: src/remmina.c:142
+msgid ""
+"Enable extra hardening (disable closing confirmation, disable unsafe "
+"shortcut keys, hide tabs, hide search bar)"
+msgstr ""
+"Omogoči dodatno utrjevanje (onemogoči potrditev zapiranja, onemogoči nevarne "
+"bližnjice, skrij zavihke, skrij iskalno vrstico)"
+
+#: src/remmina.c:143
+msgid "Disable tray icon"
+msgstr "Onemogoči ikono v sistemski vrstici"
+
+#. TRANSLATORS:
+#. * This link should point to a resource explaining how to get Remmina
+#. * to log more verbose statements.
+#.
+#: src/remmina.c:391
+msgid ""
+"Remmina does not log all output statements. Turn on more verbose output by "
+"using \"G_MESSAGES_DEBUG=remmina\" as an environment variable.\n"
+"More info available on the Remmina wiki at:\n"
+"https://gitlab.com/Remmina/Remmina/-/wikis/Usage/Remmina-debugging"
+msgstr ""
+"Remmina ne beleži vseh izhodnih izjav. Podrobnejši izpis vklopite z uporabo "
+"okoljske spremenljivke »G_MESSAGES_DEBUG=remmina«.\n"
+"Več informacij je na voljo na wikiju Remmina na naslovu:\n"
+"https://gitlab.com/Remmina/Remmina/-/wikis/Usage/Remmina-debugging"
+
+#. TRANSLATORS: Shown in terminal. Do not use characters that may be not supported on a terminal
+#: src/remmina.c:445
+msgid "- or protocol://username:encryptedpassword@host:port"
+msgstr "- ali protokol://uporabniškoime:šifriranogeslo@gostitelj:vrata"
+
+#: src/remmina.c:448
+#, c-format
+msgid ""
+"Examples:\n"
+"To connect using an existing connection profile, use:\n"
+"\n"
+"\tremmina -c FILE.remmina\n"
+"\n"
+"To quick connect using a URI:\n"
+"\n"
+"\tremmina -c rdp://username@server\n"
+"\tremmina -c rdp://domain\\\\username@server\n"
+"\tremmina -c vnc://username@server\n"
+"\tremmina -c vnc://server?VncUsername=username\n"
+"\tremmina -c ssh://user@server\n"
+"\tremmina -c spice://server\n"
+"\tremmina -c https://example.com\n"
+"\n"
+"To quick connect and name the connection\n"
+"\n"
+"\tremmina -c ssh://user@server%connection_name\n"
+"\n"
+"To quick connect using a URI along with an encrypted password:\n"
+"\n"
+"\tremmina -c rdp://username:encrypted-password@server\n"
+"\n"
+"\tremmina -c vnc://username:encrypted-password@server\n"
+"\tremmina -c vnc://server?VncUsername=username\\&VncPassword=encrypted-"
+"password\n"
+"\n"
+"To encrypt a password for use with a URI:\n"
+"\n"
+"\tremmina --encrypt-password\n"
+"\n"
+"To update username and password and set a different resolution mode of a "
+"Remmina connection profile, use:\n"
+"\n"
+"\techo \"username\\napassword\" | remmina --update-profile /PATH/TO/"
+"FOO.remmina --set-option username --set-option resolution_mode=2 --set-"
+"option password\n"
+msgstr ""
+"Primeri:\n"
+"Če želite vzpostaviti povezavo z obstoječim profilom povezave, uporabite:\n"
+"\n"
+"\tremmina -c FILE.remmina\n"
+"\n"
+"Za hitro povezavo z uporabo URI:\n"
+"\n"
+"\tremmina -c rdp://username@server\n"
+"\tremmina -c rdp://domain\\\\username@server\n"
+"\tremmina -c vnc://username@server\n"
+"\tremmina -c vnc://server?VncUsername=username\n"
+"\tremmina -c ssh://user@server\n"
+"\tremmina -c spice://server\n"
+"\tremmina -c https://example.com\n"
+"\n"
+"Za hitro vzpostavitev povezave in poimenovanje povezave\n"
+"\n"
+"\tremmina -c ssh://user@server%connection_name\n"
+"\n"
+"Za hitro povezavo z uporabo URI skupaj s šifriranim geslom:\n"
+"\n"
+"\tremmina -c rdp://username:encrypted-password@server\n"
+"\n"
+"\tremmina -c vnc://username:encrypted-password@server\n"
+"\tremmina -c vnc://server?VncUsername=username\\&VncPassword=encrypted-"
+"password\n"
+"\n"
+"Šifriranje gesla za uporabo z URI:\n"
+"\n"
+"\tremmina --encrypt-password\n"
+"\n"
+"Za posodobitev uporabniškega imena in gesla ter nastavitev drugačnega načina "
+"ločljivosti povezovalnega profila Remmina uporabite:\n"
+"\n"
+"\techo \"username\\napassword\" | remmina --update-profile /PATH/TO/"
+"FOO.remmina --set-option username --set-option resolution_mode=2 --set-"
+"option password\n"
+
+#. TRANSLATORS: The placeholder %s is a directory path
+#: src/remmina_sftp_client.c:176
+#, c-format
+msgid "Could not create the folder “%s”."
+msgstr "Mape »%s« ni bilo mogoče ustvariti."
+
+#. TRANSLATORS: The placeholder %s is a file path
+#: src/remmina_sftp_client.c:184 src/remmina_sftp_client.c:205
+#, c-format
+msgid "Could not create the file “%s”."
+msgstr "Datoteke »%s« ni bilo mogoče ustvariti."
+
+#. TRANSLATORS: The placeholders %s are a file path, and an error message.
+#: src/remmina_sftp_client.c:223
+#, c-format
+msgid "Could not open the file “%s” on the server. %s"
+msgstr "Datoteke »%s« ni mogoče odpreti na strežniku. %s"
+
+#: src/remmina_sftp_client.c:245
+#, c-format
+msgid "Could not save the file “%s”."
+msgstr "Datoteke »%s« ni bilo mogoče shraniti."
+
+#: src/remmina_sftp_client.c:294 src/remmina_sftp_client.c:710
+#: src/remmina_sftp_client.c:785
+#, c-format
+msgid "Could not open the folder “%s”. %s"
+msgstr "Mape »%s« ni bilo mogoče odpreti. %s"
+
+#: src/remmina_sftp_client.c:398
+#, c-format
+msgid "Could not create the folder “%s” on the server. %s"
+msgstr "Mape »%s« na strežniku ni bilo mogoče ustvariti. %s"
+
+#: src/remmina_sftp_client.c:426 src/remmina_sftp_client.c:448
+#, c-format
+msgid "Could not create the file “%s” on the server. %s"
+msgstr "Datoteke »%s« na strežniku ni bilo mogoče ustvariti. %s"
+
+#: src/remmina_sftp_client.c:469
+#, c-format
+msgid "Could not open the file “%s”."
+msgstr "Datoteke »%s« ni bilo mogoče odpreti."
+
+#: src/remmina_sftp_client.c:489
+#, c-format
+msgid "Could not write to the file “%s” on the server. %s"
+msgstr "V datoteko »%s« na strežniku ni bilo mogoče pisati. %s"
+
+#: src/remmina_sftp_client.c:727
+#, c-format
+msgid "Could not read from the folder. %s"
+msgstr "Ni bilo mogoče brati iz mape. %s"
+
+#: src/remmina_sftp_client.c:848
+msgid "Are you sure you want to cancel the file transfer in progress?"
+msgstr "Ali ste prepričani, da želite prekiniti prenos datotek, ki je v teku?"
+
+#: src/remmina_sftp_client.c:882
+#, c-format
+msgid "Could not delete “%s”. %s"
+msgstr "Elementa »%s« ni bilo mogoče izbrisati. %s"
+
+#: src/remmina_sftp_client.c:967
+msgid "The file exists already"
+msgstr "Datoteka že obstaja"
+
+#: src/remmina_sftp_client.c:970
+msgid "Resume"
+msgstr "Nadaljuj"
+
+#: src/remmina_sftp_client.c:971
+msgid "Overwrite"
+msgstr "Prepiši"
+
+#: src/remmina_sftp_client.c:989
+msgid "The following file already exists in the target folder:"
+msgstr "Naslednja datoteka že obstaja v ciljni mapi:"
+
+#: src/rcw.c:692
+#, c-format
+msgid ""
+"Are you sure you want to close %i active connections in the current window?"
+msgstr ""
+"Ali ste prepričani, da želite zapreti toliko aktivnih povezav v trenutnem "
+"oknu: %i?"
+
+#: src/rcw.c:702
+msgid "Are you sure you want to close this last active connection?"
+msgstr "Ali ste prepričani, da želite zapreti to zadnjo aktivno povezavo?"
+
+#: src/rcw.c:1464
+msgid "Viewport fullscreen mode"
+msgstr "Okno v celozaslonskem načinu"
+
+#: src/rcw.c:1472 data/ui/remmina_preferences.glade:692
+msgid "Scrolled fullscreen"
+msgstr "Drsni celozaslonski način"
+
+#: src/rcw.c:1558
+msgid "Keep aspect ratio when scaled"
+msgstr "Ohrani razmerje stranic pri prilagajanju velikosti"
+
+#: src/rcw.c:1566
+msgid "Fill client window when scaled"
+msgstr "Zapolni okno odjemalca pri prilagajanju velikosti"
+
+#: src/rcw.c:2118 src/remmina_pref_dialog.c:126
+#: data/ui/remmina_preferences.glade:190 data/ui/remmina_preferences.glade:200
+msgid "Keystrokes"
+msgstr "Pritiski tipk"
+
+#: src/rcw.c:2141
+msgid "Send clipboard content as keystrokes"
+msgstr "Pošlji vsebino odložišča kot pritiske tipk"
+
+#: src/rcw.c:2143
+msgid ""
+"CAUTION: Pasted text will be sent as a sequence of key-codes as if typed on "
+"your local keyboard.\n"
+"\n"
+"  • For best results use same keyboard settings for both, client and "
+"server.\n"
+"\n"
+"  • If client-keyboard is different from server-keyboard the received text "
+"can contain wrong or erroneous characters.\n"
+"\n"
+"  • Unicode characters and other special characters that can't be translated "
+"to local key-codes won’t be sent to the server.\n"
+"\n"
+msgstr ""
+"POZOR: Prilepljeno besedilo bo poslano kot zaporedje kod tipk, kot bi ga "
+"tipkali na lokalni tipkovnici.\n"
+"\n"
+"  • Za najboljše rezultate uporabite enake nastavitve tipkovnice za "
+"odjemalca in strežnik.\n"
+"\n"
+"  • Če se tipkovnica odjemalca razlikuje od tipkovnice strežnika, lahko "
+"prejeto besedilo vsebuje napačne ali pomanjkljive znake.\n"
+"\n"
+"  • Znaki Unicode in drugi posebni znaki, ki jih ni mogoče pretvoriti v "
+"lokalne kode tipk, ne bodo poslani na strežnik.\n"
+"\n"
+
+#: src/rcw.c:2259
+msgid "Turn off scaling to avoid screenshot distortion."
+msgstr ""
+"Izklopi prilagajanje velikosti, da preprečiš popačenje posnetkov zaslona."
+
+#: src/rcw.c:2317 plugins/www/www_plugin.c:859
+msgid "Screenshot taken"
+msgstr "Posnetek zaslona je narejen"
+
+#: src/rcw.c:2456
+msgid "_Menu"
+msgstr "_Meni"
+
+#: src/rcw.c:2457
+msgid "Menu"
+msgstr "Meni"
+
+#: src/rcw.c:2466
+msgid "Open the Remmina main window"
+msgstr "Odpri glavno okno Remmina"
+
+#: src/rcw.c:2476
+msgid "Duplicate current connection"
+msgstr "Podvoji trenutno povezavo"
+
+#: src/rcw.c:2493
+msgid "Resize the window to fit in remote resolution"
+msgstr ""
+"Spremeni velikost okna, da bo ustrezalo ločljivosti oddaljenega namizja"
+
+#: src/rcw.c:2504
+msgid "Toggle fullscreen mode"
+msgstr "Vključi celozaslonski način"
+
+#: src/rcw.c:2550 data/ui/remmina_preferences.glade:1537
+#: data/ui/remmina_preferences.glade:1547
+msgid "Multi monitor"
+msgstr "Več zaslonov"
+
+#: src/rcw.c:2566
+msgid "Toggle dynamic resolution update"
+msgstr "Preklopi dinamično posodabljanje ločljivosti"
+
+#: src/rcw.c:2576
+msgid "Toggle scaled mode"
+msgstr "Vključi prilagajanje velikosti"
+
+#: src/rcw.c:2586
+msgid "View only mode"
+msgstr "Način samo za ogled"
+
+#: src/rcw.c:2627 data/ui/remmina_preferences.glade:1271
+msgid "Switch tab pages"
+msgstr "Preklopi med zavihki"
+
+#: src/rcw.c:2637
+msgid "Grab all keyboard events"
+msgstr "Prevzemi vse dogodke tipkovnice"
+
+#: src/rcw.c:2654
+msgid "Preferences"
+msgstr "Lastnosti"
+
+#: src/rcw.c:2663
+msgid "_Tools"
+msgstr "_Orodja"
+
+#: src/rcw.c:2664 data/ui/remmina_main.glade:208
+msgid "Tools"
+msgstr "Orodja"
+
+#: src/rcw.c:2677 data/ui/remmina_preferences.glade:1472
+#: data/ui/remmina_preferences.glade:1482
+msgid "Screenshot"
+msgstr "Posnetek zaslona"
+
+#: src/rcw.c:2691 data/ui/remmina_preferences.glade:1379
+msgid "Minimize window"
+msgstr "Pomanjšaj okno"
+
+#: src/rcw.c:2701
+msgid "Reconnect"
+msgstr "Ponovno se poveži"
+
+#: src/rcw.c:2709 data/ui/remmina_preferences.glade:1410
+msgid "Disconnect"
+msgstr "Prekini povezavo"
+
+#: src/rcw.c:4677
+#, c-format
+msgid "The file “%s” is corrupted, unreadable, or could not be found."
+msgstr "Datoteka »%s« je poškodovana, neberljiva ali je ni mogoče najti."
+
+#. TRANSLATORS: This should be a link to the Remmina wiki page:
+#. TRANSLATORS: 'GtkSocket feature is not available'.
+#: src/rcw.c:4751
+msgid ""
+"https://gitlab.com/Remmina/Remmina/-/wikis/GtkSocket-feature-is-not-"
+"available-in-a-Wayland-session"
+msgstr ""
+"https://gitlab.com/Remmina/Remmina/-/wikis/GtkSocket-feature-is-not-"
+"available-in-a-Wayland-session"
+
+#: src/rcw.c:4900
+msgid ""
+"Warning: This plugin requires GtkSocket, but this feature is unavailable in "
+"a Wayland session."
+msgstr ""
+"Opozorilo: Ta vtičnik zahteva GtkSocket, vendar ta funkcija v seji Wayland "
+"ni na voljo."
+
+#. TRANSLATORS: This should be a link to the Remmina wiki page:
+#. 'GtkSocket feature is not available'.
+#: src/rcw.c:4906
+msgid ""
+"Plugins relying on GtkSocket can't run in a Wayland session.\n"
+"For more info and a possible workaround, please visit the Remmina wiki at:\n"
+"\n"
+"https://gitlab.com/Remmina/Remmina/-/wikis/GtkSocket-feature-is-not-"
+"available-in-a-Wayland-session"
+msgstr ""
+"Vtičniki, ki se zanašajo na GtkSocket, ne morejo delovati v seji Wayland.\n"
+"Za več informacij in morebitno rešitev obiščite Remmina wiki na naslovu:\n"
+"\n"
+"https://gitlab.com/Remmina/Remmina/-/wikis/GtkSocket-feature-is-not-"
+"available-in-a-Wayland-session"
+
+#: src/rcw.c:4920
+msgid "Open in web browser"
+msgstr "Odpri v spletnem brskalniku"
+
+#: src/remmina_chat_window.c:177
+#, c-format
+msgid "Chat with %s"
+msgstr "Klepetaj z osebo %s"
+
+#: src/remmina_chat_window.c:229
+msgid "_Send"
+msgstr "_Pošlji"
+
+#: src/remmina_chat_window.c:239
+msgid "_Clear"
+msgstr "_Počisti"
+
+#: src/remmina_pref_dialog.c:114
+msgid "Recent lists cleared."
+msgstr "Nedavni seznami so bili pobrisani."
+
+#: src/remmina_pref_dialog.c:126
+msgid "Configure the keystrokes"
+msgstr "Nastavljanje pritiskov na tipke"
+
+#. TRANSLATORS: Do not translate libsodium, is the name of a library
+#: src/remmina_pref_dialog.c:455
+msgid "libsodium >= 1.9.0 is required to use Primary Password"
+msgstr "Za uporabo primarnega gesla je potrebna knjižnica libsodium >= 1.9.0"
+
+#: src/remmina_pref_dialog.c:915
+msgid "Picking a terminal colouring file replaces the file: "
+msgstr "Izbira datoteke z barvno shemo terminala zamenja to datoteko: "
+
+#: src/remmina_pref_dialog.c:919
+msgid ""
+"This file contains the “Custom” terminal colour scheme selectable from the "
+"“Advanced” tab of terminal connections and editable in the “Terminal” tab in "
+"the settings."
+msgstr ""
+"Ta datoteka vsebuje \"po meri\" prilagojeno barvno shemo terminala in jo je "
+"mogoče izbrati na zavihku \"Napredno\" povezavi terminala ter urejati na "
+"zavihku \"Terminal\" v nastavitvah."
+
+#: plugins/spice/spice_plugin_usb.c:51 plugins/spice/spice_plugin.c:767
+msgid "Select USB devices for redirection"
+msgstr "Izberite naprave USB za preusmeritev"
+
+#: plugins/spice/spice_plugin_usb.c:54
+msgid "_Close"
+msgstr "_Zapri"
+
+#: plugins/spice/spice_plugin_usb.c:94
+msgid "USB redirection error"
+msgstr "Napaka preusmeritve USB"
+
+#: plugins/spice/spice_plugin_file_transfer.c:82
+msgid "File Transfers"
+msgstr "Prenosi datotek"
+
+#: plugins/spice/spice_plugin_file_transfer.c:219
+msgid "Transfer error"
+msgstr "Napaka pri prenosu"
+
+#: plugins/spice/spice_plugin_file_transfer.c:220
+#, c-format
+msgid "%s: %s"
+msgstr "%s: %s"
+
+#: plugins/spice/spice_plugin_file_transfer.c:223
+msgid "Transfer completed"
+msgstr "Prenos končan"
+
+#: plugins/spice/spice_plugin_file_transfer.c:224
+#, c-format
+msgid "The %s file has been transferred"
+msgstr "Datoteka %s je bila prenešena"
+
+#: plugins/spice/spice_plugin.c:356
+msgid "Enter SPICE password"
+msgstr "Vnesite geslo SPICE"
+
+#: plugins/spice/spice_plugin.c:403
+#, c-format
+msgid "Disconnected from the SPICE %s."
+msgstr "Prekinjena SPICE %s povezava."
+
+#: plugins/spice/spice_plugin.c:405
+#, c-format
+msgid "Disconnected from %s via SPICE"
+msgstr "Povezava na %s prek SPICE je prekinjena"
+
+#: plugins/spice/spice_plugin.c:408
+#, c-format
+msgid "Connected to %s via SPICE"
+msgstr "Povezano na %s prek SPICE"
+
+#: plugins/spice/spice_plugin.c:419
+msgid "TLS connection error."
+msgstr "Napaka povezave TLS."
+
+#: plugins/spice/spice_plugin.c:425
+msgid "Connection to the SPICE server dropped."
+msgstr "Povezava s strežnikom SPICE je prekinjena."
+
+#: plugins/spice/spice_plugin.c:665 plugins/spice/spice_plugin.c:683
+#: plugins/rdp/rdp_plugin.c:3139
+msgid "Default"
+msgstr "Privzeto"
+
+#: plugins/spice/spice_plugin.c:684 plugins/rdp/rdp_plugin.c:3083
+#: data/ui/remmina_preferences.glade:760
+msgid "Off"
+msgstr "Izključeno"
+
+#: plugins/spice/spice_plugin.c:685
+msgid "Auto GLZ"
+msgstr "Samodejno GLZ"
+
+#: plugins/spice/spice_plugin.c:686
+msgid "Auto LZ"
+msgstr "Samodejni LZ"
+
+#: plugins/spice/spice_plugin.c:699
+msgid "Disable video overlay if videos are not displayed properly.\n"
+msgstr ""
+"Onemogoči video prekrivanje, če se videoposnetki ne prikazujejo pravilno.\n"
+
+#: plugins/spice/spice_plugin.c:724
+msgid "Use TLS encryption"
+msgstr "Uporabi TLS šifriranje"
+
+#: plugins/spice/spice_plugin.c:725
+msgid "Server CA certificate"
+msgstr "CA Potrdilo strežnika"
+
+#: plugins/spice/spice_plugin.c:726 plugins/rdp/rdp_plugin.c:3240
+msgid "Share folder"
+msgstr "Souporaba mape"
+
+#: plugins/spice/spice_plugin.c:727
+msgid "Proxy"
+msgstr "Posrednik"
+
+#: plugins/spice/spice_plugin.c:728 plugins/rdp/rdp_plugin.c:3290
+msgid "USB device redirection"
+msgstr "Preusmeritev naprav USB"
+
+#: plugins/spice/spice_plugin.c:745
+msgid "Preferred video codec"
+msgstr "Prednostni video kodek"
+
+#: plugins/spice/spice_plugin.c:746
+msgid "Turn off GStreamer overlay"
+msgstr "Izklopi prekrivno plast GStreamer"
+
+#: plugins/spice/spice_plugin.c:749
+msgid "Preferred image compression"
+msgstr "Prednostno stiskanje slik"
+
+#: plugins/spice/spice_plugin.c:752 plugins/spice/spice_plugin.c:765
+#: plugins/gvnc/gvnc_plugin.c:843 plugins/gvnc/gvnc_plugin.c:857
+msgid "No clipboard sync"
+msgstr "Brez usklajevanja odložišča"
+
+#: plugins/spice/spice_plugin.c:753 plugins/rdp/rdp_plugin.c:3318
+#: plugins/gvnc/gvnc_plugin.c:844 plugins/www/www_plugin.c:927
+#: plugins/vnc/vnc_plugin.c:2188
+msgid "Forget passwords after use"
+msgstr "Pozabi gesla po uporabi"
+
+#: plugins/spice/spice_plugin.c:754 plugins/gvnc/gvnc_plugin.c:846
+msgid "Enable audio channel"
+msgstr "Omogoči zvočni kanal"
+
+#: plugins/spice/spice_plugin.c:755
+msgid "Share smart card"
+msgstr "Deli pametno kartico"
+
+#: plugins/spice/spice_plugin.c:756 plugins/spice/spice_plugin.c:764
+#: plugins/rdp/rdp_plugin.c:3342 plugins/gvnc/gvnc_plugin.c:847
+#: plugins/gvnc/gvnc_plugin.c:856 plugins/vnc/vnc_plugin.c:2194
+#: plugins/vnc/vnc_plugin.c:2211
+msgid "View only"
+msgstr "Samo za ogled"
+
+#: plugins/spice/spice_plugin.c:766 plugins/rdp/rdp_plugin.c:3347
+#: plugins/vnc/vnc_plugin.c:2208
+msgid "Send Ctrl+Alt+Delete"
+msgstr "Pošlji Ctrl+Alt+Delete"
+
+#: plugins/spice/spice_plugin.c:778
+msgid "SPICE - Simple Protocol for Independent Computing Environments"
+msgstr "SPICE – preprost protokol za neodvisna računalniška okolja"
+
+#: plugins/spice/spice_plugin.c:803
+msgid "SPICE vv file"
+msgstr "Datoteka SPICE vv"
+
+#: plugins/spice/spice_plugin.c:895
+msgid "Export connection in virt-viewer .vv file format"
+msgstr "Izvozi povezavo v formatu datoteke virt-viewer .vv"
+
+#: plugins/x2go/x2go_plugin.c:71
+#, c-format
+msgid ""
+"The command-line feature '%s' is not available! Attempting to start PyHoca-"
+"CLI without using this feature…"
+msgstr ""
+"Ukazna funkcija »%s« ni na voljo! Poskus zagona PyHoca-CLI brez uporabe te "
+"funkcije …"
+
+#: plugins/x2go/x2go_plugin.c:296 plugins/x2go/x2go_plugin.c:428
+#: plugins/x2go/x2go_plugin.c:515 plugins/x2go/x2go_plugin.c:621
+#: plugins/x2go/x2go_plugin.c:710 plugins/x2go/x2go_plugin.c:722
+#: plugins/x2go/x2go_plugin.c:731 plugins/x2go/x2go_plugin.c:757
+#: plugins/x2go/x2go_plugin.c:766 plugins/x2go/x2go_plugin.c:785
+#: plugins/x2go/x2go_plugin.c:834 plugins/x2go/x2go_plugin.c:867
+#: plugins/x2go/x2go_plugin.c:878 plugins/x2go/x2go_plugin.c:886
+#: plugins/x2go/x2go_plugin.c:998 plugins/x2go/x2go_plugin.c:1014
+#: plugins/x2go/x2go_plugin.c:1059 plugins/x2go/x2go_plugin.c:1069
+#: plugins/x2go/x2go_plugin.c:1101 plugins/x2go/x2go_plugin.c:1289
+#: plugins/x2go/x2go_plugin.c:1663 plugins/x2go/x2go_plugin.c:2149
+#: plugins/x2go/x2go_plugin.c:3003 plugins/x2go/x2go_plugin.c:3216
+#: plugins/x2go/x2go_plugin.c:3221 plugins/x2go/x2go_plugin.c:3226
+#: plugins/x2go/x2go_plugin.c:3231 plugins/x2go/x2go_plugin.c:3246
+#: plugins/x2go/x2go_plugin.c:3251 plugins/x2go/x2go_plugin.c:3256
+#: plugins/x2go/x2go_plugin.c:3261
+#, c-format
+msgid "Internal error: %s"
+msgstr "Notranja napaka: %s"
+
+#: plugins/x2go/x2go_plugin.c:297 plugins/x2go/x2go_plugin.c:429
+#: plugins/x2go/x2go_plugin.c:516 plugins/x2go/x2go_plugin.c:1290
+msgid "Parameter 'custom_data' is not initialized!"
+msgstr "Parameter »custom_data« ni inicializiran!"
+
+#: plugins/x2go/x2go_plugin.c:310
+msgid "Broken `DialogData`! Aborting…"
+msgstr "Pokvarjeni podatki `DialogData`! Prekinjanje …"
+
+#: plugins/x2go/x2go_plugin.c:314
+msgid "Can't retrieve `DialogData`! Aborting…"
+msgstr "Podatkov `DialogData` ni mogoče pridobiti! Prekinjanje …"
+
+#: plugins/x2go/x2go_plugin.c:474
+msgid "X Display"
+msgstr "Zaslon X"
+
+#: plugins/x2go/x2go_plugin.c:475
+msgid "Status"
+msgstr "Stanje"
+
+#: plugins/x2go/x2go_plugin.c:476
+msgid "Session ID"
+msgstr "ID seje"
+
+#: plugins/x2go/x2go_plugin.c:477
+msgid "Create date"
+msgstr "Datum nastanka"
+
+#: plugins/x2go/x2go_plugin.c:478
+msgid "Suspended since"
+msgstr "Prekinjeno od"
+
+#: plugins/x2go/x2go_plugin.c:479
+msgid "Agent PID"
+msgstr "PID agenta"
+
+#: plugins/x2go/x2go_plugin.c:481
+msgid "Hostname"
+msgstr "Ime gostitelja"
+
+#: plugins/x2go/x2go_plugin.c:482
+msgid "Cookie"
+msgstr "Piškotek"
+
+#: plugins/x2go/x2go_plugin.c:483
+msgid "Graphic port"
+msgstr "Grafični priključek"
+
+#: plugins/x2go/x2go_plugin.c:484
+msgid "SND port"
+msgstr "SND priključek"
+
+#: plugins/x2go/x2go_plugin.c:485
+msgid "SSHFS port"
+msgstr "Vrata SSHFS"
+
+#: plugins/x2go/x2go_plugin.c:486
+msgid "Visible"
+msgstr "Vidno"
+
+#: plugins/x2go/x2go_plugin.c:525
+msgid "Could not retrieve valid `DialogData` or `sessions_list`! Aborting…"
+msgstr ""
+"Ni bilo mogoče pridobiti veljavnih podatkov `DialogData` ali "
+"`sessions_list`! Prekinjanje …"
+
+#. TRANSLATORS: Stick to x2goclient's translation for terminate.
+#: plugins/x2go/x2go_plugin.c:534
+msgid "_Terminate"
+msgstr "_Končaj"
+
+#. TRANSLATORS: Stick to x2goclient's translation for resume.
+#: plugins/x2go/x2go_plugin.c:537
+msgid "_Resume"
+msgstr "_Nadaljuj"
+
+#: plugins/x2go/x2go_plugin.c:539
+msgid "_New"
+msgstr "_Nov"
+
+#. TRANSLATORS: Tooltip for terminating button inside Session-Chooser-Dialog.
+#. TRANSLATORS: Please stick to X2GoClient's way of translating.
+#: plugins/x2go/x2go_plugin.c:548
+msgid "Terminating X2Go sessions can take a moment."
+msgstr "Prekinjanje sej X2Go lahko traja nekaj časa."
+
+#: plugins/x2go/x2go_plugin.c:622 plugins/x2go/x2go_plugin.c:624
+#, c-format
+msgid "Unknown property '%i'"
+msgstr "Neznana lastnost »%i«"
+
+#: plugins/x2go/x2go_plugin.c:711 plugins/x2go/x2go_plugin.c:758
+msgid "Could not find child GtkTreeView of session chooser dialog."
+msgstr ""
+"Ni bilo mogoče najti podrejenega elementa GtkTreeView v pogovornem oknu za "
+"izbiro seje."
+
+#: plugins/x2go/x2go_plugin.c:723
+msgid ""
+"Neither the 'dialog' nor 'treeview' parameters are initialized! At least one "
+"of them must be given."
+msgstr ""
+"Niti parameter »dialog« niti »treeview« nista inicializirana! Podan mora "
+"biti vsaj eden od njiju."
+
+#: plugins/x2go/x2go_plugin.c:732
+msgid ""
+"Could not obtain \"GtkTreeModelFilter*\" of the session chooser dialog, for "
+"unknown reason."
+msgstr ""
+"Iz neznanega razloga ni bilo mogoče pridobiti »GtkTreeModelFilter*« "
+"pogovornega okna za izbiro seje."
+
+#: plugins/x2go/x2go_plugin.c:767
+msgid "Could not get currently selected row (session)!"
+msgstr "Trenutno izbrane vrstice (seja) ni bilo mogoče pridobiti!"
+
+#: plugins/x2go/x2go_plugin.c:786
+#, c-format
+msgid ""
+"Exactly one session should be selectable but '%i' rows (sessions) are "
+"selected."
+msgstr ""
+"Izbrana bi morala biti natanko ena seja, vendar je izbranih »%i« vrstic "
+"(sej)."
+
+#: plugins/x2go/x2go_plugin.c:835
+msgid "Failed to fill 'GtkTreeIter'."
+msgstr "Polnjenje »GtkTreeIter« ni uspelo."
+
+#: plugins/x2go/x2go_plugin.c:868
+msgid "parameter 'argv' is 'NULL'."
+msgstr "parameter »argv« je »NULL«."
+
+#: plugins/x2go/x2go_plugin.c:879
+msgid "parameter 'error' is 'NULL'."
+msgstr "parameter »error« je »NULL«."
+
+#: plugins/x2go/x2go_plugin.c:887
+msgid "parameter 'env' is either invalid or uninitialized."
+msgstr "parameter »env« je neveljaven ali ni inicializiran."
+
+#: plugins/x2go/x2go_plugin.c:903 plugins/x2go/x2go_plugin.c:2480
+msgid "Started PyHoca-CLI with the following arguments:"
+msgstr "PyHoca-CLI zagnan s sledečimi argumenti:"
+
+#: plugins/x2go/x2go_plugin.c:927
+msgid ""
+"The necessary PyHoca-CLI process has encountered a internet connection "
+"problem."
+msgstr "Potreben proces PyHoca-CLI je naletel na težavo z internetno povezavo."
+
+#: plugins/x2go/x2go_plugin.c:937
+#, c-format
+msgid ""
+"Could not start PyHoca-CLI:\n"
+"%s"
+msgstr ""
+"Ni bilo mogoče zagnati PyHoca-CLI:\n"
+"%s"
+
+#: plugins/x2go/x2go_plugin.c:948
+#, c-format
+msgid ""
+"An unknown error occurred while trying to start PyHoca-CLI. Exit code: %i"
+msgstr ""
+"Pri poskusu zagona PyHoca-CLI je prišlo do neznane napake. Izhodna koda: %i"
+
+#: plugins/x2go/x2go_plugin.c:955
+#, c-format
+msgid ""
+"An unknown error occurred while trying to start PyHoca-CLI. Exit code: %i. "
+"Error: '%s'"
+msgstr ""
+"Pri poskusu zagona PyHoca-CLI je prišlo do neznane napake. Izhodna koda: %i. "
+"Napaka: »%s«"
+
+#: plugins/x2go/x2go_plugin.c:999
+msgid "Neither the 'path' nor 'dialog' parameters are initialized."
+msgstr "Niti parameter »path« niti »dialog« nista inicializirana."
+
+#: plugins/x2go/x2go_plugin.c:1015
+msgid "GtkTreePath 'path' describes a non-existing row!"
+msgstr "GtkTreePath »path« opisuje neobstoječo vrstico!"
+
+#: plugins/x2go/x2go_plugin.c:1060 plugins/x2go/x2go_plugin.c:1070
+#: plugins/x2go/x2go_plugin.c:2150
+msgid "'Invalid connection data.'"
+msgstr "»Neveljavni podatki o povezavi. «"
+
+#: plugins/x2go/x2go_plugin.c:1102
+msgid "Parameter 'custom_data' is not fully initialized!"
+msgstr "Parameter »custom_data« ni v celoti inicializiran!"
+
+#: plugins/x2go/x2go_plugin.c:1223
+#, c-format
+msgid ""
+"Could not terminate X2Go session '%s':\n"
+"%s"
+msgstr ""
+"Seje X2Go »%s« ni bilo mogoče zagnati:\n"
+"%s"
+
+#: plugins/x2go/x2go_plugin.c:1235
+msgid "An error occurred."
+msgstr "Prišlo je do napake."
+
+#: plugins/x2go/x2go_plugin.c:1330 plugins/x2go/x2go_plugin.c:1345
+msgid "Could not get session ID from session chooser dialog."
+msgstr "Ni bilo mogoče pridobiti ID seje iz pogovornega okna za izbiro seje."
+
+#: plugins/x2go/x2go_plugin.c:1337
+#, c-format
+msgid "Resuming session: '%s'"
+msgstr "Nadaljevanje seje: »%s«"
+
+#: plugins/x2go/x2go_plugin.c:1352
+#, c-format
+msgid "Terminating session: '%s'"
+msgstr "Prekinjanje seje: »%s«"
+
+#: plugins/x2go/x2go_plugin.c:1526
+#, c-format
+msgid "Disconnected from %s:%d via X2Go"
+msgstr "Povezava na %s:%d prek X2Go je prekinjena"
+
+#: plugins/x2go/x2go_plugin.c:1598
+msgid "PyHoca-CLI exited unexpectedly. This connection will now be closed."
+msgstr "PyHoca-CLI se je nepričakovano končal. Ta povezava bo zdaj zaprta."
+
+#: plugins/x2go/x2go_plugin.c:1606
+msgid "An error occured."
+msgstr "Prišlo je do napake."
+
+#: plugins/x2go/x2go_plugin.c:1607
+msgid ""
+"The necessary child process 'pyhoca-cli' stopped unexpectedly.\n"
+"Please check your profile settings and PyHoca-CLI's output for possible "
+"errors. Also ensure the remote server is reachable and you're using the "
+"right credentials."
+msgstr ""
+"Potreben podrejen proces »pyhoca-cli« se je nepričakovano ustavil.\n"
+"Preverite nastavitve profila in izpis PyHoca-CLI za morebitne napake. "
+"Prepričajte se tudi, da je oddaljen strežnik dosegljiv in da uporabljate "
+"pravilne poverilnice."
+
+#: plugins/x2go/x2go_plugin.c:1650
+msgid "Can't save empty username!"
+msgstr "Praznega uporabniškega imena ni mogoče shraniti!"
+
+#: plugins/x2go/x2go_plugin.c:1664
+msgid "Could not save new credentials."
+msgstr "Novih poverilnic ni mogoče shraniti."
+
+#: plugins/x2go/x2go_plugin.c:1667
+msgid ""
+"Could not save new credentials: 's_password' or 's_username' strings were "
+"not set."
+msgstr ""
+"Novih poverilnic ni bilo mogoče shraniti: niza »s_password« ali »s_username« "
+"nista bila nastavljena."
+
+#: plugins/x2go/x2go_plugin.c:1699
+msgid "Enter password to unlock the SSH key:"
+msgstr "Vnesite geslo za odklepanje ključa SSH:"
+
+#: plugins/x2go/x2go_plugin.c:1710
+msgid "Password input cancelled. Aborting…"
+msgstr "Vnos gesla je bil preklican. Prekinjam …"
+
+#: plugins/x2go/x2go_plugin.c:1741
+msgid ""
+"Tip: Check the 'Save password' checkbox or manually input your X2Go username "
+"and password in the profile settings to store them for faster logins."
+msgstr ""
+"Nasvet: Označite polje »Shrani geslo« ali ročno vnesite uporabniško ime in "
+"geslo za X2Go v nastavitvah profila, da ju shranite za hitrejšo prijavo."
+
+#: plugins/x2go/x2go_plugin.c:1772
+msgid "Enter X2Go credentials"
+msgstr "Vnesite poverilnice X2Go"
+
+#: plugins/x2go/x2go_plugin.c:1801
+msgid "Authentication cancelled. Aborting…"
+msgstr "Preverjanje pristnosti je bilo preklican. Prekinjam …"
+
+#: plugins/x2go/x2go_plugin.c:1988
+msgid ""
+"Could not parse the output of PyHoca-CLI's --list-sessions option. Creating "
+"a new session now."
+msgstr ""
+"Ni bilo mogoče razčleniti izpisa možnosti --list-sessions orodja PyHoca-CLI. "
+"Ustvarjanje nove seje."
+
+#: plugins/x2go/x2go_plugin.c:2025
+msgid "Could not allocate enough memory!"
+msgstr "Ni bilo mogoče dodeliti dovolj pomnilnika!"
+
+#: plugins/x2go/x2go_plugin.c:2035
+#, c-format
+msgid "Found already existing X2Go session with ID: '%s'"
+msgstr "Najdena je že obstoječa seja X2Go z ID: »%s«"
+
+#. TRANSLATORS: Please stick to X2GoClient's translation.
+#: plugins/x2go/x2go_plugin.c:2078
+msgid "Suspended"
+msgstr "V mirovanju"
+
+#. TRANSLATORS: Please stick to X2GoClient's translation.
+#: plugins/x2go/x2go_plugin.c:2081
+msgid "Running"
+msgstr "Se izvaja"
+
+#. TRANSLATORS: Please stick to X2GoClient's translation.
+#: plugins/x2go/x2go_plugin.c:2084
+msgid "Terminated"
+msgstr "Prekinjeno"
+
+#: plugins/x2go/x2go_plugin.c:2117
+msgid ""
+"Could not find any sessions on remote machine. Creating a new session now."
+msgstr ""
+"Na oddaljeni napravi ni bilo mogoče najti nobene seje. Ustvarjanje nove seje."
+
+#: plugins/x2go/x2go_plugin.c:2170
+msgid "Choose a session to resume:"
+msgstr "Izberite sejo, ki jo želite nadaljevati:"
+
+#: plugins/x2go/x2go_plugin.c:2213
+msgid "Waiting for user to select a session…"
+msgstr "Čakam, da uporabnik izbere sejo …"
+
+#: plugins/x2go/x2go_plugin.c:2221
+msgid "No session was selected. Creating a new one."
+msgstr "Nobena seja ni bila izbrana. Ustvarjanje nove."
+
+#: plugins/x2go/x2go_plugin.c:2293
+#, c-format
+msgid "A non-critical error happened: %s"
+msgstr "Prišlo je do nekritične napake: %s"
+
+#: plugins/x2go/x2go_plugin.c:2298
+#, c-format
+msgid "User chose to resume session with ID: '%s'"
+msgstr "Uporabnik se je odločil za nadaljevanje seje z ID: »%s«"
+
+#. TRANSLATORS: Please stick to X2GoClient's way of translating.
+#: plugins/x2go/x2go_plugin.c:2319
+#, c-format
+msgid "Resuming session '%s'…"
+msgstr "Nadaljevanje seje »%s« …"
+
+#: plugins/x2go/x2go_plugin.c:2440
+msgid "DPI setting is out of bounds. Please adjust it in profile settings."
+msgstr "Nastavitev DPI je zunaj mej. Prilagodite jo v nastavitvah profila."
+
+#: plugins/x2go/x2go_plugin.c:2503
+msgid "Could not start X2Go session…"
+msgstr "Seje X2Go ni bilo mogoče zagnati …"
+
+#: plugins/x2go/x2go_plugin.c:2510
+msgid "Could not start X2Go session."
+msgstr "Seje X2Go ni bilo mogoče začeti."
+
+#: plugins/x2go/x2go_plugin.c:2511
+#, c-format
+msgid "Could not start PyHoca-CLI (%i): '%s'"
+msgstr "PyHoca-CLI se ni mogel zagnati (%i): »%s«"
+
+#: plugins/x2go/x2go_plugin.c:2626
+msgid ""
+"Could not get PyHoca-CLI's command-line features. This indicates it is "
+"either too old, or not installed. An old limited set of features will be "
+"used for now."
+msgstr ""
+"Ni bilo mogoče pridobiti funkcij ukazne vrstice PyHoca-CLI. To pomeni, da je "
+"različica zastarela ali pa orodje ni nameščeno. Zaenkrat bo uporabljen star, "
+"omejen nabor funkcij."
+
+#: plugins/x2go/x2go_plugin.c:2635
+msgid ""
+"Could not parse PyHoca-CLI's command-line features. Using a limited feature-"
+"set for now."
+msgstr ""
+"Ukaznih funkcij PyHoca-CLI ni bilo mogoče razčleniti. Zaenkrat se uporablja "
+"omejen nabor funkcij."
+
+#: plugins/x2go/x2go_plugin.c:2641
+msgid "Retrieved the following PyHoca-CLI command-line features:"
+msgstr "Pridobljene so naslednje ukazne funkcije PyHoca-CLI:"
+
+#: plugins/x2go/x2go_plugin.c:2649
+#, c-format
+msgid "Available feature[%i]: '%s'"
+msgstr "Razpoložljiva funkcija[%i]: '%s'"
+
+#: plugins/x2go/x2go_plugin.c:2674
+#, c-format
+msgid "Connected to %s:%d via X2Go"
+msgstr "Povezan na %s:%d prek X2Go"
+
+#: plugins/x2go/x2go_plugin.c:2768
+msgid "Could not open X11 DISPLAY."
+msgstr "Zaslona X11 DISPLAY ni bilo mogoče odpreti."
+
+#: plugins/x2go/x2go_plugin.c:2808
+msgid "Waiting for window of X2Go Agent to appear…"
+msgstr "Čakam, da X2Go agent prikaže okno seje …"
+
+#: plugins/x2go/x2go_plugin.c:2834
+msgid "Waiting for PyHoca-CLI to show the session's window…"
+msgstr "Čakam, da PyHoca-CLI prikaže okno seje …"
+
+#: plugins/x2go/x2go_plugin.c:2885
+msgid "No X2Go session window appeared. Something went wrong…"
+msgstr "Okno seje X2Go se ni pojavilo. Nekaj je šlo narobe …"
+
+#: plugins/x2go/x2go_plugin.c:3004
+msgid "RemminaProtocolWidget* gp is 'NULL'!"
+msgstr "RemminaProtocolWidget* gp je »NULL«!"
+
+#: plugins/x2go/x2go_plugin.c:3025
+#, c-format
+msgid "The %s protocol is unavailable because GtkSocket only works under X.org"
+msgstr "Protokol %s ni na voljo, ker GtkSocket deluje samo pod X.org"
+
+#: plugins/x2go/x2go_plugin.c:3034
+msgid "Could not initialize pthread. Falling back to non-threaded mode…"
+msgstr "Inicializacija pthread ni uspela. Preklop na ne nitni način …"
+
+#. TRANSLATORS: Presumably you just want to translate 'and' into
+#. your language.
+#. (Except your listing-grammar differs from english.)
+#. 'value1', 'value2', 'valueN-1' and 'valueN'
+#. TRANSLATORS: Presumably you just want to translate 'and' into
+#. your language.
+#. (Except your listing-grammar differs from english.)
+#. 'value1' and 'value2'
+#: plugins/x2go/x2go_plugin.c:3077 plugins/x2go/x2go_plugin.c:3095
+#, c-format
+msgid "%sand '%s'"
+msgstr "%s in »%s«"
+
+#. TRANSLATORS: Presumably you just want to leave it english.
+#. (Except your listing-grammar differs from english.)
+#. 'value1', 'value2', 'valueN-1' and 'valueN'
+#. TRANSLATORS: Presumably you just want to leave it english.
+#. (Except your listing-grammar differs from english.)
+#. 'value1' and 'value2'
+#: plugins/x2go/x2go_plugin.c:3082 plugins/x2go/x2go_plugin.c:3100
+#, c-format
+msgid "%s'%s' "
+msgstr "%s »%s« "
+
+#. TRANSLATORS: Presumably you just want to leave it english.
+#. (Except your listing-grammar differs from english.)
+#. 'value1', 'value2', 'valueN-1' and 'valueN'
+#: plugins/x2go/x2go_plugin.c:3087
+#, c-format
+msgid "%s'%s', "
+msgstr "%s »%s«, "
+
+#: plugins/x2go/x2go_plugin.c:3126
+msgid "Invalid validation data in ProtocolSettings array!"
+msgstr "Neveljavni podatki za preverjanje v nizu ProtocolSettings!"
+
+#: plugins/x2go/x2go_plugin.c:3141 plugins/x2go/x2go_plugin.c:3206
+msgid "Validation data in ProtocolSettings array is invalid!"
+msgstr "Podatki za preverjanje v nizu ProtocolSettings niso veljavni!"
+
+#: plugins/x2go/x2go_plugin.c:3150
+msgid "Parameters 'key' or 'value' are 'NULL'!"
+msgstr "Parametra »key« ali »value« sta »NULL«!"
+
+#: plugins/x2go/x2go_plugin.c:3168
+#, c-format
+msgid "Allowed values are %s."
+msgstr "Dovoljene vrednosti so %s."
+
+#: plugins/x2go/x2go_plugin.c:3170
+#, c-format
+msgid "The only allowed value is '%s'."
+msgstr "Edina dovoljena vrednost je »%s«."
+
+#: plugins/x2go/x2go_plugin.c:3217
+msgid "The lower limit is not a valid integer!"
+msgstr "Spodnja meja ni veljavno celo število!"
+
+#: plugins/x2go/x2go_plugin.c:3222
+msgid "The lower limit is too high!"
+msgstr "Spodnja meja je previsoka!"
+
+#: plugins/x2go/x2go_plugin.c:3227
+msgid "The lower limit is too low!"
+msgstr "Spodnja meja je prenizka!"
+
+#: plugins/x2go/x2go_plugin.c:3232 plugins/x2go/x2go_plugin.c:3262
+#: plugins/x2go/x2go_plugin.c:3282
+msgid "Something unknown went wrong."
+msgstr "Prišlo je do neznane napake."
+
+#: plugins/x2go/x2go_plugin.c:3237 plugins/x2go/x2go_plugin.c:3267
+msgid "Please check the RemminaProtocolSetting array for possible errors."
+msgstr "Preverite polje RemminaProtocolSetting za morebitne napake."
+
+#: plugins/x2go/x2go_plugin.c:3247
+msgid "The upper limit is not a valid integer!"
+msgstr "Zgornja meja ni veljavno celo število!"
+
+#: plugins/x2go/x2go_plugin.c:3252
+msgid "The upper limit is too high!"
+msgstr "Zgornja meja je previsoka!"
+
+#: plugins/x2go/x2go_plugin.c:3257
+msgid "The upper limit is too low!"
+msgstr "Zgornja meja je prenizka!"
+
+#: plugins/x2go/x2go_plugin.c:3277
+msgid "The input is not a valid integer!"
+msgstr "Vnos ni veljavno celo število!"
+
+#: plugins/x2go/x2go_plugin.c:3279 plugins/x2go/x2go_plugin.c:3296
+#, c-format
+msgid "Input must be a number between %i and %i."
+msgstr "Vnos mora biti število med %i in %i."
+
+#: plugins/x2go/x2go_plugin.c:3325
+msgid "Startup program"
+msgstr "Zagonski program"
+
+#: plugins/x2go/x2go_plugin.c:3327
+msgid "Which command should be executed after creating the X2Go session?"
+msgstr "Kater ukaz naj se izvede po ustvarjanju seje X2Go?"
+
+#: plugins/x2go/x2go_plugin.c:3329
+msgid "Keyboard Layout (auto)"
+msgstr "Razporeditev tipkovnice (samodejno)"
+
+#: plugins/x2go/x2go_plugin.c:3330
+msgid "Keyboard type (auto)"
+msgstr "Vrsta tipkovnice (samodejno)"
+
+#: plugins/x2go/x2go_plugin.c:3331
+msgid "Audio support"
+msgstr "Zvočna podpora"
+
+#: plugins/x2go/x2go_plugin.c:3333
+msgid "The sound system of the X2Go server (default: 'pulse')."
+msgstr "Zvočni sistem strežnika X2Go (privzeto: »pulse«)."
+
+#: plugins/x2go/x2go_plugin.c:3336
+msgid "Clipboard direction"
+msgstr "Smer odložišča"
+
+#: plugins/x2go/x2go_plugin.c:3338
+msgid "Which direction should clipboard content be copied? (default: 'both')."
+msgstr ""
+"V katero smer naj se kopira vsebina odložišča? (privzeto: »obojestransko«)."
+
+#: plugins/x2go/x2go_plugin.c:3342
+msgid "DPI resolution"
+msgstr "Ločljivost DPI"
+
+#: plugins/x2go/x2go_plugin.c:3343
+msgid ""
+"Launch session with a specific resolution (in dots per inch). Must be "
+"between 20 and 400."
+msgstr ""
+"Zaženi sejo z določeno ločljivostjo (v pikah na palec). Vrednost mora biti "
+"med 20 in 400."
+
+#: plugins/x2go/x2go_plugin.c:3347
+msgid "Your private key"
+msgstr "Vaš zaseben ključ"
+
+#: plugins/x2go/x2go_plugin.c:3387
+msgid "X2Go plugin loaded."
+msgstr "Vstavek X2Go je naložen."
+
+#: plugins/x2go/x2go_plugin.h:43
+msgid "X2Go - Launch an X2Go session"
+msgstr "X2Go – Zaženi sejo X2Go"
+
+#: plugins/telepathy/telepathy_plugin.c:57
+msgid "Telepathy - Desktop Sharing"
+msgstr "Telepathy - Souporaba namizja"
+
+#: plugins/telepathy/telepathy_channel_handler.c:237
+#, c-format
+msgid ""
+"%s wants to share their desktop.\n"
+"Do you accept?"
+msgstr ""
+"%s želi deliti svoje namizje.\n"
+"Ali sprejmete povabilo?"
+
+#: plugins/telepathy/telepathy_channel_handler.c:240
+msgid "Desktop sharing invitation"
+msgstr "Povabilo k souporabi namizja"
+
+#: plugins/rdp/rdp_plugin.c:861 plugins/rdp/rdp_plugin.c:926
+#: plugins/rdp/rdp_plugin.c:1016
+msgid "Enter RDP authentication credentials"
+msgstr "Vnesite poverilnice za preverjanje pristnosti RDP"
+
+#: plugins/rdp/rdp_plugin.c:934 plugins/rdp/rdp_plugin.c:1027
+msgid "Enter RDP gateway authentication credentials"
+msgstr "Vnesite poverilnice za preverjanje pristnosti prehoda RDP"
+
+#: plugins/rdp/rdp_plugin.c:1036
+msgid "Enter RDP SmartCard PIN"
+msgstr "Vnesite kodo PIN pametne kartice RDP"
+
+#. TRANSLATORS: the placeholder may be either an IP/FQDN or a server hostname
+#: plugins/rdp/rdp_plugin.c:1336
+#, c-format
+msgid "Disconnected from %s via RDP"
+msgstr "Povezava na %s prek RDP je prekinjena"
+
+#: plugins/rdp/rdp_plugin.c:2556
+msgid "Could not authenticate using smartcard."
+msgstr "Preverjanje pristnosti s pametno kartico ni uspelo."
+
+#: plugins/rdp/rdp_plugin.c:2566
+#, c-format
+msgid ""
+"Could not access the RDP server “%s”.\n"
+"Account locked out."
+msgstr ""
+"Dostop do strežnika RDP »%s« ni bil mogoč.\n"
+"Račun je zaklenjen."
+
+#: plugins/rdp/rdp_plugin.c:2573
+#, c-format
+msgid ""
+"Could not access the RDP server “%s”.\n"
+"Account expired."
+msgstr ""
+"Dostop do strežnika RDP »%s« ni bil mogoč.\n"
+"Račun je potekel."
+
+#: plugins/rdp/rdp_plugin.c:2580
+#, c-format
+msgid ""
+"Could not access the RDP server “%s”.\n"
+"Password expired."
+msgstr ""
+"Dostop do strežnika RDP »%s« ni bil mogoč.\n"
+"Geslo je poteklo."
+
+#: plugins/rdp/rdp_plugin.c:2587
+#, c-format
+msgid ""
+"Could not access the RDP server “%s”.\n"
+"Account disabled."
+msgstr ""
+"Dostop do strežnika RDP »%s« ni bil mogoč.\n"
+"Račun je onemogočen."
+
+#: plugins/rdp/rdp_plugin.c:2593
+#, c-format
+msgid ""
+"Could not access the RDP server “%s”.\n"
+"Insufficient user privileges."
+msgstr ""
+"Dostop do strežnika RDP »%s« ni bil mogoč.\n"
+"Premajhne uporabniške pravice."
+
+#: plugins/rdp/rdp_plugin.c:2601
+#, c-format
+msgid ""
+"Could not access the RDP server “%s”.\n"
+"Account restricted."
+msgstr ""
+"Dostop do strežnika RDP »%s« ni bil mogoč.\n"
+"Račun je omejen."
+
+#: plugins/rdp/rdp_plugin.c:2609
+#, c-format
+msgid ""
+"Could not access the RDP server “%s”.\n"
+"Change user password before connecting."
+msgstr ""
+"Dostop do strežnika RDP »%s« ni mogoč.\n"
+"Pred povezavo spremenite uporabniško geslo."
+
+#: plugins/rdp/rdp_plugin.c:2614
+#, c-format
+msgid "Failed to connect to the RDP server “%s”."
+msgstr "Povezava s strežnikom RDP »%s« ni mogoča."
+
+#: plugins/rdp/rdp_plugin.c:2617
+#, c-format
+msgid "Could not find the address for the RDP server “%s”."
+msgstr "Naslova za strežnik RDP »%s«, ni bilo mogoče najti."
+
+#: plugins/rdp/rdp_plugin.c:2621
+#, c-format
+msgid ""
+"Could not connect to the RDP server “%s” via TLS. See the DEBUG traces from "
+"a terminal for more information."
+msgstr ""
+"Povezava na strežnik RDP »%s« prek TLS ni uspela. Za več informacij si "
+"oglejte sledi DEBUG v terminalu."
+
+#. TRANSLATORS: the placeholder may be either an IP/FQDN or a server hostname
+#: plugins/rdp/rdp_plugin.c:2625
+#, c-format
+msgid ""
+"Unable to establish a connection to the RDP server “%s”. Check “Security "
+"protocol negotiation”."
+msgstr ""
+"Ni mogoče vzpostaviti povezave s strežnikom RDP »%s«. Preverite »Pogajanje o "
+"varnostnem protokolu«."
+
+#: plugins/rdp/rdp_plugin.c:2633
+#, c-format
+msgid "Cannot connect to the RDP server “%s”."
+msgstr "Povezava s strežnikom RDP »%s«ni mogoča."
+
+#: plugins/rdp/rdp_plugin.c:2636
+msgid "Could not start libfreerdp-gdi."
+msgstr "Ni bilo mogoče zagnati libfreerdp-gdi."
+
+#: plugins/rdp/rdp_plugin.c:2639
+#, c-format
+msgid ""
+"You requested a H.264 GFX mode for the server “%s”, but your libfreerdp does "
+"not support H.264. Please use a non-AVC colour depth setting."
+msgstr ""
+"Za strežnik »%s« ste zahtevali način H.264 GFX, vendar vaša knjižnica "
+"libfreerdp ne podpira H.264. Uporabite nastavitev barvne globine, ki ni AVC."
+
+#: plugins/rdp/rdp_plugin.c:2646
+#, c-format
+msgid "The “%s” server refused the connection."
+msgstr "Strežnik »%s« je zavrnil povezavo."
+
+#: plugins/rdp/rdp_plugin.c:2651
+#, c-format
+msgid ""
+"The Remote Desktop Gateway “%s” denied the user “%s\\%s” access due to "
+"policy."
+msgstr ""
+"Prehod za oddaljeno namizje »%s« je uporabniku »%s\\%s« zavrnil dostop "
+"zaradi pravilnika."
+
+#: plugins/rdp/rdp_plugin.c:2661
+#, c-format
+msgid "Cannot connect to the “%s” RDP server."
+msgstr "Povezava z RDP strežnikom »%s« ni mogoča."
+
+#: plugins/rdp/rdp_plugin.c:3028
+msgid "Automatic (32 bpp) (Server chooses its best format)"
+msgstr "Samodejno (32 bpp) (strežnik izbere najboljšo obliko)"
+
+#: plugins/rdp/rdp_plugin.c:3029
+msgid "GFX AVC444 (32 bpp)"
+msgstr "GFX AVC444 (32 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3030
+msgid "GFX AVC420 (32 bpp)"
+msgstr "GFX AVC420 (32 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3031
+msgid "GFX RFX (32 bpp)"
+msgstr "GFX RFX (32 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3032
+msgid "GFX RFX Progressive (32 bpp)"
+msgstr "GFX RFX Progresivno (32 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3033
+msgid "RemoteFX (32 bpp)"
+msgstr "OddaljeniFX (32 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3034 plugins/vnc/vnc_plugin.c:2075
+msgid "True colour (32 bpp)"
+msgstr "Prava barva (32 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3035
+msgid "True colour (24 bpp)"
+msgstr "Prava barva (24 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3036 plugins/vnc/vnc_plugin.c:2076
+msgid "High colour (16 bpp)"
+msgstr "Visoka barva (16 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3037
+msgid "High colour (15 bpp)"
+msgstr "Visoka barva (15 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3038 plugins/vnc/vnc_plugin.c:2077
+msgid "256 colours (8 bpp)"
+msgstr "256 barv (8 bpp)"
+
+#: plugins/rdp/rdp_plugin.c:3059 plugins/rdp/rdp_settings.c:309
+#: plugins/vnc/vnc_plugin.c:2087
+msgid "Poor (fastest)"
+msgstr "Slaba (najhitreje)"
+
+#: plugins/rdp/rdp_plugin.c:3060 plugins/rdp/rdp_settings.c:311
+#: plugins/vnc/vnc_plugin.c:2086
+msgid "Medium"
+msgstr "Srednja"
+
+#: plugins/rdp/rdp_plugin.c:3061 plugins/rdp/rdp_settings.c:313
+#: plugins/vnc/vnc_plugin.c:2084
+msgid "Good"
+msgstr "Dobra"
+
+#: plugins/rdp/rdp_plugin.c:3062 plugins/rdp/rdp_settings.c:315
+#: plugins/vnc/vnc_plugin.c:2085
+msgid "Best (slowest)"
+msgstr "Najboljša (najpočasneje)"
+
+#: plugins/rdp/rdp_plugin.c:3069 data/ui/remmina_preferences.glade:724
+msgid "None"
+msgstr "Brez"
+
+#: plugins/rdp/rdp_plugin.c:3070
+msgid "Auto-detect"
+msgstr "Samodejno zaznaj"
+
+#: plugins/rdp/rdp_plugin.c:3071
+msgid "Modem"
+msgstr "Modem"
+
+#: plugins/rdp/rdp_plugin.c:3072
+msgid "Low performance broadband"
+msgstr "Nizko zmogljiva širokopasovna povezava"
+
+#: plugins/rdp/rdp_plugin.c:3073
+msgid "Satellite"
+msgstr "Satelit"
+
+#: plugins/rdp/rdp_plugin.c:3074
+msgid "High performance broadband"
+msgstr "Visoko zmogljiva širokopasovna povezava"
+
+#: plugins/rdp/rdp_plugin.c:3075
+msgid "WAN"
+msgstr "WAN"
+
+#: plugins/rdp/rdp_plugin.c:3076
+msgid "LAN"
+msgstr "LAN"
+
+#: plugins/rdp/rdp_plugin.c:3092
+msgid "Automatic negotiation"
+msgstr "Samodejno pogajanje"
+
+#: plugins/rdp/rdp_plugin.c:3093
+msgid "NLA protocol security"
+msgstr "Varnost protokola NLA"
+
+#: plugins/rdp/rdp_plugin.c:3094
+msgid "TLS protocol security"
+msgstr "Varnost protokola TLS"
+
+#: plugins/rdp/rdp_plugin.c:3095
+msgid "RDP protocol security"
+msgstr "Varnost protokola RDP"
+
+#: plugins/rdp/rdp_plugin.c:3096
+msgid "NLA extended protocol security"
+msgstr "Razširjena varnost protokola NLA"
+
+#: plugins/rdp/rdp_plugin.c:3104 plugins/rdp/rdp_plugin.c:3115
+msgid "Every 1 min"
+msgstr "Vsako minuto"
+
+#: plugins/rdp/rdp_plugin.c:3105 plugins/rdp/rdp_plugin.c:3116
+msgid "Every 3 min"
+msgstr "Vsake 3 minute"
+
+#: plugins/rdp/rdp_plugin.c:3106 plugins/rdp/rdp_plugin.c:3117
+msgid "Every 5 min"
+msgstr "Vsakih 5 minut"
+
+#: plugins/rdp/rdp_plugin.c:3107 plugins/rdp/rdp_plugin.c:3118
+msgid "Every 10 min"
+msgstr "Vsakih 10 minut"
+
+#: plugins/rdp/rdp_plugin.c:3114
+msgid "Every 30 sec"
+msgstr "Vsakih 30 sekund"
+
+#: plugins/rdp/rdp_plugin.c:3124
+msgid "ALT_L + Tab"
+msgstr "ALT_L + Tab"
+
+#: plugins/rdp/rdp_plugin.c:3125
+msgid "Win + Tab"
+msgstr "Win + Tab"
+
+#: plugins/rdp/rdp_plugin.c:3140
+msgid "0 — Windows 7 compatible"
+msgstr "0 — združljivo z Windows 7"
+
+#: plugins/rdp/rdp_plugin.c:3141
+msgid "1"
+msgstr "1"
+
+#: plugins/rdp/rdp_plugin.c:3142
+msgid "2"
+msgstr "2"
+
+#: plugins/rdp/rdp_plugin.c:3143
+msgid "3"
+msgstr "3"
+
+#: plugins/rdp/rdp_plugin.c:3144
+msgid "4"
+msgstr "4"
+
+#: plugins/rdp/rdp_plugin.c:3145
+msgid "5"
+msgstr "5"
+
+#: plugins/rdp/rdp_plugin.c:3150
+msgid "2600 (Windows XP), 7601 (Windows Vista/7), 9600 (Windows 8 and newer)"
+msgstr "2600 (Windows XP), 7601 (Windows Vista/7), 9600 (Windows 8 in novejši)"
+
+#: plugins/rdp/rdp_plugin.c:3153
+msgid ""
+"Used i.a. by terminal services in a smart card channel to distinguish client "
+"capabilities:\n"
+"  • < 4034: Windows XP base smart card functions\n"
+"  • 4034-7064: Windows Vista/7: SCardReadCache(),\n"
+"    SCardWriteCache(), SCardGetTransmitCount()\n"
+"  • >= 7065: Windows 8 and newer: SCardGetReaderIcon(),\n"
+"    SCardGetDeviceTypeId()"
+msgstr ""
+"Uporabljajo ga med drugim terminalske storitve v kanalu pametne kartice za "
+"razlikovanje zmogljivosti odjemalca:\n"
+"  • <  4034: osnovne funkcije pametne kartice Windows XP\n"
+"  • 4034-7064: Windows Vista/7: SCardReadCache(),\n"
+"    SCardWriteCache(), SCardGetTransmitCount()\n"
+"  • >= 7065: Windows 8 in novejše: SCardGetReaderIcon(),\n"
+"    SCardGetDeviceTypeId()"
+
+#: plugins/rdp/rdp_plugin.c:3161
+msgid ""
+"Options for redirection of audio input:\n"
+"  • [sys:<sys>,][dev:<dev>,][format:<format>,][rate:<rate>,]\n"
+"    [channel:<channel>] Audio input (microphone)\n"
+"  • sys:pulse\n"
+"  • format:1\n"
+"  • sys:oss,dev:1,format:1\n"
+"  • sys:alsa"
+msgstr ""
+"Možnosti za preusmeritev zvočnega vhoda:\n"
+"  • [sys:<sys>,][dev:<dev>,][format:<format>,][rate:<rate>,]\n"
+"   [channel:<channel>] Zvočni vhod (mikrofon)\n"
+"  • sys:pulse\n"
+"  • format:1\n"
+"  • sys:oss,dev:1,format:1\n"
+"  • sys:alsa"
+
+#: plugins/rdp/rdp_plugin.c:3170
+msgid ""
+"Options for redirection of audio output:\n"
+"  • [sys:<sys>,][dev:<dev>,][format:<format>,][rate:<rate>,]\n"
+"    [channel:<channel>] Audio output\n"
+"  • sys:pulse\n"
+"  • format:1\n"
+"  • sys:oss,dev:1,format:1\n"
+"  • sys:alsa"
+msgstr ""
+"Možnosti za preusmeritev zvočnega izhoda:\n"
+"  • [sys:<sys>,][dev:<dev>,][format:<format>,][rate:<rate>,]\n"
+"    [channel:<kanal>] Zvočni izhod\n"
+"  • sys:pulse\n"
+"  • format:1\n"
+"  • sys:oss,dev:1,format:1\n"
+"  • sys:alsa"
+
+#: plugins/rdp/rdp_plugin.c:3180
+msgid ""
+"Options for redirection of USB device:\n"
+"  • [dbg,][id:<vid>:<pid>#…,][addr:<bus>:<addr>#…,][auto]\n"
+"  • auto\n"
+"  • id:054c:0268#4669:6e6b,addr:04:0c"
+msgstr ""
+"Možnosti za preusmeritev naprave USB:\n"
+"  • [dbg,][id:<vid>:<pid>#…,][addr:<bus>:<addr>#…,][auto]\n"
+"  • auto\n"
+"  • id:054c:0268#4669:6e6b,addr:04:0c"
+
+#: plugins/rdp/rdp_plugin.c:3186
+msgid ""
+"Advanced setting for high latency links:\n"
+"Adjusts the connection timeout. Use if your connection times out.\n"
+"The highest possible value is 600000 ms (10 minutes).\n"
+msgstr ""
+"Napredna nastavitev za povezave z visoko zakasnitvijo:\n"
+"Prilagodi časovno omejitev povezave. Uporabite, če pride do časovne omejitve "
+"povezave.\n"
+"Najvišja možna vrednost je 600000 ms (10 minut).\n"
+
+#: plugins/rdp/rdp_plugin.c:3191
+msgid ""
+"Performance optimisations based on the network connection type:\n"
+"Using auto-detection is advised.\n"
+"If “Auto-detect” fails, choose the most appropriate option in the list.\n"
+msgstr ""
+"Optimizacije delovanja glede na vrsto omrežne povezave:\n"
+"Priporočljiva je uporaba samodejnega zaznavanja.\n"
+"Če »Samodejno zaznavanje« ne uspe, izberite najustreznejšo možnost s "
+"seznama.\n"
+
+#: plugins/rdp/rdp_plugin.c:3196
+msgid ""
+"Comma-separated list of monitor IDs and desktop orientations:\n"
+"  • [<id>:<orientation-in-degrees>,]\n"
+"  • 0,1,2,3\n"
+"  • 0:270,1:90\n"
+"Orientations are specified in degrees, valid values are:\n"
+"  •   0 (landscape)\n"
+"  •  90 (portrait)\n"
+"  • 180 (landscape flipped)\n"
+"  • 270 (portrait flipped)\n"
+"\n"
+msgstr ""
+"Z vejico ločen seznam ID-jev monitorjev in usmerjenosti namizja:\n"
+"  • [<id>:<usmerjenost-v-stopinjah>,]\n"
+"  • 0,1,2,3\n"
+"  • 0:270,1:90\n"
+"Usmerjenosti so navedene v stopinjah, veljavne vrednosti so:\n"
+"  •   0 (ležeče)\n"
+"  •  90 (pokončno)\n"
+"  • 180 (ležeče zrcaljeno)\n"
+"  • 270 (pokončno zrcaljeno)\n"
+"\n"
+
+#: plugins/rdp/rdp_plugin.c:3208
+msgid ""
+"Redirect directory <path> as named share <name>.\n"
+"  • <name>,<fullpath>[;<name>,<fullpath>[;…]]\n"
+"  • MyHome,/home/remminer\n"
+"  • /home/remminer\n"
+"  • MyHome,/home/remminer;SomePath,/path/to/somepath\n"
+"Hotplug support is enabled with:\n"
+"  • hotplug,*\n"
+"\n"
+msgstr ""
+"Preusmeri imenik <pot> kot poimenovano skupno rabo <ime>.\n"
+"  • <ime>,<polnapot>[;<ime>,<polnapot>[;…]]\n"
+"  • MojDom,/home/remminer\n"
+"  • /home/remminer\n"
+"  • MojDom,/home/remminer;NekaPot,/pot/do/nekepoti\n"
+"Podpora za vročo priključitev je omogočena s:\n"
+"  • hotplug,*\n"
+"\n"
+
+#: plugins/rdp/rdp_plugin.c:3241
+msgid "Restricted admin mode"
+msgstr "Omejen skrbniški način"
+
+#: plugins/rdp/rdp_plugin.c:3242
+msgid "Password hash"
+msgstr "Zgoščena vrednost gesla"
+
+#: plugins/rdp/rdp_plugin.c:3242
+msgid "Restricted admin mode password hash"
+msgstr "Zgoščena vrednost gesla za omejen skrbniški način"
+
+#: plugins/rdp/rdp_plugin.c:3243
+msgid "Use a smartcard for logon"
+msgstr "Za prijavo uporabi pametno kartico"
+
+#: plugins/rdp/rdp_plugin.c:3244
+msgid "Smartcard PIN"
+msgstr "PIN pametne kartice"
+
+#: plugins/rdp/rdp_plugin.c:3245
+msgid "Left-handed mouse support"
+msgstr "Podpora za levičarsko miško"
+
+#: plugins/rdp/rdp_plugin.c:3245
+msgid "Swap left and right mouse buttons for left-handed mouse support"
+msgstr "Zamenjaj levi in desni gumb miške za podporo levičarski miški"
+
+#: plugins/rdp/rdp_plugin.c:3246 plugins/rdp/rdp_settings.c:684
+#: plugins/vnc/vnc_plugin.c:2187
+msgid "Disable smooth scrolling"
+msgstr "Onemogoči gladko pomikanje"
+
+#: plugins/rdp/rdp_plugin.c:3247
+msgid "Enable multi monitor"
+msgstr "Omogoči več zaslonov"
+
+#: plugins/rdp/rdp_plugin.c:3248
+msgid "Force multi monitor when toggled"
+msgstr "Ob preklopu prisili uporabo več zaslonov"
+
+#: plugins/rdp/rdp_plugin.c:3249
+msgid "Span screen over multiple monitors"
+msgstr "Raztegni zaslon čez več zaslonov"
+
+#: plugins/rdp/rdp_plugin.c:3250
+msgid "List monitor IDs"
+msgstr "Seznam ID-jev zaslonov"
+
+#: plugins/rdp/rdp_plugin.c:3252 plugins/gvnc/gvnc_plugin.c:826
+#: plugins/vnc/vnc_plugin.c:2152 plugins/vnc/vnc_plugin.c:2164
+msgid "Colour depth"
+msgstr "Barvna globina"
+
+#: plugins/rdp/rdp_plugin.c:3253
+msgid "Network connection type"
+msgstr "Vrsta omrežne povezave"
+
+#: plugins/rdp/rdp_plugin.c:3269 plugins/vnc/vnc_plugin.c:2153
+#: plugins/vnc/vnc_plugin.c:2165
+msgid "Quality"
+msgstr "Kakovost"
+
+#: plugins/rdp/rdp_plugin.c:3270
+msgid "Security protocol negotiation"
+msgstr "Pogajanje o varnostnem protokolu"
+
+#: plugins/rdp/rdp_plugin.c:3271
+msgid "Gateway transport type"
+msgstr "Vrsta transporta prehoda"
+
+#: plugins/rdp/rdp_plugin.c:3272
+msgid "TLS Security Level"
+msgstr "Varnostna raven TLS"
+
+#: plugins/rdp/rdp_plugin.c:3273
+msgid "FreeRDP log level"
+msgstr "Raven beleženja FreeRDP"
+
+#: plugins/rdp/rdp_plugin.c:3274
+msgid "FreeRDP log filters"
+msgstr "Filtri beleženja FreeRDP"
+
+#: plugins/rdp/rdp_plugin.c:3274
+msgid "tag:level[,tag:level[,…]]"
+msgstr "oznaka:raven[,oznaka:raven[,…]]"
+
+#: plugins/rdp/rdp_plugin.c:3275
+msgid "Audio output mode"
+msgstr "Način zvočnega izhoda"
+
+#: plugins/rdp/rdp_plugin.c:3276
+msgid "Redirect local audio output"
+msgstr "Preusmeri lokalen zvočni izhod"
+
+#: plugins/rdp/rdp_plugin.c:3277
+msgid "Redirect local microphone"
+msgstr "Preusmeri lokalni mikrofon"
+
+#: plugins/rdp/rdp_plugin.c:3278
+msgid "Connection timeout in ms"
+msgstr "Časovna omejitev povezave v ms"
+
+#: plugins/rdp/rdp_plugin.c:3279
+msgid "Remote Desktop Gateway server"
+msgstr "Strežnik prehoda za oddaljeno namizje"
+
+#: plugins/rdp/rdp_plugin.c:3280
+msgid "Remote Desktop Gateway username"
+msgstr "Uporabniško ime prehoda za oddaljeno namizje"
+
+#: plugins/rdp/rdp_plugin.c:3281
+msgid "Remote Desktop Gateway password"
+msgstr "Geslo prehoda za oddaljeno namizje"
+
+#: plugins/rdp/rdp_plugin.c:3282
+msgid "Remote Desktop Gateway domain"
+msgstr "Domena prehoda za oddaljeno namizje"
+
+#: plugins/rdp/rdp_plugin.c:3283
+msgid "Client name"
+msgstr "Ime odjemalca"
+
+#: plugins/rdp/rdp_plugin.c:3284
+msgid "Client build"
+msgstr "Različica odjemalca"
+
+#: plugins/rdp/rdp_plugin.c:3285
+msgid "Start-up program"
+msgstr "Zagonski program"
+
+#: plugins/rdp/rdp_plugin.c:3287
+msgid "Load balance info"
+msgstr "Informacije o uravnoteženju obremenitve"
+
+#. TRANSLATORS: Do not use typographic quotation marks, these must stay as "double quote", also know as “Typewriter ("programmer's") quote, ambidextrous.”
+#: plugins/rdp/rdp_plugin.c:3289
+msgid "Override printer drivers"
+msgstr "Preglasi gonilnike tiskalnika"
+
+#: plugins/rdp/rdp_plugin.c:3289
+msgid ""
+"\"Samsung_CLX-3300_Series\":\"Samsung CLX-3300 Series PS\";\"Canon MF410\":"
+"\"Canon MF410 Series UFR II\""
+msgstr ""
+"\"Samsung_CLX-3300_Series\":\"Samsung CLX-3300 Series PS\";\"Canon MF410\":"
+"\"Canon MF410 Series UFR II\""
+
+#: plugins/rdp/rdp_plugin.c:3291
+msgid "Local serial name"
+msgstr "Lokalno ime serijskih vrat"
+
+#: plugins/rdp/rdp_plugin.c:3291
+msgid "COM1, COM2, etc."
+msgstr "COM1, COM2 itd."
+
+#: plugins/rdp/rdp_plugin.c:3292
+msgid "Local serial driver"
+msgstr "Lokalni gonilnik serijskih vrat"
+
+#: plugins/rdp/rdp_plugin.c:3292
+msgid "Serial"
+msgstr "Serijsko"
+
+#: plugins/rdp/rdp_plugin.c:3293
+msgid "Local serial path"
+msgstr "Lokalna pot serijskih vrat"
+
+#: plugins/rdp/rdp_plugin.c:3293
+msgid "/dev/ttyS0, /dev/ttyS1, etc."
+msgstr "/dev/ttyS0, /dev/ttyS1 itd."
+
+#: plugins/rdp/rdp_plugin.c:3294
+msgid "Local parallel name"
+msgstr "Lokalno ime vzporednih vrat"
+
+#: plugins/rdp/rdp_plugin.c:3295
+msgid "Local parallel device"
+msgstr "Lokalna naprava vzporednih vrat"
+
+#: plugins/rdp/rdp_plugin.c:3296
+msgid "Name of smart card"
+msgstr "Ime pametne kartice"
+
+#: plugins/rdp/rdp_plugin.c:3297
+msgid "Dynamic virtual channel"
+msgstr "Dinamičen virtualen kanal"
+
+#: plugins/rdp/rdp_plugin.c:3297 plugins/rdp/rdp_plugin.c:3298
+msgid "<channel>[,<options>]"
+msgstr "<kanal>[,<možnosti>]"
+
+#: plugins/rdp/rdp_plugin.c:3298
+msgid "Static virtual channel"
+msgstr "Statičen virtualen kanal"
+
+#: plugins/rdp/rdp_plugin.c:3299
+msgid "TCP redirection"
+msgstr "Preusmeritev TCP"
+
+#: plugins/rdp/rdp_plugin.c:3299
+msgid "/PATH/TO/rdp2tcp"
+msgstr "/POT/DO/rdp2tcp"
+
+#: plugins/rdp/rdp_plugin.c:3300 plugins/rdp/rdp_settings.c:702
+msgid "Reconnect attempts number"
+msgstr "Število poskusov ponovne povezave"
+
+#: plugins/rdp/rdp_plugin.c:3300 plugins/rdp/rdp_settings.c:715
+msgid ""
+"The maximum number of reconnect attempts upon an RDP disconnect (default: 20)"
+msgstr ""
+"Največje število poskusov ponovne povezave ob prekinitvi RDP (privzeto: 20)"
+
+#: plugins/rdp/rdp_plugin.c:3301
+msgid "Move mouse when connection is idle"
+msgstr "Premaknite miško, ko je povezava v mirovanju"
+
+#: plugins/rdp/rdp_plugin.c:3302
+msgid "Press keys when connection is idle"
+msgstr "Pritisnite tipke, ko je povezava v mirovanju"
+
+#: plugins/rdp/rdp_plugin.c:3303
+msgid "Keys combination"
+msgstr "Kombinacija tipk"
+
+#: plugins/rdp/rdp_plugin.c:3305
+msgid "Attempt to connect in assistance mode"
+msgstr "Poskusi se povezati v načinu pomoči"
+
+#: plugins/rdp/rdp_plugin.c:3306
+msgid "Prefer IPv6 AAAA record over IPv4 A record"
+msgstr "Prednostno uporabi zapis IPv6 AAAA namesto zapisa IPv4 A"
+
+#: plugins/rdp/rdp_plugin.c:3308
+msgid "Force preferred IPv4 A record or IPv6 AAAA record"
+msgstr "Prisili prednostni zapis IPv4 A ali IPv6 AAAA"
+
+#: plugins/rdp/rdp_plugin.c:3310
+msgid "Share printers"
+msgstr "Deli tiskalnike"
+
+#: plugins/rdp/rdp_plugin.c:3311
+msgid "Share serial ports"
+msgstr "Deli serijska vrata"
+
+#: plugins/rdp/rdp_plugin.c:3312
+msgid "(SELinux) permissive mode for serial ports"
+msgstr "(SELinux) dopusten način za serijska vrata"
+
+#: plugins/rdp/rdp_plugin.c:3313
+msgid "Share parallel ports"
+msgstr "Deli vzporedna vrata"
+
+#: plugins/rdp/rdp_plugin.c:3314
+msgid "Share a smart card"
+msgstr "Deli pametno kartico"
+
+#: plugins/rdp/rdp_plugin.c:3315 plugins/vnc/vnc_plugin.c:2192
+msgid "Turn off clipboard sync"
+msgstr "Onemogoči usklajevanje odložišča"
+
+#: plugins/rdp/rdp_plugin.c:3316
+msgid "Ignore certificate"
+msgstr "Prezri potrdilo"
+
+#: plugins/rdp/rdp_plugin.c:3317
+msgid "Use the old license workflow"
+msgstr "Uporabi star potek dela z licencami"
+
+#: plugins/rdp/rdp_plugin.c:3317
+msgid "It disables CAL and hwId is set to 0"
+msgstr "Onemogoči CAL, hwId pa je nastavljen na 0"
+
+#: plugins/rdp/rdp_plugin.c:3319
+msgid "Attach to console (2003/2003 R2)"
+msgstr "Pripni na konzolo (Windows 2003 / 2003 R2)"
+
+#: plugins/rdp/rdp_plugin.c:3320
+msgid "Turn off fast-path"
+msgstr "Izklopi hitro pot"
+
+#: plugins/rdp/rdp_plugin.c:3321
+msgid "Server detection using Remote Desktop Gateway"
+msgstr "Zaznavanje strežnika z uporabo prehoda za oddaljeno namizje"
+
+#: plugins/rdp/rdp_plugin.c:3323
+msgid "Use system proxy settings"
+msgstr "Uporabi sistemske nastavitve posredniškega strežnika"
+
+#: plugins/rdp/rdp_plugin.c:3325
+msgid "Turn off automatic reconnection"
+msgstr "Izklopi samodejno ponovno povezovanje"
+
+#: plugins/rdp/rdp_plugin.c:3326
+msgid "Relax order checks"
+msgstr "Sprosti preverjanje vrstnega reda"
+
+#: plugins/rdp/rdp_plugin.c:3327
+msgid "Glyph cache"
+msgstr "Predpomnilnik glifov"
+
+#: plugins/rdp/rdp_plugin.c:3328
+msgid "Enable multitransport protocol (UDP)"
+msgstr "Omogoči protokol za večkraten prenos (UDP)"
+
+#: plugins/rdp/rdp_plugin.c:3328
+msgid "Using the UDP protocol may improve performance"
+msgstr "Uporaba protokola UDP lahko izboljša zmogljivost"
+
+#: plugins/rdp/rdp_plugin.c:3329
+msgid "Use base credentials for gateway too"
+msgstr "Uporabi osnovne poverilnice tudi za prehod"
+
+#: plugins/rdp/rdp_plugin.c:3331
+msgid "Enable Gateway websockets support"
+msgstr "Omogoči podporo za spletne vtičnice prehoda"
+
+#: plugins/rdp/rdp_plugin.c:3333
+msgid "Update framebuffer even when not visible"
+msgstr "Posodobi slikovni medpomnilnik, tudi ko ni viden"
+
+#: plugins/rdp/rdp_plugin.c:3334
+msgid "Allow sending empty password"
+msgstr "Dovoli pošiljanje praznega gesla"
+
+#: plugins/rdp/rdp_plugin.c:3360
+msgid "RDP - Remote Desktop Protocol"
+msgstr "RDP - Protokol za oddaljeno namizje"
+
+#: plugins/rdp/rdp_plugin.c:3385
+msgid "RDP - RDP File Handler"
+msgstr "RDP - RDP ročnik datotek"
+
+#: plugins/rdp/rdp_plugin.c:3401
+msgid "RDP - Preferences"
+msgstr "RDP - Možnosti"
+
+#: plugins/rdp/rdp_plugin.c:3454
+msgid "Export connection in Windows .rdp file format"
+msgstr "Izvozi povezavo v vrsti datoteke Windows .rdp"
+
+#: plugins/rdp/rdp_event.c:363
+#, c-format
+msgid "Reconnection attempt %d of %d…"
+msgstr "Poskus ponovne povezave %d od %d …"
+
+#. TRANSLATORS: the placeholder may be either an IP/FQDN or a server hostname
+#: plugins/rdp/rdp_event.c:1265
+#, c-format
+msgid "Connected to %s via RDP"
+msgstr "Povezan na %s prek RDP"
+
+#: plugins/rdp/rdp_settings.c:223
+msgid "<Auto-detect>"
+msgstr "<Samodejno zaznaj>"
+
+#: plugins/rdp/rdp_settings.c:276
+msgid "<Not set>"
+msgstr "<Ni nastavljeno>"
+
+#: plugins/rdp/rdp_settings.c:307
+msgid "<Choose a quality level to edit…>"
+msgstr "<Izberite raven kakovosti za urejanje …>"
+
+#: plugins/rdp/rdp_settings.c:453
+msgid "Keyboard layout"
+msgstr "Razporeditev tipk"
+
+#: plugins/rdp/rdp_settings.c:483
+msgid "Use client keyboard mapping"
+msgstr "Uporabi odjemalčevo preslikavo tipkovnice"
+
+#: plugins/rdp/rdp_settings.c:494
+msgid "Keyboard scancode remapping"
+msgstr "Preslikava skenirnih kod tipkovnice"
+
+#: plugins/rdp/rdp_settings.c:509
+msgid "List of key=value,… pairs to remap scancodes. E.g. 0x56=0x29,0x29=0x56"
+msgstr ""
+"Seznam parov ključ=vrednost,… za preslikavo skenirnih kod. Npr. "
+"0x56=0x29,0x29=0x56"
+
+#: plugins/rdp/rdp_settings.c:512
+msgid "FreeRDP > 2.3.0 is required to map scancodes"
+msgstr "Za preslikavo skenirnih kod je potreben FreeRDP > 2.3.0"
+
+#: plugins/rdp/rdp_settings.c:520
+msgid "Quality settings"
+msgstr "Nastavitve kakovosti"
+
+#: plugins/rdp/rdp_settings.c:543
+msgid "Wallpaper"
+msgstr "Ozadje"
+
+#: plugins/rdp/rdp_settings.c:551
+msgid "Window drag"
+msgstr "Vlečenje okna"
+
+#: plugins/rdp/rdp_settings.c:558
+msgid "Menu animation"
+msgstr "Animacija menija"
+
+#: plugins/rdp/rdp_settings.c:566
+msgid "Theme"
+msgstr "Tema"
+
+#: plugins/rdp/rdp_settings.c:573
+msgid "Cursor shadow"
+msgstr "Senca kazalke"
+
+#: plugins/rdp/rdp_settings.c:581
+msgid "Cursor blinking"
+msgstr "Utripajoča kazalka"
+
+#: plugins/rdp/rdp_settings.c:588
+msgid "Font smoothing"
+msgstr "Glajenje pisave"
+
+#: plugins/rdp/rdp_settings.c:596
+msgid "Composition"
+msgstr "Sestava"
+
+#: plugins/rdp/rdp_settings.c:606
+msgid "Remote scale factor"
+msgstr "Faktor skaliranja oddaljenega namizja"
+
+#: plugins/rdp/rdp_settings.c:621
+msgid "Desktop scale factor %"
+msgstr "Faktor skaliranja namizja v %"
+
+#: plugins/rdp/rdp_settings.c:633
+msgid "Device scale factor %"
+msgstr "Faktor skaliranja naprave v %"
+
+#: plugins/rdp/rdp_settings.c:656
+msgid "Desktop orientation"
+msgstr "Usmerjenost namizja"
+
+#: plugins/rdp/rdp_settings.c:676
+msgid "Input device settings"
+msgstr "Nastavitve vhodnih naprav"
+
+#: plugins/rdp/rdp_settings.c:695
+msgid "General settings"
+msgstr "Splošne nastavitve"
+
+#: plugins/rdp/rdp_settings.c:723
+msgid "Auth settings"
+msgstr "Nastavitve overjanja"
+
+#: plugins/rdp/rdp_settings.c:730
+msgid "FreeRDP auth-pkg-list"
+msgstr "Seznam paketov za overjanje FreeRDP"
+
+#: plugins/rdp/rdp_settings.c:743
+msgid "Authentication package filter(comma-separated list, use '!' to exclude)"
+msgstr ""
+"Filter paketov za overjanje (seznam, ločen z vejicami, uporabite »!« za "
+"izključitev)"
+
+#: plugins/tool_hello_world/plugin_config.h:40
+msgid "Hello, World!"
+msgstr "Pozdravljen, svet!"
+
+#: plugins/secret/src/glibsecret_plugin.c:188
+msgid "Secured password storage in the GNOME keyring"
+msgstr "Varno shranjevanje gesel v zbirki ključev GNOME"
+
+#: plugins/kwallet/src/kwallet_plugin_main.c:118
+msgid "Secured password storage in KWallet"
+msgstr "Varno shranjevanje gesel v KWallet"
+
+#: plugins/exec/exec_plugin_config.h:41
+msgid "Execute a command"
+msgstr "Izvedi ukaz"
+
+#: plugins/exec/exec_plugin.c:168
+msgid "You did not set any command to be executed"
+msgstr "Niste nastavili nobenega ukaza, ki naj se izvede"
+
+#: plugins/exec/exec_plugin.c:223
+msgid ""
+"Warning: Running a command synchronously may cause Remmina not to respond.\n"
+"Do you really want to continue?"
+msgstr ""
+"Opozorilo: Sinhrono izvajanje ukaza lahko povzroči neodzivnost programa "
+"Remmina.\n"
+"Ali res želite nadaljevati?"
+
+#: plugins/exec/exec_plugin.c:307
+msgid "Command"
+msgstr "Ukaz"
+
+#: plugins/exec/exec_plugin.c:308
+msgid "Asynchronous execution"
+msgstr "Asinhrono izvajanje"
+
+#: plugins/exec/exec_plugin.c:309
+msgid "Kill process on disconnect"
+msgstr "Prekini proces ob prekinitvi povezave"
+
+#: plugins/gvnc/gvnc_plugin_config.h:40
+msgid "Remmina VNC plugin for GNOME and KVM"
+msgstr "Vtičnik Remmina VNC za GNOME in KVM"
+
+#: plugins/gvnc/gvnc_plugin.c:461
+#, c-format
+msgid "Unsupported authentication type %u"
+msgstr "Nepodprta vrsta overjanja %u"
+
+#: plugins/gvnc/gvnc_plugin.c:473
+#, c-format
+msgid "Authentication failure: %s"
+msgstr "Napaka pri overjanju: %s"
+
+#: plugins/gvnc/gvnc_plugin.c:523 plugins/vnc/vnc_plugin.c:849
+msgid "Enter VNC authentication credentials"
+msgstr "Vnesite poverilnice za preverjanje pristnosti VNC"
+
+#: plugins/gvnc/gvnc_plugin.c:797
+msgid "Use server settings"
+msgstr "Uporabi nastavitve strežnika"
+
+#: plugins/gvnc/gvnc_plugin.c:798
+msgid "True colour (24 bits)"
+msgstr "Prava barva (24-bitna)"
+
+#: plugins/gvnc/gvnc_plugin.c:799
+msgid "High colour (16 bits)"
+msgstr "Visoka barva (16-bitna)"
+
+#: plugins/gvnc/gvnc_plugin.c:800
+msgid "Low colour (8 bits)"
+msgstr "Nizka barva (8-bitna)"
+
+#: plugins/gvnc/gvnc_plugin.c:801
+msgid "Ultra low colour (3 bits)"
+msgstr "Zelo nizka barva (3-bitna)"
+
+#: plugins/gvnc/gvnc_plugin.c:825
+msgid "VNC password"
+msgstr "Geslo VNC"
+
+#: plugins/gvnc/gvnc_plugin.c:827
+msgid "Use JPEG Compression"
+msgstr "Uporabi stiskanje JPEG"
+
+#: plugins/gvnc/gvnc_plugin.c:827
+msgid "This might not work on all VNC servers"
+msgstr "To morda ne bo delovalo na vseh strežnikih VNC"
+
+#: plugins/gvnc/gvnc_plugin.c:828
+msgid "Enable GTK-VNC debug"
+msgstr "Omogoči razhroščevanje GTK-VNC"
+
+#: plugins/gvnc/gvnc_plugin.c:845 plugins/vnc/vnc_plugin.c:2189
+msgid "Ignore remote bell messages"
+msgstr "Prezri oddaljena zvočna opozorila"
+
+#: plugins/gvnc/gvnc_plugin.c:848
+msgid "Shared connection"
+msgstr "Deljena povezava"
+
+#: plugins/gvnc/gvnc_plugin.c:848
+msgid ""
+"If the server should try to share the desktop by leaving other clients "
+"connected"
+msgstr ""
+"Ali naj strežnik poskuša deliti namizje tako, da pusti ostale odjemalce "
+"povezane"
+
+#: plugins/gvnc/gvnc_plugin.c:858
+msgid "Send Ctrl+Alt+_Del"
+msgstr "Pošlji Ctrl+Alt+_Del"
+
+#: plugins/gvnc/gvnc_plugin.c:859
+msgid "Send Ctrl+Alt+_Backspace"
+msgstr "Pošlji Ctrl+Alt+_Backspace"
+
+#: plugins/gvnc/gvnc_plugin.c:860
+msgid "Send Ctrl+Alt+_F1"
+msgstr "Pošlji Ctrl+Alt+_F1"
+
+#: plugins/gvnc/gvnc_plugin.c:861
+msgid "Send Ctrl+Alt+_F2"
+msgstr "Pošlji Ctrl+Alt+_F2"
+
+#: plugins/gvnc/gvnc_plugin.c:862
+msgid "Send Ctrl+Alt+_F3"
+msgstr "Pošlji Ctrl+Alt+_F3"
+
+#: plugins/gvnc/gvnc_plugin.c:863
+msgid "Send Ctrl+Alt+_F4"
+msgstr "Pošlji Ctrl+Alt+_F4"
+
+#: plugins/gvnc/gvnc_plugin.c:864
+msgid "Send Ctrl+Alt+_F5"
+msgstr "Pošlji Ctrl+Alt+_F5"
+
+#: plugins/gvnc/gvnc_plugin.c:865
+msgid "Send Ctrl+Alt+_F6"
+msgstr "Pošlji Ctrl+Alt+_F6"
+
+#: plugins/gvnc/gvnc_plugin.c:866
+msgid "Send Ctrl+Alt+_F7"
+msgstr "Pošlji Ctrl+Alt+_F7"
+
+#: plugins/gvnc/gvnc_plugin.c:867
+msgid "Send Ctrl+Alt+_F8"
+msgstr "Pošlji Ctrl+Alt+_F8"
+
+#: plugins/gvnc/gvnc_plugin.c:868
+msgid "Send Ctrl+Alt+_F9"
+msgstr "Pošlji Ctrl+Alt+_F9"
+
+#: plugins/gvnc/gvnc_plugin.c:869
+msgid "Send Ctrl+Alt+_F10"
+msgstr "Pošlji Ctrl+Alt+_F10"
+
+#: plugins/gvnc/gvnc_plugin.c:870
+msgid "Send Ctrl+Alt+_F11"
+msgstr "Pošlji Ctrl+Alt+_F11"
+
+#: plugins/gvnc/gvnc_plugin.c:871
+msgid "Send Ctrl+Alt+_F12"
+msgstr "Pošlji Ctrl+Alt+_F12"
+
+#: plugins/gvnc/gvnc_plugin.c:873
+msgid "Reboot remote host"
+msgstr "Ponovni zagon oddaljenega gostitelja"
+
+#: plugins/gvnc/gvnc_plugin.c:874
+msgid "Reset remote host (hard reboot)"
+msgstr "Ponastavitev oddaljenega gostitelja (trd ponovni zagon)"
+
+#: plugins/gvnc/gvnc_plugin.c:875
+msgid "Shutdown remote host"
+msgstr "Izklop oddaljenega gostitelja"
+
+#: plugins/www/www_config.h:43
+msgid "Remmina web-browser plugin"
+msgstr "Vtičnik Remmina za spletni brskalnik"
+
+#: plugins/www/www_plugin.c:99
+msgid "File downloaded"
+msgstr "Datoteka je prenešena"
+
+#: plugins/www/www_plugin.c:588
+msgid "Enter WWW authentication credentials"
+msgstr "Vnesite poverilnice za preverjanje pristnosti WWW"
+
+#: plugins/www/www_plugin.c:898
+msgid "URL"
+msgstr "URL"
+
+#: plugins/www/www_plugin.c:898
+msgid "http://address or https://address"
+msgstr "http://naslov ali https://naslov"
+
+#: plugins/www/www_plugin.c:915
+msgid "User agent"
+msgstr "Uporabniški agent"
+
+#: plugins/www/www_plugin.c:916
+msgid "Proxy URL"
+msgstr "URL posredniškega strežnika"
+
+#: plugins/www/www_plugin.c:916
+msgid "E.g. https://example.org, socks://mysocks:1080"
+msgstr "Npr. https://example.org, socks://mojsocks:1080"
+
+#: plugins/www/www_plugin.c:917
+msgid "Turn on Java support"
+msgstr "Vklopi podporo za Javo"
+
+#: plugins/www/www_plugin.c:918
+msgid "Turn on smooth scrolling"
+msgstr "Vklopi gladko drsenje"
+
+#: plugins/www/www_plugin.c:919
+msgid "Turn on spatial navigation"
+msgstr "Vklopi prostorsko navigacijo"
+
+#: plugins/www/www_plugin.c:922
+msgid "Turn on plugin support"
+msgstr "Vklopi podporo za vtičnike"
+
+#: plugins/www/www_plugin.c:923
+msgid "Turn on WebGL support"
+msgstr "Vklopi podporo za WebGL"
+
+#: plugins/www/www_plugin.c:925
+msgid "Turn on HTML5 audio support"
+msgstr "Vklopi podporo za zvok HTML5"
+
+#: plugins/www/www_plugin.c:926
+msgid "Ignore TLS errors"
+msgstr "Prezri napake TLS"
+
+#: plugins/www/www_plugin.c:929
+msgid "Turn on Web Inspector"
+msgstr "Vklopi spletni inšpektor"
+
+#: plugins/vnc/vnc_plugin.h:42
+msgid "Remmina VNC Plugin"
+msgstr "Vtičnik Remmina VNC"
+
+#: plugins/vnc/vnc_plugin.h:47
+msgid "Remmina VNC listener Plugin"
+msgstr "Vtičnik Remmina VNC listener"
+
+#: plugins/vnc/vnc_plugin.c:796
+msgid "Enter VNC password"
+msgstr "Vnesi VNC geslo"
+
+#: plugins/vnc/vnc_plugin.c:957
+msgid "Unable to connect to VNC server"
+msgstr "Ni mogoča povezava z strežnikom VNC"
+
+#: plugins/vnc/vnc_plugin.c:958
+#, c-format
+msgid "Couldn’t convert '%s' to host address"
+msgstr "Ni mogoče pretvoriti '%s' v naslov gostitelja"
+
+#: plugins/vnc/vnc_plugin.c:959
+#, c-format
+msgid "VNC connection failed: %s"
+msgstr "Povezava VNC spodletela: %s"
+
+#: plugins/vnc/vnc_plugin.c:960
+msgid "Your connection has been rejected."
+msgstr "Vaša povezava je bila zavrnjena."
+
+#: plugins/vnc/vnc_plugin.c:987
+#, c-format
+msgid "The VNC server requested an unknown authentication method. %s"
+msgstr "Strežnik VNC je zahteval neznan način overitve. %s"
+
+#: plugins/vnc/vnc_plugin.c:989
+msgid "Please retry after turning on encryption for this profile."
+msgstr "Poskusite znova po vklopu šifriranja za ta profil."
+
+#: plugins/vnc/vnc_plugin.c:1765
+#, c-format
+msgid "Connected to %s via VNC"
+msgstr "Povezan na %s prek VNC"
+
+#: plugins/vnc/vnc_plugin.c:1772
+#, c-format
+msgid "Connected to %s:%d via VNC"
+msgstr "Povezan na %s:%d prek VNC"
+
+#: plugins/vnc/vnc_plugin.c:1795
+#, c-format
+msgid "Disconnected from %s:%d via VNC"
+msgstr "Povezava na %s:%d prek VNC je prekinjena"
+
+#: plugins/vnc/vnc_plugin.c:2092
+msgid ""
+"Connect to VNC using a repeater:\n"
+"  • The server field must contain the repeater ID, e.g. ID:123456789\n"
+"  • The repeater field have to be set to the repeater IP and port, like:\n"
+"    10.10.10.12:5901\n"
+"  • From the remote VNC server, you will connect to\n"
+"    the repeater, e.g. with x11vnc:\n"
+"    x11vnc -connect repeater=ID:123456789+10.10.10.12:5500"
+msgstr ""
+"Poveži se z VNC prek ponavljalnika:\n"
+"  • Polje strežnika mora vsebovati ID ponavljalnika, npr. ID:123456789\n"
+"  • Polje ponavljalnika mora biti nastavljeno na IP in vrata ponavljalnika, "
+"kot:\n"
+"10.10.10.12:5901\n"
+"  • Z oddaljenega strežnika VNC se boste povezali na\n"
+"    ponavljalnik, npr. z x11vnc:\n"
+"    x11vnc -connect repeater=ID:123456789+10.10.10.12:5500"
+
+#: plugins/vnc/vnc_plugin.c:2101
+msgid ""
+"Listening for remote VNC connection:\n"
+"  • The “Listen on port” field is the port Remmina will listen to,\n"
+"    e.g. 8888\n"
+"  • From the remote VNC server, you will connect to\n"
+"    Remmina, e.g. with x11vnc:\n"
+"    x11vnc -display :0 -connect 192.168.1.36:8888"
+msgstr ""
+"Poslušanje oddaljene povezave VNC:\n"
+"  • Polje »Poslušaj na vratih« so vrata, ki jih bo Remmina poslušala,\n"
+"    npr. 8888\n"
+"  • Z oddaljenega strežnika VNC se boste povezali na Remmina,\n"
+"    npr. z x11vnc:\n"
+"    x11vnc -display :0 -connect 192.168.1.36:8888"
+
+#: plugins/vnc/vnc_plugin.c:2109
+msgid ""
+"Lock the aspect ratio when dynamic resolution is enabled:\n"
+"\n"
+"  • The aspect ratio should be entered as a decimal number, e.g. 1.777\n"
+"  • 16:9 corresponds roughly to 1.7777, 4:3 corresponds roughly to 1.333\n"
+"  • The default value of 0 does not enforce any aspect ratio"
+msgstr ""
+"Zakleni razmerje stranic, ko je omogočena dinamična ločljivost:\n"
+"\n"
+"  • Razmerje stranic vnesite kot decimalno število, npr. 1,777\n"
+"  • 16 : 9 ustreza približno 1,7777, 4 : 3 ustreza približno 1,333\n"
+"  • Privzeta vrednost 0 ne uveljavlja nobenega razmerja stranic"
+
+#: plugins/vnc/vnc_plugin.c:2116
+msgid ""
+"Overriding the pre-set VNC encoding quality:\n"
+"\n"
+"  • “Poor (fastest)” sets encoding to “copyrect zlib hextile raw”\n"
+"  • “Medium” sets encoding to “tight zrle ultra copyrect hextile zlib corre "
+"rre raw”\n"
+"  • “Good” sets encoding to “tight zrle ultra copyrect hextile zlib corre "
+"rre raw”\n"
+"  • “Best (slowest)” sets encoding to “copyrect zrle ultra zlib hextile "
+"corre rre raw”"
+msgstr ""
+"Prepisovanje vnaprej nastavljene kakovosti kodiranja VNC:\n"
+"\n"
+"  • »Slaba (najhitreje)« nastavi kodiranje na »copyrect zlib hextile raw«\n"
+"  • »Srednja« nastavi kodiranje na »tight zrle ultra copyrect hextile zlib "
+"corre rre raw«\n"
+"  • »Dobra« nastavi kodiranje na »tight zrle ultra copyrect hextile zlib "
+"corre rre raw«\n"
+"  • »Najboljša (najpočasneje)« nastavi kodiranje na »copyrect zrle ultra "
+"zlib hextile corre rre raw«"
+
+#: plugins/vnc/vnc_plugin.c:2125
+msgid ""
+"VNC timeout length in seconds\n"
+"  • This timeout controls how long the client will try to contact the server "
+"before dropping the connection"
+msgstr ""
+"Časovna omejitev VNC v sekundah\n"
+"  • Ta časovna omejitev določa, kako dolgo bo odjemalec poskušal vzpostaviti "
+"stik s strežnikom, preden prekine povezavo"
+
+#: plugins/vnc/vnc_plugin.c:2149
+msgid "Repeater"
+msgstr "Ponavljalnik"
+
+#: plugins/vnc/vnc_plugin.c:2161
+msgid "Listen on port"
+msgstr "Poslušaj na vratih"
+
+#: plugins/vnc/vnc_plugin.c:2181
+msgid "Override pre-set VNC encodings"
+msgstr "Preglasi vnaprej nastavljena kodiranja VNC"
+
+#: plugins/vnc/vnc_plugin.c:2182
+msgid "Dynamic resolution enforced aspect ratio"
+msgstr "Uveljavljeno razmerje stranic pri dinamični ločljivosti"
+
+#: plugins/vnc/vnc_plugin.c:2184
+msgid "TCP_USER_TIMEOUT length (seconds)"
+msgstr "Dolžina TCP_USER_TIMEOUT (sekunde)"
+
+#: plugins/vnc/vnc_plugin.c:2186
+msgid "Force tight encoding"
+msgstr "Vsili ozko kodiranje"
+
+#: plugins/vnc/vnc_plugin.c:2186
+msgid "Enabling this may help when the remote desktop looks scrambled"
+msgstr ""
+"Omogočanje te možnosti lahko pomaga, če je oddaljeno namizje videti popačeno"
+
+#: plugins/vnc/vnc_plugin.c:2190 plugins/vnc/vnc_plugin.c:2205
+msgid "Prevent local interaction on the server"
+msgstr "Prepreči lokalno interakcijo na strežniku"
+
+#: plugins/vnc/vnc_plugin.c:2191
+msgid "Show remote cursor"
+msgstr "Prikaži oddaljeno kazalko"
+
+#: plugins/vnc/vnc_plugin.c:2193
+msgid "Turn off encryption"
+msgstr "Izklopi šifriranje"
+
+#: plugins/vnc/vnc_plugin.c:2195
+msgid "Close on connection failure"
+msgstr "Zapri ob napaki pri povezavi"
+
+#: plugins/vnc/vnc_plugin.c:2207
+msgid "Open Chat…"
+msgstr "Odpri pogovor…"
+
+#: data/ui/remmina_passwd.glade:6 data/ui/remmina_mpc.glade:271
+msgid "Set new password"
+msgstr "Nastavi novo geslo"
+
+#: data/ui/remmina_passwd.glade:35
+msgid "OK"
+msgstr "V redu"
+
+#: data/ui/remmina_passwd.glade:85
+msgid "Verify password"
+msgstr "Preveri geslo"
+
+#: data/ui/remmina_spinner.glade:54
+msgid "Please wait…"
+msgstr "Počakajte …"
+
+#: data/ui/remmina_key_chooser.glade:14 data/ui/remmina_key_chooser.glade:15
+#: data/ui/remmina_string_list.glade:20 data/ui/remmina_string_list.glade:137
+msgid "_Remove"
+msgstr "_Odstrani"
+
+#: data/ui/remmina_key_chooser.glade:23
+msgid "Choose a new key"
+msgstr "Izberite novo tipko"
+
+#: data/ui/remmina_key_chooser.glade:84 data/ui/remmina_key_chooser.glade:88
+msgid "Allow key modifiers"
+msgstr "Dovoli modifikacijske tipke"
+
+#: data/ui/remmina_key_chooser.glade:121
+msgid "Please press the new key…"
+msgstr "Pritisnite novo tipko …"
+
+#: data/ui/remmina_info.glade:90
+msgid ""
+"<big><b>The news failed to load</b></big>\n"
+"\n"
+"<span>\n"
+"<a href=\"https://gitlab.com/Remmina/Remmina/-/tags/\" title=\"Remmina "
+"release notes\"><i>Visit the website to read the release notes</i></a>.\n"
+"</span>"
+msgstr ""
+"<big><b>Novic ni bilo možno naložiti</b></big>\n"
+"\n"
+"<span>\n"
+"<a href=\"https://gitlab.com/Remmina/Remmina/-/tags/\" title=\"Remmina "
+"release notes\"><i>Obiščite spletno stran, da preberete opombe ob izdaji</"
+"i></a>.\n"
+"</span>"
+
+#: data/ui/remmina_about.glade:32 data/ui/remmina_main.glade:429
+msgid "About"
+msgstr "O programu"
+
+#: data/ui/remmina_about.glade:36
+msgid ""
+"Copyright © 2023–2024 Hiroyuki Tanaka, Sunil Bhat\n"
+"Copyright © 2014–2023 Antenore Gatta, Giovanni Panozzo\n"
+"Copyright © 2009–2014 Vic Lee\n"
+"More details in COPYING"
+msgstr ""
+"Avtorske pravice © 2023–2023 Hiroyuki Tanaka, Sunil Bhat\n"
+"Avtorske pravice © 2014–2023 Antenore Gatta, Giovanni Panozzo.\n"
+"Avtorske pravice © 2009–2014 Vic Lee\n"
+"Več podrobnosti v datoteki COPYING"
+
+#: data/ui/remmina_about.glade:41
+msgid "https://www.remmina.org/"
+msgstr "https://www.remmina.org/"
+
+#: data/ui/remmina_search_popover.glade:56 data/ui/remmina_search.glade:61
+msgid "Search"
+msgstr "Iskanje"
+
+#: data/ui/remmina_search_popover.glade:70 data/ui/remmina_search.glade:75
+msgid "Search for previous occurrence"
+msgstr "Išči prejšnjo pojavitev"
+
+#: data/ui/remmina_search_popover.glade:93 data/ui/remmina_search.glade:98
+msgid "Search for next occurrence"
+msgstr "Išči naslednjo pojavitev"
+
+#: data/ui/remmina_search_popover.glade:125 data/ui/remmina_search.glade:130
+msgid "Toggle search options"
+msgstr "Preklopi možnosti iskanja"
+
+#: data/ui/remmina_search_popover.glade:186 data/ui/remmina_search.glade:191
+msgid "_Match case"
+msgstr "_Razlikuj velike/male črke"
+
+#: data/ui/remmina_search_popover.glade:203 data/ui/remmina_search.glade:208
+msgid "Match _entire word only"
+msgstr "Upoštevaj samo _cele besede"
+
+#: data/ui/remmina_search_popover.glade:220 data/ui/remmina_search.glade:225
+msgid "Match as _regular expression"
+msgstr "Ujemaj kot _regularni izraz"
+
+#: data/ui/remmina_search_popover.glade:237 data/ui/remmina_search.glade:242
+msgid "_Wrap around"
+msgstr "Pre_lomi vrstice"
+
+#: data/ui/remmina_preferences.glade:63
+msgid "Double-click action"
+msgstr "Dejanje ob dvojnem kliku"
+
+#: data/ui/remmina_preferences.glade:79
+msgid "Open connection"
+msgstr "Odpri povezavo"
+
+#: data/ui/remmina_preferences.glade:80
+msgid "Edit settings"
+msgstr "Uredi nastavitve"
+
+#: data/ui/remmina_preferences.glade:96
+msgid "Scaling quality"
+msgstr "Kakovost povečave"
+
+#: data/ui/remmina_preferences.glade:112
+msgid "Nearest"
+msgstr "Najbližje"
+
+#: data/ui/remmina_preferences.glade:113
+msgid "Tiles"
+msgstr "Ploščice"
+
+#: data/ui/remmina_preferences.glade:114
+msgid "Bilinear"
+msgstr "Bilinearno"
+
+#: data/ui/remmina_preferences.glade:115
+msgid "Hyper"
+msgstr "Hyper"
+
+#: data/ui/remmina_preferences.glade:131
+msgid "Step size for auto-scroll"
+msgstr "Velikost koraka za samodejno pomikanje"
+
+#: data/ui/remmina_preferences.glade:160
+msgid "Maximal amount of recent items"
+msgstr "Največje število nedavnih elementov"
+
+#: data/ui/remmina_preferences.glade:175
+msgid "Screen resolutions"
+msgstr "Ločljivosti zaslona"
+
+#: data/ui/remmina_preferences.glade:221
+msgid "Folder for screenshots"
+msgstr "Mapa za posnetke zaslona"
+
+#: data/ui/remmina_preferences.glade:233
+msgid "Choose a folder to save screenshots from Remmina in."
+msgstr "Izberite mapo za shranjevanje posnetkov zaslona programa Remmina."
+
+#: data/ui/remmina_preferences.glade:237 data/ui/remmina_preferences.glade:322
+msgid "Select a folder"
+msgstr "Izberite mapo"
+
+#: data/ui/remmina_preferences.glade:248
+msgid "Set up"
+msgstr "Nastavitev"
+
+#: data/ui/remmina_preferences.glade:270
+msgid "Screenshot filenames"
+msgstr "Imena datotek posnetkov zaslona"
+
+#: data/ui/remmina_preferences.glade:282
+msgid ""
+"%p Profile name\n"
+"%h Server name/IP\n"
+"%Y Year, %m Month, %d Day, %H Hour, %M Minute, %S Seconds (UTC time)"
+msgstr ""
+"%p Ime profila\n"
+"%h Ime strežnika/IP\n"
+"%Y Leto, %m Mesec, %d Dan, %H Ura, %M Minuta, %S Sekunde (čas UTC)"
+
+#: data/ui/remmina_preferences.glade:300
+msgid ""
+"The folder connection profiles are saved in, it defaults to the XDG_USER_DATA"
+msgstr ""
+"Mapa, v katero se shranjujejo profili povezav; privzeto je to XDG_USER_DATA"
+
+#. The folder where profiles are saved
+#: data/ui/remmina_preferences.glade:305
+msgid "Remmina data folder"
+msgstr "Podatkovna mapa Remmina"
+
+#: data/ui/remmina_preferences.glade:317
+msgid "Choose a folder to save connection profiles from Remmina in."
+msgstr "Izberite mapo za shranjevanje profilov povezav Remmina."
+
+#: data/ui/remmina_preferences.glade:335
+msgid "Remember last view for each connection"
+msgstr "Zapomni si zadnji pogled za vsako povezavo"
+
+#: data/ui/remmina_preferences.glade:339
+msgid "Remember last view mode"
+msgstr "Zapomni si zadnji način pogleda"
+
+#: data/ui/remmina_preferences.glade:365
+msgid ""
+"Set a custom filename for your Remmina connection profiles, using a "
+"formatting string."
+msgstr ""
+"Nastavite poljubno ime datoteke za povezovalne profile Remmina z uporabo "
+"oblikovnega niza."
+
+#: data/ui/remmina_preferences.glade:369
+msgid "Template for profile filenames"
+msgstr "Predloga za imena datotek profilov"
+
+#. Placeholders used to name a Remmina connection profile
+#: data/ui/remmina_preferences.glade:381
+msgid ""
+"%G Name of group (slashes \\/ are converted to dashes -)\n"
+"%P Protocol name\n"
+"%N Connection name\n"
+"%h Hostname/IP "
+msgstr ""
+"%G Ime skupine (poševnice \\/ so pretvorjene v -)\n"
+"%P Ime protokola\n"
+"%N Ime povezave\n"
+"%h Ime gostitelja/IP "
+
+#: data/ui/remmina_preferences.glade:400
+msgid "Only save generated screenshots, don't copy them to clipboard."
+msgstr "Shrani le ustvarjene posnetke zaslona in jih ne kopiraj na odložišče."
+
+#: data/ui/remmina_preferences.glade:404
+msgid "Prevent screenshots from entering clipboard"
+msgstr "Prepreči kopiranje posnetkov zaslona na odložišče"
+
+#: data/ui/remmina_preferences.glade:443 data/ui/remmina_main.glade:103
+#: data/ui/remmina_main.glade:105
+msgid "Clear"
+msgstr "Počisti"
+
+#: data/ui/remmina_preferences.glade:465
+msgid "Confirm before closing multiple tabs"
+msgstr "Potrdi pred zapiranjem več zavihkov"
+
+#: data/ui/remmina_preferences.glade:497
+msgid "Disable anonymous statistics"
+msgstr "Onemogoči anonimno statistiko"
+
+#: data/ui/remmina_preferences.glade:529
+msgid ""
+"Disable news from <a href=\"https://remmina.org\" title=\"Remmina news "
+"site\">remmina.org</a>"
+msgstr ""
+"Onemogoči novice s spletnega mesta <a href=\"https://remmina.org\" "
+"title=\"Remmina news site\">remmina.org</a>"
+
+#: data/ui/remmina_preferences.glade:562
+msgid "Disable tip of the day"
+msgstr "Onemogoči nasvet dneva"
+
+#: data/ui/remmina_preferences.glade:614
+msgid "General"
+msgstr "Splošno"
+
+#: data/ui/remmina_preferences.glade:639
+msgid "Always show tabs"
+msgstr "Vedno prikaži zavihke"
+
+#: data/ui/remmina_preferences.glade:655
+msgid "Hide the toolbar shown in the tabbed interface"
+msgstr "Skrij orodno vrstico v vmesniku z zavihki"
+
+#: data/ui/remmina_preferences.glade:676
+msgid "Default view"
+msgstr "Privzet pogled"
+
+#: data/ui/remmina_preferences.glade:690
+msgid "Automatic"
+msgstr "Samodejno"
+
+#: data/ui/remmina_preferences.glade:691
+msgid "Scrolled window"
+msgstr "Drsno okno"
+
+#: data/ui/remmina_preferences.glade:693
+msgid "Viewport fullscreen"
+msgstr "Celozaslonski način vidnega polja"
+
+#. How tabs are grouped in the Remmina connection window
+#: data/ui/remmina_preferences.glade:709
+msgctxt "Appearance preferences"
+msgid "Tabs grouping"
+msgstr "Združevanje zavihkov"
+
+#: data/ui/remmina_preferences.glade:721
+msgid "By group"
+msgstr "Po skupini"
+
+#: data/ui/remmina_preferences.glade:722
+msgid "By protocol"
+msgstr "Po protokolu"
+
+#: data/ui/remmina_preferences.glade:723
+msgid "Per connection"
+msgstr "Na povezavo"
+
+#: data/ui/remmina_preferences.glade:735
+msgid "Fullscreen on the same screen as the connection window"
+msgstr "Celozaslonski način na istem zaslonu kot okno povezave"
+
+#: data/ui/remmina_preferences.glade:758
+msgid "Peeking"
+msgstr "Kukanje"
+
+#: data/ui/remmina_preferences.glade:759
+msgid "Hidden"
+msgstr "Skrito"
+
+#: data/ui/remmina_preferences.glade:761
+msgid "Minimal"
+msgstr "Minimalno"
+
+#: data/ui/remmina_preferences.glade:777
+msgid "Fullscreen toolbar visibility"
+msgstr "Vidnost orodne vrstice v celozaslonskem načinu"
+
+#: data/ui/remmina_preferences.glade:792
+msgid "Fullscreen toolbar delay (in seconds)"
+msgstr "Zakasnitev orodne vrstice v celozaslonskem načinu (v sekundah)"
+
+#: data/ui/remmina_preferences.glade:816
+msgid "Hide the search bar shown in the main window"
+msgstr "Skrij iskalno vrstico v glavnem oknu"
+
+#: data/ui/remmina_preferences.glade:832
+msgid "Follow system light/dark theme"
+msgstr "Upoštevaj sistemsko svetlo/temno temo"
+
+#: data/ui/remmina_preferences.glade:836
+msgid ""
+"Automatically switch between the light and dark theme to match the desktop "
+"setting, and keep in sync when it changes."
+msgstr ""
+"Samodejno preklopi med svetlo in temno temo glede na nastavitve namizja in "
+"ohrani usklajenost ob spremembah."
+
+#: data/ui/remmina_preferences.glade:850
+msgid "Prefer dark theme"
+msgstr "Prednost daj temni temi"
+
+#: data/ui/remmina_preferences.glade:854
+msgid ""
+"If a GTK theme includes a dark variant, it will be used instead of the "
+"configured theme."
+msgstr ""
+"Če tema GTK vključuje temno različico, bo uporabljena namesto nastavljene "
+"teme."
+
+#: data/ui/remmina_preferences.glade:849
+msgid "Always show notes"
+msgstr "Vedno pokaži opombe"
+
+#: data/ui/remmina_preferences.glade:853
+msgid "Add a column displaying any notes associated with a connection."
+msgstr "Dodaj stolpec, ki prikazuje vse opombe, povezane s povezavo."
+
+#: data/ui/remmina_preferences.glade:866
+msgid "Display message prompts on the left side of the screen"
+msgstr "Prikaži pozive s sporočili na levi strani zaslona"
+
+#: data/ui/remmina_preferences.glade:883
+msgid "If supported, launch in fullscreen by default"
+msgstr "Če je podprto, privzeto zaženi v celozaslonskem načinu"
+
+#: data/ui/remmina_preferences.glade:900
+msgid "If supported, launch with dynamic resolution by default"
+msgstr "Če je podprto, privzeto zaženi z dinamično ločljivostjo"
+
+#: data/ui/remmina_preferences.glade:917
+msgid "Multimonitor: performs adjustments on the toolbar position"
+msgstr "Več zaslonov: prilagodi položaj orodne vrstice"
+
+#: data/ui/remmina_preferences.glade:941
+msgid "“Grab all keyboard events” status colour"
+msgstr "Barva stanja »Zgrabi vse dogodke tipkovnice«"
+
+#: data/ui/remmina_preferences.glade:952
+msgid ""
+"Hexadecimal- or colour names (red, #ff0000).\n"
+"It changes the background colour of connection names in the Remmina "
+"connection toolbar (when in fullscreen)."
+msgstr ""
+"Šestnajstiška imena ali imena barv (red, #ff0000).\n"
+"Spremeni barvo ozadja imen povezav v orodni vrstici Remmina (v "
+"celozaslonskem načinu)."
+
+#: data/ui/remmina_preferences.glade:969
+msgid "Enable/Disable “Grab all keyboard events” status colour"
+msgstr "Omogoči/onemogoči barvo stanja »Zgrabi vse dogodke tipkovnice«"
+
+#: data/ui/remmina_preferences.glade:1032
+msgid "Appearance"
+msgstr "Videz"
+
+#: data/ui/remmina_preferences.glade:1058
+msgid "Show new connection on top of the menu"
+msgstr "Prikaži novo povezavo na vrhu menija"
+
+#: data/ui/remmina_preferences.glade:1077
+msgid "Hide total count shown in the group menu"
+msgstr "Skrij skupno število v meniju skupin"
+
+#: data/ui/remmina_preferences.glade:1095
+msgid "No tray icon"
+msgstr "Brez ikone v sistemski vrstici"
+
+#: data/ui/remmina_preferences.glade:1114
+msgid "Start in tray upon user login"
+msgstr "Zaženi v sistemski vrstici ob prijavi uporabnika"
+
+#: data/ui/remmina_preferences.glade:1145
+msgid "Applet"
+msgstr "Aplet"
+
+#: data/ui/remmina_preferences.glade:1177
+msgid "Host key"
+msgstr "Gostiteljska tipka"
+
+#: data/ui/remmina_preferences.glade:1209
+msgid "Show/hide fullscreen"
+msgstr "Prikaži/skrij celozaslonski način"
+
+#: data/ui/remmina_preferences.glade:1240
+msgid "Auto-fit window"
+msgstr "Samodejno prilagodi okno"
+
+#: data/ui/remmina_preferences.glade:1317
+msgid "Apply/remove scaling"
+msgstr "Uporabi/odstrani prilagajanje velikosti"
+
+#: data/ui/remmina_preferences.glade:1348
+msgid "Grab keyboard"
+msgstr "Zajemi tipkovnico"
+
+#: data/ui/remmina_preferences.glade:1441
+msgid "Show/hide toolbar"
+msgstr "Pokaži/skrij orodno vrstico"
+
+#: data/ui/remmina_preferences.glade:1504
+#: data/ui/remmina_preferences.glade:1514
+msgid "View-only mode"
+msgstr "Način samo za ogled"
+
+#: data/ui/remmina_preferences.glade:1571
+msgid "Send clipboard as keystrokes"
+msgstr "Pošlji odložišče kot pritiske tipk"
+
+#: data/ui/remmina_preferences.glade:1581
+msgid "Send-clipboard"
+msgstr "Pošlji-odložišče"
+
+#: data/ui/remmina_preferences.glade:1611
+msgid "Keyboard"
+msgstr "Tipkovnica"
+
+#: data/ui/remmina_preferences.glade:1642
+msgid "Local SSH port"
+msgstr "Lokalna vrata SSH"
+
+#: data/ui/remmina_preferences.glade:1666
+msgid "Parse ~/.ssh/config"
+msgstr "Razčleni ~/.ssh/config"
+
+#: data/ui/remmina_preferences.glade:1690
+msgid "No logging at all"
+msgstr "Brez beleženja"
+
+#: data/ui/remmina_preferences.glade:1691
+msgid "Rare conditions or warnings"
+msgstr "Redki pogoji ali opozorila"
+
+#: data/ui/remmina_preferences.glade:1692
+msgid "API-accessible entrypoints"
+msgstr "Vstopne točke, dostopne prek API-ja"
+
+#: data/ui/remmina_preferences.glade:1693
+msgid "Lower level protocol info, packet level"
+msgstr "Informacije o protokolu nižje ravni, raven paketov"
+
+#: data/ui/remmina_preferences.glade:1694
+msgid "Function entering and leaving"
+msgstr "Vstopanje v funkcije in izstopanje iz njih"
+
+#: data/ui/remmina_preferences.glade:1711
+msgid "SSH log level"
+msgstr "Raven beleženja SSH"
+
+#. http://man7.org/linux/man-pages/man7/tcp.7.html
+#: data/ui/remmina_preferences.glade:1782
+msgid "Seconds of connection idleness before TCP keepalive probes are sent."
+msgstr ""
+"Sekunde nedejavnosti povezave, preden se pošljejo poskusi ohranjanja "
+"povezave TCP."
+
+#. http://man7.org/linux/man-pages/man7/tcp.7.html
+#: data/ui/remmina_preferences.glade:1798
+msgid "Seconds between each keepalive probe."
+msgstr "Sekunde med posameznimi poskusi ohranjanja povezave."
+
+#. http://man7.org/linux/man-pages/man7/tcp.7.html
+#: data/ui/remmina_preferences.glade:1814
+msgid ""
+"Number of keepalive probes sent via TCP connection before it is dropped."
+msgstr ""
+"Število poskusov ohranjanja povezave, poslanih prek povezave TCP, preden se "
+"ta prekine."
+
+#. http://man7.org/linux/man-pages/man7/tcp.7.html
+#: data/ui/remmina_preferences.glade:1830
+msgid ""
+"Amount of milliseconds to attempt acknowledging data before closing the "
+"corresponding TCP connection forcibly."
+msgstr ""
+"Število milisekund za poskus potrditve podatkov pred prisilnim zaprtjem "
+"ustrezne povezave TCP."
+
+#: data/ui/remmina_preferences.glade:1856
+msgid "SSH options"
+msgstr "Možnosti SSH"
+
+#: data/ui/remmina_preferences.glade:1873
+msgid ""
+"Time in seconds before Remmina will lock the session and asks for a password "
+"again. Default: 300 Seconds."
+msgstr ""
+"Čas v sekundah, po katerem bo Remmina zaklenila sejo in ponovno zahtevala "
+"geslo. Privzeto: 300 sekund."
+
+#: data/ui/remmina_preferences.glade:1885
+msgid "Set and use a secret key to protect Remmina from unauthorized use."
+msgstr ""
+"Nastavite in uporabite skrivni ključ za zaščito Remmine pred nepooblaščeno "
+"uporabo."
+
+#: data/ui/remmina_preferences.glade:1890
+msgid "Remmina password"
+msgstr "Geslo Remmina"
+
+#: data/ui/remmina_preferences.glade:1901
+msgid "Use secret key authentication for some widgets"
+msgstr "Za nekatere dodatke uporabi preverjanje pristnosti s skrivnim ključem"
+
+#: data/ui/remmina_preferences.glade:1921
+msgid "Valid for"
+msgstr "Velja še"
+
+#: data/ui/remmina_preferences.glade:1932
+msgid "Number of seconds to keep password valid for"
+msgstr "Število sekund veljavnosti gesla"
+
+#: data/ui/remmina_preferences.glade:1937
+msgid "timeout in seconds (default 300)"
+msgstr "časovna omejitev v sekundah (privzeto 300)"
+
+#: data/ui/remmina_preferences.glade:1949
+msgid "Enter your Remmina password to connect"
+msgstr "Za povezavo vnesite geslo Remmina"
+
+#. “Require to connect” is “Require the Remmina password before to connect”, the Remmina password is the Master/Principal Password, that is used to protect Remmina from unauthorized use.
+#: data/ui/remmina_preferences.glade:1953
+msgid "Require to connect"
+msgstr "Zahtevaj za povezavo"
+
+#: data/ui/remmina_preferences.glade:1964
+msgid "Creation, editing, copying, and deletions require the Remmina password"
+msgstr ""
+"Za ustvarjanje, urejanje, kopiranje in brisanje je potrebno geslo Remmina"
+
+#. Creation, editing, copying, and deletions require the primary password
+#: data/ui/remmina_preferences.glade:1968
+msgid "Require to modify"
+msgstr "Zahtevaj za spreminjanje"
+
+#: data/ui/remmina_preferences.glade:1979
+msgid "Enter your Remmina password to view passwords"
+msgstr "Za ogled gesel vnesite geslo Remmina"
+
+#. “Require to view passwords” is “Require the Remmina password before to connect”, the Remmina password is the Master/Principal Password, that is used to protect Remmina from unauthorized use.
+#: data/ui/remmina_preferences.glade:1983
+msgid "Require to view passwords"
+msgstr "Zahtevaj ogled gesel"
+
+#: data/ui/remmina_preferences.glade:2039
+msgid "Encryption"
+msgstr "Šifriranje"
+
+#: data/ui/remmina_preferences.glade:2050
+msgid ""
+"These are the encryption methods used by Remmina to store passwords.\n"
+"\n"
+"Except the \"Weak\" method, all the others are recommended, \"Keystore\" is "
+"the default, as it integrates with KDE/Plasma and GNOME.\n"
+"\n"
+"\"Intermediate\" doesn't use as much memory or processing power, and "
+"\"Sensitive\" is more secure, but uses +1 GiB of RAM and many CPU cycles. "
+msgstr ""
+"To so načini šifriranja, ki jih Remmina uporablja za shranjevanje gesel.\n"
+"\n"
+"Razen metode »Šibko« so priporočljive vse ostale; »Shramba ključev« je "
+"privzeta, saj se integrira s KDE/Plasmo in GNOME.\n"
+"\n"
+"»Vmesno« ne porabi toliko pomnilnika ali procesorske moči, »Občutljivo« pa "
+"je varnejše, vendar porabi +1 GiB RAM-a in veliko ciklov procesorja. "
+
+#: data/ui/remmina_preferences.glade:2059
+msgid "Intermediate (+64 MiB RAM)"
+msgstr "Vmesno (+64 MiB RAM)"
+
+#: data/ui/remmina_preferences.glade:2060
+msgid "Strong (+256 MiB, ~2009 CPU)"
+msgstr "Močno (+256 MiB, ~2009 CPU)"
+
+#: data/ui/remmina_preferences.glade:2061
+msgid "Sensitive (+1 GiB, ~2014 CPU)"
+msgstr "Občutljivo (+1 GiB, ~2014 CPU)"
+
+#: data/ui/remmina_preferences.glade:2077
+msgid "Auditing log"
+msgstr "Revizijski dnevnik"
+
+#: data/ui/remmina_preferences.glade:2102
+msgid "Automatically accept all fingerprints and certificates"
+msgstr "Samodejno sprejmi vse prstne odtise in certifikate"
+
+#: data/ui/remmina_preferences.glade:2107
+msgid "Trust all certificates"
+msgstr "Zaupaj vsem certifikatom"
+
+#: data/ui/remmina_preferences.glade:2142
+msgid "Security"
+msgstr "Varnost"
+
+#: data/ui/remmina_preferences.glade:2173
+msgid "Terminal font"
+msgstr "Pisava terminala"
+
+#: data/ui/remmina_preferences.glade:2186
+msgid "Scrollback lines"
+msgstr "Vrstice pomnilnika za nazaj"
+
+#: data/ui/remmina_preferences.glade:2234
+msgid "Shortcuts for copying and pasting"
+msgstr "Bližnjice za kopiranje in lepljenje"
+
+#: data/ui/remmina_preferences.glade:2247
+msgid "Select all shortcuts"
+msgstr "Izberi vse bližnjice"
+
+#: data/ui/remmina_preferences.glade:2260
+#: data/ui/remmina_preferences.glade:2277
+#: data/ui/remmina_preferences.glade:2761
+#: data/ui/remmina_preferences.glade:2791
+#: data/ui/remmina_preferences.glade:2925
+#: data/ui/remmina_preferences.glade:2942
+msgid "(Host key+)"
+msgstr "(Ključ gostitelja+)"
+
+#: data/ui/remmina_preferences.glade:2295
+msgid "Use default system font"
+msgstr "Uporabi privzeto sistemsko pisavo"
+
+#: data/ui/remmina_preferences.glade:2320
+msgid ""
+"Selecting “SGR 1” also switches to the bright counterparts of the first 8 "
+"palette colours (in addition to making text bold)."
+msgstr ""
+"Izbira »SGR 1« preklopi tudi na svetle različice prvih 8 barv palete (poleg "
+"tega, da postane besedilo krepko)."
+
+#: data/ui/remmina_preferences.glade:2336
+msgid "Show bold text in bright colors"
+msgstr "Prikaži krepko besedilo v svetlih barvah"
+
+#: data/ui/remmina_preferences.glade:2350
+msgid "Colour theme"
+msgstr "Barvna globina"
+
+#: data/ui/remmina_preferences.glade:2361
+msgid ""
+"Choose a colour scheme file. Usually available in /usr/share/remmina/theme. "
+"https://github.com/mbadolato/iTerm2-Color-Schemes has more details."
+msgstr ""
+"Izberite datoteko z barvno shemo. Običajno na voljo v /usr/share/remmina/"
+"theme. Več podrobnosti na https://github.com/mbadolato/iTerm2-Color-Schemes."
+
+#: data/ui/remmina_preferences.glade:2365
+msgid "Pick a terminal colouring file"
+msgstr "Izberite datoteko z barvami terminala"
+
+#: data/ui/remmina_preferences.glade:2382
+msgid "Remove colour theme"
+msgstr "Odstrani barvno temo"
+
+#: data/ui/remmina_preferences.glade:2396
+msgid "Remove"
+msgstr "Odstrani"
+
+#: data/ui/remmina_preferences.glade:2411
+msgid "Bright colours"
+msgstr "Žive barve"
+
+#: data/ui/remmina_preferences.glade:2425
+msgid "Pick a light black colour"
+msgstr "Izberite svetlo črno barvo"
+
+#: data/ui/remmina_preferences.glade:2439
+msgid "Pick a light red colour"
+msgstr "Izberite svetlo rdečo barvo"
+
+#: data/ui/remmina_preferences.glade:2453
+msgid "Pick a bright green colour"
+msgstr "Izberite svetlo zeleno barvo"
+
+#: data/ui/remmina_preferences.glade:2467
+msgid "Pick a bright yellow colour"
+msgstr "Izberite svetlo rumeno barvo"
+
+#: data/ui/remmina_preferences.glade:2481
+msgid "Pick a bright blue colour"
+msgstr "Izberite svetlo modro barvo"
+
+#: data/ui/remmina_preferences.glade:2495
+msgid "Pick a light magenta colour"
+msgstr "Izberite svetlo magenta barvo"
+
+#: data/ui/remmina_preferences.glade:2509
+msgid "Pick a light cyan colour"
+msgstr "Izberite svetlo cian barvo"
+
+#: data/ui/remmina_preferences.glade:2523
+msgid "Pick a light white colour"
+msgstr "Izberite svetlo belo barvo"
+
+#: data/ui/remmina_preferences.glade:2537
+msgid "Pick a black colour"
+msgstr "Izberite črno barvo"
+
+#: data/ui/remmina_preferences.glade:2551
+msgid "Pick a red colour"
+msgstr "Izberite rdečo barvo"
+
+#: data/ui/remmina_preferences.glade:2565
+msgid "Pick a green colour"
+msgstr "Izberite zeleno barvo"
+
+#: data/ui/remmina_preferences.glade:2579
+msgid "Pick a yellow colour"
+msgstr "Izberite rumeno barvo"
+
+#: data/ui/remmina_preferences.glade:2593
+msgid "Pick a blue colour"
+msgstr "Izberite modro barvo"
+
+#: data/ui/remmina_preferences.glade:2607
+msgid "Pick a magenta colour"
+msgstr "Izberite magenta barvo"
+
+#: data/ui/remmina_preferences.glade:2621
+msgid "Pick a cyan colour"
+msgstr "Izberite cian barvo"
+
+#: data/ui/remmina_preferences.glade:2635
+msgid "Pick a white colour"
+msgstr "Izberite belo barvo"
+
+#: data/ui/remmina_preferences.glade:2648
+msgid "Normal colours"
+msgstr "Običajne barve"
+
+#: data/ui/remmina_preferences.glade:2661
+#: data/ui/remmina_preferences.glade:2676
+msgid "Cursor colour"
+msgstr "Senca kazalke"
+
+#: data/ui/remmina_preferences.glade:2690
+#: data/ui/remmina_preferences.glade:2705
+msgid "Background colour"
+msgstr "Barva ozadja"
+
+#: data/ui/remmina_preferences.glade:2721
+#: data/ui/remmina_preferences.glade:2735
+msgid "Foreground colour"
+msgstr "Barva ospredja"
+
+#: data/ui/remmina_preferences.glade:2748
+msgid "Increase and decrease font size"
+msgstr "Povečaj in pomanjšaj velikost pisave"
+
+#: data/ui/remmina_preferences.glade:2778
+msgid "Search text shortcut"
+msgstr "Bližnjica za iskanje besedila"
+
+#: data/ui/remmina_preferences.glade:2809
+#: data/ui/remmina_preferences.glade:2824
+msgid "Bold colour"
+msgstr "Krepka barva"
+
+#: data/ui/remmina_preferences.glade:2838
+#: data/ui/remmina_preferences.glade:2879
+msgid "Highlight colour"
+msgstr "Barva poudarjanja"
+
+#: data/ui/remmina_preferences.glade:2851
+#: data/ui/remmina_preferences.glade:2895
+msgid "Highlight foreground colour"
+msgstr "Barva poudarjanja ospredja"
+
+#: data/ui/remmina_preferences.glade:2864
+#: data/ui/remmina_preferences.glade:2911
+msgid "Cursor foreground colour"
+msgstr "Barva kazalca ospredja"
+
+#: data/ui/remmina_preferences.glade:2967
+msgid "Terminal"
+msgstr "Terminal"
+
+#: data/ui/remmina_preferences.glade:2981
+msgid "Remmina Preferences"
+msgstr "Nastavitve Remmine"
+
+#: data/ui/remmina_bug_report.glade:43
+msgid "Include System Info"
+msgstr "Vključi sistemske informacije"
+
+#: data/ui/remmina_bug_report.glade:59
+msgid "Include Debug Data"
+msgstr "Vključi podatke za razhroščevanje"
+
+#: data/ui/remmina_bug_report.glade:75
+msgid "Submit"
+msgstr "Pošlji"
+
+#: data/ui/remmina_bug_report.glade:114
+msgid "Name/Username:"
+msgstr "Ime/Uporabniško ime:"
+
+#: data/ui/remmina_bug_report.glade:141
+msgid "E-mail:"
+msgstr "E-pošta:"
+
+#: data/ui/remmina_bug_report.glade:154
+msgid "Email"
+msgstr "E-pošta"
+
+#: data/ui/remmina_bug_report.glade:173 data/ui/remmina_bug_report.glade:188
+msgid "Bug Title"
+msgstr "Naslov napake"
+
+#: data/ui/remmina_bug_report.glade:200
+msgid "Bug Description"
+msgstr "Opis napake"
+
+#: data/ui/remmina_bug_report.glade:245
+msgid ""
+"Clicking \"Submit\" will send this to Remmina's GitLab page and "
+"automatically create a new issue on the issue tracker."
+msgstr ""
+"S klikom na »Pošlji« boste to poslali na Remminino stran GitLab in samodejno "
+"ustvarili nov zahtevek v sledilniku težav."
+
+#: data/ui/remmina_bug_report.glade:296
+msgid "Remmina Report Bug"
+msgstr "Remmina – prijava napake"
+
+#: data/ui/remmina_unlock.glade:30
+msgid "Unlock Remmina"
+msgstr "Odkleni Remmino"
+
+#: data/ui/remmina_unlock.glade:57
+msgid "Unlock"
+msgstr "Odkleni"
+
+#: data/ui/remmina_unlock.glade:109
+msgid "Master password"
+msgstr "Glavno geslo"
+
+#: data/ui/remmina_main.glade:36
+msgid "Hide or show the search bar"
+msgstr "Skrij ali prikaži iskalno vrstico"
+
+#: data/ui/remmina_main.glade:42
+msgid "Add a new connection profile"
+msgstr "Dodaj nov profil povezave"
+
+#: data/ui/remmina_main.glade:48
+msgid "Switch from grouped to list view"
+msgstr "Preklop s pogleda skupin na pogled seznama"
+
+#: data/ui/remmina_main.glade:80
+msgid "Select the protocol to use with the quick connect bar."
+msgstr "Izberite protokol za uporabo z vrstico za hitro povezavo."
+
+#: data/ui/remmina_main.glade:98
+msgid "Search string or server name/IP address for “Quick Connect”"
+msgstr "Iskalni niz ali ime strežnika/IP naslov za »Hitro povezavo«"
+
+#: data/ui/remmina_main.glade:102 data/ui/remmina_main.glade:104
+msgid "Server name or IP address"
+msgstr "Ime strežnika ali IP naslov"
+
+#: data/ui/remmina_main.glade:188
+msgid "Edit"
+msgstr "Uredi"
+
+#: data/ui/remmina_main.glade:218
+msgid "Collapse all"
+msgstr "Strni vse"
+
+#: data/ui/remmina_main.glade:228
+msgid "Expand all"
+msgstr "Razširi vse"
+
+#: data/ui/remmina_main.glade:300
+msgid "Multi password changer"
+msgstr "Množično spreminjanje gesel"
+
+#: data/ui/remmina_main.glade:310
+msgid "Debugging"
+msgstr "Razhroščevanje"
+
+#: data/ui/remmina_main.glade:330
+msgid "Export"
+msgstr "Izvozi"
+
+#: data/ui/remmina_main.glade:349
+msgid "Report Bug"
+msgstr "Prijavi napako"
+
+#: data/ui/remmina_main.glade:366
+msgid "Make Remmina your default remote desktop client"
+msgstr "Nastavi Remmino kot privzetega odjemalca za oddaljeno namizje"
+
+#: data/ui/remmina_main.glade:382
+msgid "Homepage"
+msgstr "Domača stran"
+
+#: data/ui/remmina_main.glade:392
+msgid "Donations"
+msgstr "Donacije"
+
+#: data/ui/remmina_main.glade:402
+msgid "Wiki"
+msgstr "Wiki"
+
+#. Remmina community website
+#: data/ui/remmina_main.glade:412
+msgid "Community"
+msgstr "Skupnost"
+
+#: data/ui/remmina_main.glade:556
+msgid "Plugin"
+msgstr "Vtičnik"
+
+#: data/ui/remmina_main.glade:570
+msgid "Last used"
+msgstr "Nazadnje uporabljeno"
+
+#: data/ui/remmina_main.glade:627
+msgid "New connection profile"
+msgstr "Nov profil povezave"
+
+#: data/ui/remmina_main.glade:639
+msgid "Show search bar"
+msgstr "Prikaži iskalno vrstico"
+
+#: data/ui/remmina_main.glade:659
+msgid "Remmina main menu"
+msgstr "Glavni meni Remmina"
+
+#: data/ui/remmina_main.glade:666
+msgid "Actions"
+msgstr "Dejanja"
+
+#: data/ui/remmina_main.glade:681
+msgid "Toggle view"
+msgstr "Preklopi pogled"
+
+#: data/ui/remmina_string_list.glade:14 data/ui/remmina_string_list.glade:158
+msgid "Add"
+msgstr "Dodaj"
+
+#: data/ui/remmina_string_list.glade:26 data/ui/remmina_string_list.glade:116
+msgid "Move up"
+msgstr "Premakni navzgor"
+
+#: data/ui/remmina_string_list.glade:32 data/ui/remmina_string_list.glade:95
+msgid "Move down"
+msgstr "Premakni navzdol"
+
+#: data/ui/remmina_snap_info_dialog.glade:67
+msgid ""
+"<big><b>Remmina Snap package</b></big>\n"
+"\n"
+"<span>\n"
+"Remmina is running on your system as a Snap package.\n"
+"Some Remmina functions need to be set up to work properly.\n"
+"</span>\n"
+msgstr ""
+"<big><b>Paket Remmina Snap</b></big>\n"
+"\n"
+" <span>\n"
+"Remmina se v vašem sistemu izvaja kot paket Snap.\n"
+"Nekatere funkcije programa Remmina je treba nastaviti za pravilno "
+"delovanje.\n"
+"</span>\n"
+
+#: data/ui/remmina_snap_info_dialog.glade:112
+msgid ""
+"To enable access to some important features, like password saving in your "
+"keyring and RDP printer sharing, please open your software center and give "
+"the appropriate permissions to Remmina. As an alternative you can enter the "
+"following commands in a terminal window:"
+msgstr ""
+"Če želite omogočiti dostop do nekaterih pomembnih funkcij, kot sta "
+"shranjevanje gesel v zbirko ključev in deljenje tiskalnikov RDP, odprite "
+"programsko središče in programu Remmina dodelite ustrezna dovoljenja. Kot "
+"alternativo lahko v terminalsko okno vnesete naslednje ukaze:"
+
+#: data/ui/remmina_snap_info_dialog.glade:157
+msgid "<big>Permissions</big>"
+msgstr "<big>Dovoljenja</big>"
+
+#: data/ui/remmina_snap_info_dialog.glade:193
+msgid ""
+"Since Snap packages run confined from the rest of the system, Remmina "
+"profiles are saved inside the Snap file system by default. You can change "
+"the location in the Remmina preferences."
+msgstr ""
+"Ker se paketi Snap izvajajo ločeno od preostalega sistema, so profili "
+"Remmina privzeto shranjeni znotraj datotečnega sistema Snap. Lokacijo lahko "
+"spremenite v nastavitvah programa Remmina."
+
+#: data/ui/remmina_snap_info_dialog.glade:213
+msgid "Change where Remmina profiles are stored"
+msgstr "Spremenite mesto shranjevanja profilov Remmina"
+
+#: data/ui/remmina_snap_info_dialog.glade:252
+msgid "<big>Snap settings</big>"
+msgstr "<big>Nastavitve Snap</big>"
+
+#: data/ui/remmina_snap_info_dialog.glade:265
+msgid "Do not show this message again"
+msgstr "Tega sporočila ne prikazuj več"
+
+#: data/ui/remmina_mpc.glade:19
+msgid "Change"
+msgstr "Sprememba"
+
+#: data/ui/remmina_mpc.glade:180
+msgid "Selection criteria"
+msgstr "Kriteriji izbire"
+
+#: data/ui/remmina_mpc.glade:244
+msgid "Confirm password"
+msgstr "Potrdi geslo"
+
+#: data/ui/remmina_mpc.glade:320
+msgid "Gateway Username"
+msgstr "Uporabniško ime prehodnega strežnika"
+
+#: data/ui/remmina_mpc.glade:349
+msgid "Gateway Domain"
+msgstr "Domena prehodnega strežnika"
+
+#: data/ui/remmina_mpc.glade:415
+msgid "Gateway Password"
+msgstr "Geslo prehodnega strežnika"
+
+#: data/ui/remmina_mpc.glade:440
+msgid "Confirm Gateway Password"
+msgstr "Potrdi geslo prehodnega strežnika"
+
+#. A column table with multiple check-boxes
+#: data/ui/remmina_mpc.glade:503
+msgctxt "Multi password changer"
+msgid "Select"
+msgstr "Izberi"
+
+#: data/ui/remmina_mpc.glade:515
+msgctxt "Multi password changer table"
+msgid "Name"
+msgstr "Ime"
+
+#: data/ui/remmina_mpc.glade:526
+msgctxt "Multi password changer table"
+msgid "Group"
+msgstr "Skupina"
+
+#: data/ui/remmina_mpc.glade:537
+msgctxt "Multi password changer table"
+msgid "Domain\\Username"
+msgstr "Domena\\Uporabniško ime"
+
+#: data/ui/remmina_mpc.glade:548
+msgctxt "Multi password changer table"
+msgid "Gateway Domain\\Username"
+msgstr "Domena\\Uporabniško ime prehodnega strežnika"
+
+#: data/ui/remmina_mpc.glade:588
+msgid "<span weight='bold' size='larger'>Multi Password Changer</span>"
+msgstr "<span weight='bold' size='larger'>Spreminjanje več gesel</span>"
+
+#, fuzzy
+#~ msgid "Enter TOTP/OTP/2FA code"
+#~ msgstr "Vnesite kodo TOTP/OTP/2FA"
+
+#, fuzzy
+#~ msgid "Keyboard interactive login, TOTP/OTP/2FA"
+#~ msgstr "Interaktivna prijava s tipkovnico, TOTP/OTP/2FA"
+
+#, c-format
+#~ msgid "Lost connection to the RDP server “%s”."
+#~ msgstr "Povezava s strežnikom RDP %s ni mogoča"
+
+#~ msgid "Use as default remote desktop client"
+#~ msgstr "Odjemalec oddaljenih namizij Remmina"
+
+#, fuzzy
+#~ msgid "Apply"
+#~ msgstr "Uveljavi"
+
+#, fuzzy
+#~ msgid "Allow Remmina to automatically open .rdp and .remmina files."
+#~ msgstr "Omogočite, da Remmina samodejno odpre datoteke .rdp in .remmina."
+
+#, fuzzy
+#~ msgid "* By turning on news you consent to fetching data from remmina.org"
+#~ msgstr ""
+#~ "* Z omogočanjem statistike in/ali novic se strinjate s pošiljanjem in "
+#~ "pridobivanjem podatkov na/iz remmina.org."
+
+#, fuzzy
+#~ msgid "<big>Take part</big>"
+#~ msgstr "<big>Sodelujte</big>"
+
+#, fuzzy
+#~ msgid ""
+#~ "<span>\n"
+#~ "<b>You have our gratitude in choosing copylefted libre software, <a "
+#~ "href=\"https://remmina.org/donations/\" title=\"Where’s the money, "
+#~ "Lebowski? “blblblblblb”\">donations also make us happy</a>, and further "
+#~ "help improve Remmina.</b>\n"
+#~ "</span>\n"
+#~ msgstr ""
+#~ "<span>\n"
+#~ "<b>Zahvaljujemo se vam, da ste izbrali licenčno programsko opremo z "
+#~ "avtorsko pravico, <a href=\"https://remmina.org/donations/\" "
+#~ "title=\"Where’s the money, Lebowski? “blblblblblb”\">tudi z donacijami "
+#~ "smo veseli</a> in pomagate izboljšati Remmino.</b>\n"
+#~ "</span>\n"
+
+#, fuzzy
+#~ msgid "<big>Contribute</big>"
+#~ msgstr "<big>Contribute</big>"
+
+#, c-format
+#~ msgid "Could not start SSH session. %s"
+#~ msgstr "Zagon SSH seje ni uspel: %s"
+
+#, fuzzy
+#~| msgid "Set new password"
+#~ msgid "Set Primary Password"
+#~ msgstr "Shrani geslo"
+
+#, fuzzy
+#~ msgid "Options"
+#~ msgstr "Možnosti"
+
+#, fuzzy, c-format
+#~ msgid ""
+#~ "An error occured while trying to terminate X2Go session '%s':\n"
+#~ "%s"
+#~ msgstr "Pri zagonu seje X2Go je prišlo do napake…"
+
+#, fuzzy
+#~ msgid "An error occured while starting an X2Go session…"
+#~ msgstr "Pri zagonu seje X2Go je prišlo do napake…"
+
+#, fuzzy
+#~ msgid "News"
+#~ msgstr "Novice"
+
+#, fuzzy
+#~ msgid "* By enabling news you consent to fetch data from remmina.org"
+#~ msgstr ""
+#~ "* Z omogočanjem statistike in/ali novic se strinjate s pošiljanjem in "
+#~ "pridobivanjem podatkov na/iz remmina.org."
+
+#~ msgid "SSH private key passphrase"
+#~ msgstr "SSH fraza zasebnega ključa"
+
+#, fuzzy
+#~ msgid "Allow using bright colours with bold text"
+#~ msgstr "dovolite uporabo svetlih barv s krepkim besedilom."
+
+#, fuzzy
+#~ msgid ""
+#~ "Use “Redirect directory” in the advanced tab for multiple directories"
+#~ msgstr ""
+#~ "Uporabite \"Preusmeriti imenik\" v naprednem zavihku za več imenikov"
+
+#, fuzzy
+#~ msgid "Redirect directory"
+#~ msgstr "Preusmeritev imenika"
+
+#, fuzzy
+#~ msgid "Automatic lock interval"
+#~ msgstr "Interval samodejnega zaklepanja"
+
+#, fuzzy
+#~| msgid "Enter VNC password"
+#~ msgid "Enter new password"
+#~ msgstr "Shrani geslo"
+
+#, fuzzy
+#~| msgid "Repeat the password"
+#~ msgid "Re-enter password"
+#~ msgstr "Shrani geslo"
+
+#, fuzzy
+#~ msgid "Logging"
+#~ msgstr "Odpravljanje napak"
+
+#, fuzzy
+#~ msgid "Certificates and fingerprints"
+#~ msgstr "Podatki o certifikatu:"
+
+#, fuzzy
+#~ msgid "Use a Primary Password"
+#~ msgstr "Uporaba glavnega gesla"
+
+#, fuzzy
+#~ msgid "Primary Password validity in seconds"
+#~ msgstr "Veljavnost glavnega gesla v sekundah"
+
+#, fuzzy
+#~| msgid "Forget passwords after use"
+#~ msgid "Weak (password may be guessed)"
+#~ msgstr "%s geslo"
+
+#, fuzzy
+#~ msgid "Connection profiles passwords encryption"
+#~ msgstr "Spremeni profil povezave (zahteva možnost --set)"
+
+#, fuzzy
+#~ msgid "Enable auditing logs"
+#~ msgstr "Omogočanje zvočnega kanala"
+
+#, fuzzy
+#~ msgid "Certificate settings"
+#~ msgstr "Podatki o certifikatu:"
+
+#, fuzzy
+#~ msgid ""
+#~ "Send <b><a href=\"https://remmina.gitlab.io/remminadoc.gitlab.io/"
+#~ "remmina__stats_8c.html#details\" title=\"Remmina usage "
+#~ "statistics\">anonymous</a></b> statistics. (*)"
+#~ msgstr ""
+#~ "Pošljite <b><a href=\"https://remmina.gitlab.io/remminadoc.gitlab.io/"
+#~ "remmina__stats_8c.html#details\" title=\"Remmina usage "
+#~ "statistics\">anonimne</a></b> statistične podatke. (*)"
+
+#, fuzzy
+#~ msgid "Started pyhoca-cli with following arguments:"
+#~ msgstr "Začel pyhoca-cli z naslednjimi argumenti:"
+
+#, fuzzy
+#~ msgid "_Select session"
+#~ msgstr "_Izberite vse"
+
+#, fuzzy
+#~ msgid "Started PyHoca-CLI with the following environment variables:"
+#~ msgstr "Začel pyhoca-cli z naslednjimi argumenti:"
+
+#, fuzzy, c-format
+#~ msgid "Could not retrieve PyHoca-CLI's command-line features! Exit code: %i"
+#~ msgstr ""
+#~ "Med pridobivanjem funkcij cmdline programa pyhoca-cli se je zgodila "
+#~ "neznana napaka! Izhodna koda: %i"
+
+#, fuzzy, c-format
+#~ msgid "Error: '%s'"
+#~ msgstr "Napaka: \"%s"
+
+#, fuzzy
+#~ msgid "Website"
+#~ msgstr "Spletni naslov"
+
+#, fuzzy
+#~ msgid "Given username can't get saved since it's empty!"
+#~ msgstr "Dano uporabniško ime se ne more shraniti, ker je prazno!"
+
+#, fuzzy
+#~ msgid "Limit minimum is too large!"
+#~ msgstr "Minimalna omejitev je prevelika!"
+
+#, fuzzy
+#~ msgid "Limit minimum is too small!"
+#~ msgstr "Minimalna omejitev je premajhna!"
+
+#, fuzzy
+#~ msgid "Limit maximum is not a valid integer!"
+#~ msgstr "Omejitev maksimuma ni veljavno celo število!"
+
+#, fuzzy
+#~ msgid "Limit maximum is too large!"
+#~ msgstr "Najvišja omejitev je prevelika!"
+
+#, fuzzy
+#~ msgid "Limit maximum is too small!"
+#~ msgstr "Najvišja omejitev je premajhna!"
+
+#, fuzzy
+#~ msgid ""
+#~ "User requested storing credentials but 'password' is not set! Can't set a "
+#~ "new default password then."
+#~ msgstr ""
+#~ "Uporabnik je zahteval shranjevanje poverilnic, vendar 'geslo' ni "
+#~ "nastavljeno! Ne morete nastaviti novega privzetega gesla."
+
+#, fuzzy
+#~ msgid "User name"
+#~ msgstr "Uporabniško ime"
+
+#~ msgid "Could not run %s on SSH server."
+#~ msgstr "Izvedba %s na strežniku SSH spodletela."
+
+#~ msgid "Grayscale"
+#~ msgstr "Sivinsko"
+
+#~ msgid "256 colours"
+#~ msgstr "256 barv"
+
+#~ msgid "High colour (16 bit)"
+#~ msgstr "Visoka barva (16 bit)"
+
+#~ msgid "True colour (24 bit)"
+#~ msgstr "Prava barva (24 bit)"
+
+#~ msgid "Use local cursor"
+#~ msgstr "Uporabi krajevno kazalko"
+
+#~ msgid "Disconnect after first session"
+#~ msgstr "Po eni seji prekini povezavo"
+
+#~ msgid "Listen for TCP connections"
+#~ msgstr "Nova povezava"
+
+#~ msgid "XDMCP - X Remote Session"
+#~ msgstr "XDMCP - Oddaljena seja X"
+
+#~ msgid "Remmina simple terminal"
+#~ msgstr "Remmina gradnik"
+
+#~ msgid "Terminating…"
+#~ msgstr "Uničujem…"
+
+#~ msgid "NX sessions on %s"
+#~ msgstr "Seje NX na %s"
+
+#~ msgid "Attach"
+#~ msgstr "Pripni"
+
+#~ msgid "Restore"
+#~ msgstr "Obnovi"
+
+#~ msgid "Start"
+#~ msgstr "Prični"
+
+#~ msgid "NX - NX Technology"
+#~ msgstr "Tehnologija NX - NX"
+
+#~ msgid "Fingerprints and certificates"
+#~ msgstr "Sprejmi potrdilo?"
+
+#, fuzzy
+#~| msgid ""
+#~| "<tt><big>Supported formats\n"
+#~| "• server\n"
+#~| "• server:port\n"
+#~| "• [server]:port</big></tt>"
+#~ msgid ""
+#~ "<tt><big>Supported formats\n"
+#~ "• server\n"
+#~ "• server:port\n"
+#~ "• server:[port]</big></tt>"
+#~ msgstr ""
+#~ "<tt><big>Podprte oblike\n"
+#~ "* strežnik\n"
+#~ "* strežnik:vrata\n"
+#~ "* [strežnik]:vrata</big></tt>"
+
+#~ msgid "Remote Desktop Client"
+#~ msgstr "Odjemalec oddaljenih namizij Remmina"
+
+#~ msgid "SSH agent (automatic)"
+#~ msgstr "Javni ključ"
+
+#, fuzzy
+#~| msgid "Accept certificate?"
+#~ msgid "SSH certificat file"
+#~ msgstr "Sprejmi potrdilo?"
+
+#~ msgid "Local - low quality"
+#~ msgstr "Krajevno - nizka kakovost"
+
+#~ msgid "Local - medium quality"
+#~ msgstr "Krajevno - srednje kakovosti"
+
+#~ msgid "Local - high quality"
+#~ msgstr "Krajevno - visoke kakovosti"
+
+#~ msgid "Sound"
+#~ msgstr "Zvok"
+
+#, fuzzy
+#~ msgid "Connecting to \"%s\" via SSH…"
+#~ msgstr "Povezovanje z napravo '%s'…"
+
+#, fuzzy
+#~ msgid "Could not authenticate with password. %s"
+#~ msgstr "Zagon SSH seje ni uspel: %s"
+
+#~ msgid "Identity file"
+#~ msgstr "Osebna datoteka"
+
+#~ msgid "True color (32 bpp)"
+#~ msgstr "Prava barva (32 bpp)"
+
+#~ msgid "High color (16 bpp)"
+#~ msgstr "Visoka barva (16 bpp)"
+
+#~ msgid "256 colors (8 bpp)"
+#~ msgstr "256 barv (8 bpp)"
+
+#~ msgid "Color depth"
+#~ msgstr "Barvna globina"
+
+#~ msgid "Remote Desktop Preference"
+#~ msgstr "Lastnosti oddaljenega namizja"

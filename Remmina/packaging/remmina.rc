@@ -1,0 +1,3 @@
+/* Remmina Windows icon resource. ID 1 is the conventional app icon that
+   Explorer and the taskbar pick up for the executable. */
+1 ICON "remmina.ico"

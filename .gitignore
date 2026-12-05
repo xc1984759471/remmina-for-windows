@@ -1,0 +1,21 @@
+# 上游官方 Git 元数据：本地保留以便继续跟踪上游，但不推送
+# 访问方式见 scripts/upstream.sh
+.git-upstream/
+
+# WorkBuddy 会话数据
+.workbuddy/
+
+# 安装包为构建产物（约 100 MB），请用 packaging/rebuild.sh 生成
+Remmina/packaging/*.exe
+
+# 运行时日志
+*.log
+*.log.old
+X0.hosts
+
+# 构建中间产物
+build/
+builddir/
+build-win/
+stage/
+compile_commands.json
