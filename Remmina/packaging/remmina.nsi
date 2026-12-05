@@ -89,6 +89,7 @@ Section "Remmina Core (SSH / SFTP built in)" SEC_CORE
   ; License / readme + app icon
   SetOutPath "$INSTDIR"
   File "LICENSE.txt"
+  File "THIRD-PARTY-LICENSES.txt"
   File "README.txt"
   File "remmina.ico"
 
@@ -185,6 +186,7 @@ Section "Uninstall"
   Delete "$INSTDIR\remmina.exe"
   Delete "$INSTDIR\*.dll"
   Delete "$INSTDIR\LICENSE.txt"
+  Delete "$INSTDIR\THIRD-PARTY-LICENSES.txt"
   Delete "$INSTDIR\README.txt"
   Delete "$INSTDIR\remmina.ico"
   Delete "$INSTDIR\lib\remmina\plugins\remmina-plugin-rdp.dll"

@@ -102,9 +102,21 @@ bash scripts/upstream.sh Remmina tag --sort=-version:refname | head
 - `exec` 插件未移植（Windows 下只保留 RDP/SSH/SFTP/VNC/SPICE）。
 - RDP 许可需要目标环境满足 Windows 策略要求（VBS / Credential Guard / Hello 相关设置为系统侧配置，非代码可解决）。
 
-## 许可
+## 许可与合规
 
-Remmina 与 VTE 均为 GPL v2 自由软件，详见 `Remmina/LICENSE` 与 `Remmina/packaging/LICENSE.txt`。VcXsrv 遵循其自身许可（见 `vcxsrv/` 内文档）。本仓库仅包含为 Windows 平台所做的适配改动与构建脚本。
+本 Windows 移植版本身采用 **GPL-2.0-or-later**（与 Remmina 上游一致，见 `Remmina/COPYING`）。仓库与安装包中同时分发了多个上游组件，各自许可如下：
+
+| 组件 | 许可 | 许可文本位置 |
+|---|---|---|
+| Remmina 1.4.44 | GPL-2.0-or-later | `Remmina/LICENSE`、`Remmina/COPYING` |
+| VTE 0.68 | LGPL-3.0-or-later / GPL-3.0-or-later | `vte-src/COPYING.LGPL3`、`vte-src/COPYING.GPL3` |
+| OpenSSL（随包 LEGACY provider） | OpenSSL / SSLeay 双许可 | `Remmina/LICENSE.OpenSSL` |
+| VcXsrv | GPLv3（SourceForge 官方标注；X.Org 部分为 MIT 类许可） | `vcxsrv/COPYING`、`vcxsrv/bitmaps/COPYING` |
+| 其他随包第三方库 | 各自许可 | 见下方说明 |
+
+完整的第三方许可说明见 **[THIRD-PARTY-LICENSES.md](./THIRD-PARTY-LICENSES.md)**；安装包内附 `LICENSE.txt`（GPLv2 全文）与 `THIRD-PARTY-LICENSES.txt`。
+
+本仓库仅包含为 Windows 平台所做的适配改动、构建脚本与依赖二进制；所有上游版权归各自作者所有。分发安装包时请遵守上述各组件的许可条款，特别是 GPLv2/GPLv3 关于**提供对应源码**的要求。
 
 ## 致谢
 

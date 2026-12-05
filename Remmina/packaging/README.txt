@@ -65,5 +65,11 @@ RUNTIME DATA
   under the Remmina directory. Do not move remmina.exe away from its folder.
 
 SOURCE & LICENSE
-  Remmina is free software licensed under the GNU GPL v2 (see LICENSE.txt).
+  Remmina is free software licensed under the GNU GPL v2 or later
+  (see LICENSE.txt). This Windows build includes third-party components under
+  their own licenses -- see THIRD-PARTY-LICENSES.txt for the full list
+  (VTE: LGPLv3/GPLv3, VcXsrv: GPLv3, FFmpeg: GPLv3, x265: GPL,
+  FreeRDP/OpenSSL: Apache-2.0, GTK3/GLib: LGPLv2.1+, and others).
+  Adaptations for Windows are documented in the repository's
+  "与官方原版差异说明.md".
   Source: https://gitlab.com/Remmina/Remmina
