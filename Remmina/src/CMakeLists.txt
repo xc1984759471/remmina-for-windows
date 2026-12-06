@@ -173,6 +173,9 @@ add_dependencies(remmina resource)
 # embed the Remmina icon resource so Explorer shows the proper app icon.
 if(WIN32)
   set_target_properties(remmina PROPERTIES WIN32_EXECUTABLE TRUE)
+  # ShellExecuteW() (used by remmina_public_open_url to launch the default
+  # browser) lives in shell32.dll.
+  target_link_libraries(remmina shell32)
   if(EXISTS "${CMAKE_SOURCE_DIR}/packaging/remmina_res.o")
     target_link_libraries(remmina "${CMAKE_SOURCE_DIR}/packaging/remmina_res.o")
   endif()

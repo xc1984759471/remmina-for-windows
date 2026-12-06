@@ -705,6 +705,52 @@ int remmina_public_split_resolution_string(const char *resolution_string, int *w
 
 /* Return TRUE if current gtk version library in use is greater or equal than
  * the required major.minor.micro */
+#ifdef G_OS_WIN32
+#include <windows.h>
+#include <shellapi.h>
+#endif
+
+/* Open a web/http(s) URL with the user's default browser.
+ *
+ * On Windows we must NOT use g_app_info_launch_default_for_uri() /
+ * gtk_show_uri_on_window(): GLib's Win32 launcher mis-handles the shell
+ * verb return value and, in the Remmina process, fails with
+ * "Failed to execute helper program (Result too large)", showing a
+ * "Could not show link" error dialog. Use ShellExecuteW directly so the
+ * link always opens in the system default browser. */
+gboolean remmina_public_open_url(const gchar *url)
+{
+#ifdef G_OS_WIN32
+	gunichar2 *wurl;
+	HINSTANCE ret;
+	gboolean ok = FALSE;
+
+	if (!url)
+		return FALSE;
+	wurl = g_utf8_to_utf16(url, -1, NULL, NULL, NULL);
+	if (!wurl)
+		return FALSE;
+	ret = ShellExecuteW(NULL, L"open", (LPCWSTR)wurl, NULL, NULL, SW_SHOWNORMAL);
+	ok = (GPOINTER_TO_INT(ret) > 32);
+	g_free(wurl);
+	return ok;
+#else
+	GError *error = NULL;
+	gboolean ok;
+
+	if (!url)
+		return FALSE;
+	ok = g_app_info_launch_default_for_uri(url, NULL, &error);
+	if (!ok) {
+		g_warning("Failed to open URL %s: %s", url,
+			  error ? error->message : "unknown error");
+		if (error)
+			g_error_free(error);
+	}
+	return ok;
+#endif
+}
+
 gboolean remmina_gtk_check_version(guint major, guint minor, guint micro)
 {
 	guint rtmajor, rtminor, rtmicro;

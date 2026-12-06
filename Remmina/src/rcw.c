@@ -5269,16 +5269,11 @@ static void rcw_gtksocket_not_available_dialog_response(GtkDialog *			self,
 {
 	TRACE_CALL(__func__);
 
-	GError *error = NULL;
-
 	if (response_id == GTKSOCKET_NOT_AVAIL_RESPONSE_OPEN_BROWSER) {
-		gtk_show_uri_on_window(
-			NULL,
-			// TRANSLATORS: This should be a link to the Remmina wiki page:
-			// TRANSLATORS: 'GtkSocket feature is not available'.
-			_("https://gitlab.com/Remmina/Remmina/-/wikis/GtkSocket-feature-is-not-available-in-a-Wayland-session"),
-			GDK_CURRENT_TIME, &error
-			);
+		// TRANSLATORS: This should be a link to the Remmina wiki page:
+		// TRANSLATORS: 'GtkSocket feature is not available'.
+		remmina_public_open_url(
+			_("https://gitlab.com/Remmina/Remmina/-/wikis/GtkSocket-feature-is-not-available-in-a-Wayland-session"));
 	}
 
 	// Close the current page since it's useless without GtkSocket.
