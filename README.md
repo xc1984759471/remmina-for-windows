@@ -7,6 +7,10 @@
 基于 [Remmina](https://gitlab.com/Remmina/Remmina) 1.4.44 的 **Windows x86_64 原生移植版**。官方上游并不提供 Windows 构建，本仓库通过兼容层、补丁与打包脚本，把 Remmina 的 RDP / VNC / SSH / SFTP / SPICE 能力带到 Windows，并针对中文路径、输入法、凭据保存、托盘和 X11 转发做了系统适配。
 
 > 这是非官方构建，与 Remmina 上游项目无隶属关系。问题请在本仓库反馈，不要提交到上游。
+<img width="2140" height="1200" alt="image" src="https://github.com/user-attachments/assets/ebd833df-05a9-40fb-bc77-4d59e3c40455" />
+<img width="3200" height="2000" alt="image" src="https://github.com/user-attachments/assets/205c34d4-cd5a-48a4-99d4-e569fdfa8aec" />
+<img width="3200" height="2000" alt="image" src="https://github.com/user-attachments/assets/3e6d2f3e-588e-49f5-968f-2eb5cc6d50db" />
+
 
 ## 功能特性
 
