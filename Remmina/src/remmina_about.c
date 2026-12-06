@@ -40,26 +40,57 @@
 #include "remmina_public.h"
 #include "remmina/remmina_trace_calls.h"
 
-/* GtkAboutDialog opens its "website" link through gtk_show_uri_on_window(),
- * which on Windows fails with "Failed to execute helper program (Result too
- * large)". Hook the internal GtkLinkButton's activate-link signal so the URL
- * is opened by our Windows-safe helper instead. Returning TRUE stops GTK's
- * default handler (and thus the error dialog). */
-static gboolean remmina_about_link_activated(GtkLinkButton *button, const gchar *uri, gpointer data)
+/* GtkAboutDialog renders its "website" and "license" links as GtkLabel widgets
+ * carrying Pango <a href="..."> markup, NOT as GtkLinkButton. Clicking such a
+ * label emits GtkLabel::activate-link, whose default handler calls
+ * gtk_show_uri_on_window() - on Windows that fails with "Failed to execute
+ * helper program (Result too large)" and pops up a "Could not show link"
+ * error dialog. Hook the label's activate-link signal and route the URL
+ * through our Windows-safe ShellExecuteW helper instead. Returning TRUE stops
+ * GTK's default handler (and thus the error dialog).
+ *
+ * GtkLabel::activate-link has n_params == 1 (const gchar *uri), so the callback
+ * signature is (label, uri, user_data). GtkLinkButton::activate-link instead
+ * has n_params == 0, so that case needs its own callback that reads the URI
+ * back with gtk_link_button_get_uri(). */
+static gboolean remmina_about_label_link_activated(GtkLabel *label, const gchar *uri, gpointer data)
 {
 	remmina_public_open_url(uri);
 	return TRUE;
 }
 
-static void remmina_about_hook_link_buttons(GtkWidget *widget, gpointer data)
+static gboolean remmina_about_button_link_activated(GtkLinkButton *button, gpointer data)
 {
-	if (GTK_IS_LINK_BUTTON(widget)) {
+	remmina_public_open_url(gtk_link_button_get_uri(button));
+	return TRUE;
+}
+
+static void remmina_about_hook_link_widgets(GtkWidget *widget, gpointer data)
+{
+	/* The two About-dialog links (website + license) are GtkLabel + markup. */
+	if (GTK_IS_LABEL(widget)) {
+		/* GtkAboutDialog pre-connects its own activate-link handler on these
+		 * labels. That handler launches the URL via gtk_show_uri_on_window()
+		 * AND returns TRUE, so a boolean-handled accumulator stops right
+		 * there and any handler we connect afterwards never runs. Drop the
+		 * pre-connected handlers first, then install ours. */
+		g_signal_handlers_disconnect_matched(widget, G_SIGNAL_MATCH_ID,
+						     g_signal_lookup("activate-link", GTK_TYPE_LABEL),
+						     0, NULL, NULL, NULL);
 		g_signal_connect(widget, "activate-link",
-				 G_CALLBACK(remmina_about_link_activated), NULL);
+				 G_CALLBACK(remmina_about_label_link_activated), NULL);
+	}
+	/* Also cover GtkLinkButton in case a different GTK version uses one. */
+	if (GTK_IS_LINK_BUTTON(widget)) {
+		g_signal_handlers_disconnect_matched(widget, G_SIGNAL_MATCH_ID,
+						     g_signal_lookup("activate-link", GTK_TYPE_LINK_BUTTON),
+						     0, NULL, NULL, NULL);
+		g_signal_connect(widget, "activate-link",
+				 G_CALLBACK(remmina_about_button_link_activated), NULL);
 	}
 	if (GTK_IS_CONTAINER(widget)) {
 		gtk_container_forall(GTK_CONTAINER(widget),
-				     remmina_about_hook_link_buttons, NULL);
+				     remmina_about_hook_link_widgets, NULL);
 	}
 }
 
@@ -75,8 +106,8 @@ void remmina_about_open(GtkWindow *parent)
 	// TRANSLATORS: translator-credits should be replaced with a formatted list of translators in your own language
 	gtk_about_dialog_set_translator_credits(GTK_ABOUT_DIALOG(dialog), _("translator-credits"));
 
-	/* Route the website link through our Windows-safe URL opener */
-	remmina_about_hook_link_buttons(GTK_WIDGET(dialog), NULL);
+	/* Route the website + license links through our Windows-safe URL opener */
+	remmina_about_hook_link_widgets(GTK_WIDGET(dialog), NULL);
 
 	if (parent) {
 		gtk_window_set_transient_for(GTK_WINDOW(dialog), parent);
