@@ -99,7 +99,21 @@ fi
 # chain is broken and GTK renders blank/generic icons all over the UI.
 for theme in Adwaita AdwaitaLegacy hicolor; do
   if [ -d "$CLANG64_ROOT/share/icons/$theme" ]; then
-    cp -rv "$CLANG64_ROOT/share/icons/$theme" "$STAGE/share/icons/" 2>/dev/null || true
+    mkdir -p "$STAGE/share/icons/$theme"
+    # Copy CONTENTS (note the trailing "/."): "cp -r SRC DEST/" nests SRC into
+    # DEST/SRC when DEST/SRC already exists, which once produced an empty
+    # Adwaita/ tree with no index.theme at its root. GTK then could not resolve
+    # the Inherits=AdwaitaLegacy,hicolor chain and rendered grey placeholder
+    # icons all over the toolbar. Copying SRC/. avoids nesting entirely.
+    cp -r "$CLANG64_ROOT/share/icons/$theme/." "$STAGE/share/icons/$theme/" || {
+      echo "ERROR: failed to copy icon theme $theme" >&2; exit 1
+    }
+    cnt=$(find "$STAGE/share/icons/$theme" -type f | wc -l)
+    echo "  icon theme $theme: $cnt files"
+    [ "$cnt" -gt 0 ] || { echo "ERROR: icon theme $theme is empty" >&2; exit 1; }
+  else
+    echo "ERROR: source icon theme $theme missing at $CLANG64_ROOT/share/icons/$theme" >&2
+    exit 1
   fi
 done
 
