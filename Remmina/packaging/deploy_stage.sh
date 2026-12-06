@@ -73,6 +73,13 @@ if [ -x "$CLANG64_BIN/gdk-pixbuf-query-loaders.exe" ]; then
   (cd "$STAGE" && "$CLANG64_BIN/gdk-pixbuf-query-loaders.exe" \
       lib/gdk-pixbuf-2.0/2.10.0/loaders/*.dll > lib/gdk-pixbuf-2.0/2.10.0/loaders.cache) \
     2>/dev/null || true
+  # gdk-pixbuf-query-loaders canonicalises DLL paths to ABSOLUTE paths, so the
+  # generated cache only works on the build machine. Rewrite them relative to
+  # the install root (main() chdir's to the exe dir) so the installer is
+  # relocatable. Without this, GTK cannot load image loaders after install and
+  # remmina.exe aborts at startup with 0xc0000409 in ucrtbase.dll.
+  "$PY" "$(dirname "$0")/fix_loaders_cache.py" \
+      "$STAGE/lib/gdk-pixbuf-2.0/2.10.0/loaders.cache"
 fi
 
 # ---- 4. GTK settings + GLib schemas -----------------------------------------
