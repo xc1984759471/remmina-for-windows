@@ -57,7 +57,13 @@ fi
 # a bash pipe subshell cannot update a shared associative array.
 PY="${PYTHON:-$CLANG64_BIN/python.exe}"
 [ -x "$PY" ] || PY=python3
+# openssl3/ holds the OpenSSL 3 libcrypto/libssl pair required by libssh,
+# libcurl, ngtcp2 and spice. clang64 ships OpenSSL 4 (-4) only, so without this
+# fallback those DLLs get skipped as "system" libs and the bundle breaks on any
+# clean machine. Kept in the source tree so dependency collection is reproducible.
+OPENSSL3_DIR="$(dirname "$0")/openssl3"
 "$PY" "$(dirname "$0")/collect_deps.py" \
+  --dir "$OPENSSL3_DIR" \
   "$STAGE/bin" "$CLANG64_BIN" \
   "$STAGE/bin/remmina.exe" \
   "$STAGE/lib/remmina/plugins/remmina-plugin-rdp.dll" \
@@ -85,6 +91,16 @@ fi
 # ---- 4. GTK settings + GLib schemas -----------------------------------------
 mkdir -p "$STAGE/etc/gtk-3.0" "$STAGE/share/glib-2.0/schemas"
 cp -v "$CLANG64_ROOT/etc/gtk-3.0/"* "$STAGE/etc/gtk-3.0/" 2>/dev/null || true
+# Pin the GTK icon/widget theme. GTK on Windows does not discover themes from
+# XDG dirs; remmina.c sets GTK_DATA_PREFIX to the exe dir so this file (and
+# share/icons) are read relative to the portable install. Without it toolbar
+# icons render as grey placeholders.
+cat > "$STAGE/etc/gtk-3.0/settings.ini" <<'EOF'
+[Settings]
+gtk-icon-theme-name=Adwaita
+gtk-theme-name=Adwaita
+gtk-fallback-icon-theme=hicolor
+EOF
 cp -v "$CLANG64_ROOT/share/glib-2.0/schemas/"*.gschema.xml \
       "$STAGE/share/glib-2.0/schemas/" 2>/dev/null || true
 if [ -x "$CLANG64_BIN/glib-compile-schemas.exe" ]; then

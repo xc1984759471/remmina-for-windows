@@ -479,6 +479,23 @@ int main(int argc, char *argv[])
 		g_free(logdir);
 	}
 
+	/* Make GTK look up its icon theme and settings under the portable
+	 * install root. GTK on Windows has no XDG base dirs, so without this it
+	 * falls back to a built-in theme and renders every toolbar icon as a
+	 * grey placeholder. GTK_DATA_PREFIX makes GTK read
+	 * <exe dir>/etc/gtk-3.0/settings.ini and <exe dir>/share; GTK_THEME
+	 * pins the icon/widget theme we actually ship. Both are relative to the
+	 * executable (cwd was set to it above), so the install stays relocatable.
+	 * Respect an explicit user override of either variable. */
+	{
+		gchar *cwd = g_get_current_dir();
+		if (!g_getenv("GTK_DATA_PREFIX"))
+			g_setenv("GTK_DATA_PREFIX", cwd, TRUE);
+		if (!g_getenv("GTK_THEME"))
+			g_setenv("GTK_THEME", "Adwaita", TRUE);
+		g_free(cwd);
+	}
+
 	gdk_set_allowed_backends("win32,broadway");
 #else
 	/* Enable wayland backend only after GTK 3.22.27 or the clipboard
